@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-11-28T03:28:59.004Z",
+  "collected_at": "2026-11-29T12:12:28.794Z",
   "instagram": {
     "followers": 3,
-    "media_count": 91,
+    "media_count": 93,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-11-29-1230-p05",
+        "id": "18108918104568825",
+        "permalink": "https://www.instagram.com/reel/DgUvSVKxKem/",
+        "published_at": "2026-11-29T11:37:44+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P05.mp4",
+        "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-11-28-1230-cz1",
+        "id": "18122822467962682",
+        "permalink": "https://www.instagram.com/reel/DgSKhFDCPx8/",
+        "published_at": "2026-11-28T11:37:57+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ1.mp4",
+        "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-11-27-1230-p03",
         "id": "18035080586681942",
@@ -1817,6 +1857,38 @@
     ],
     "posts": [
       {
+        "key": "2026-11-29-1230-p05",
+        "id": "1893806155139697",
+        "published_at": "2026-11-29T11:37:54+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P05.mp4",
+        "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-11-28-1230-cz1",
+        "id": "1883066932872979",
+        "published_at": "2026-11-28T11:38:06+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ1.mp4",
+        "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
         "key": "2026-11-27-1230-p03",
         "id": "1803636477606228",
         "published_at": "2026-11-27T11:39:33+0000",
@@ -2261,6 +2333,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-11-28-1230-cz1",
+        "id": "6b0ac01c930264682e3ebc4e",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7713185319184633121?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-11-28T11:38:13.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ1.mp4",
+        "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
+        "views": 706,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-11-27-1230-p03",
         "id": "6b09a05afa609c0df679132c",
         "permalink": "https://www.tiktok.com/@welife.world/video/7712814627133869351?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2271,8 +2359,8 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 700,
-        "likes": 1,
+        "views": 1082,
+        "likes": 4,
         "comments": 0,
         "shares": 0
       },
@@ -2751,7 +2839,7 @@
         "slot": "12:30",
         "media": "R10.mp4",
         "hook": "O której zwykle decydujesz, co na obiad? Napisz godzinę w komentarzu.",
-        "views": 781,
+        "views": 782,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -2805,7 +2893,7 @@
         "slot": "18:30",
         "media": "R19.mp4",
         "hook": "Co masz teraz w lodówce? Napisz 3 rzeczy w komentarzu.",
-        "views": 745,
+        "views": 746,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -2965,7 +3053,7 @@
         "slot": "12:30",
         "media": "R7.mp4",
         "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu.",
-        "views": 787,
+        "views": 788,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3217,6 +3305,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-11-28-1230-cz1",
+        "id": "6b0af28d68c237a78004e542",
+        "permalink": "https://www.youtube.com/watch?v=SmjkUgX42VY",
+        "published_at": "2026-11-28T11:38:37.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ1.mp4",
+        "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
+        "views": 308,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-11-27-1230-p03",
         "id": "6b0996fc61f548120e66d10e",
         "permalink": "https://www.youtube.com/watch?v=f1Uetawe_Vc",
@@ -3227,7 +3331,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 93,
+        "views": 181,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3243,7 +3347,7 @@
         "slot": "12:30",
         "media": "W2.mp4",
         "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15.",
-        "views": 36,
+        "views": 37,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3403,7 +3507,7 @@
         "slot": "12:30",
         "media": "R35.mp4",
         "hook": "Co najczęściej wygrywa z Twoim planem obiadu? Napisz w komentarzu.",
-        "views": 65,
+        "views": 66,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3637,10 +3741,10 @@
   "summary": {
     "instagram": {
       "metric": "likes",
-      "posts": 92,
+      "posts": 94,
       "by_kind": {
         "reel": {
-          "n": 63,
+          "n": 65,
           "median": 0,
           "total": 19,
           "likes": 19,
@@ -3669,7 +3773,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 66,
+          "n": 68,
           "median": 0,
           "total": 14,
           "likes": 14,
@@ -3689,7 +3793,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 22,
+          "n": 24,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -3905,10 +4009,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 28,
+      "posts": 30,
       "by_kind": {
         "reel": {
-          "n": 28,
+          "n": 30,
           "median": 0,
           "total": 184,
           "likes": 0,
@@ -3919,7 +4023,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 26,
+          "n": 28,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -3930,7 +4034,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 14,
+          "n": 16,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4001,24 +4105,24 @@
           "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
         },
         {
-          "key": "2026-11-27-1230-p03",
+          "key": "2026-11-29-1230-p05",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
           "views": 0,
           "likes": 0,
           "shares": null,
-          "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
+          "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
         },
         {
-          "key": "2026-11-26-1230-w2",
+          "key": "2026-11-28-1230-cz1",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
           "views": 0,
           "likes": 0,
           "shares": null,
-          "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15."
+          "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie."
         }
       ],
       "bottom": [
@@ -4076,13 +4180,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 60,
+      "posts": 61,
       "by_kind": {
         "reel": {
-          "n": 60,
+          "n": 61,
           "median": 271,
-          "total": 24595,
-          "likes": 35,
+          "total": 25686,
+          "likes": 38,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4090,10 +4194,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 46,
-          "median": 270.5,
-          "total": 19166,
-          "likes": 33,
+          "n": 47,
+          "median": 271,
+          "total": 20257,
+          "likes": 36,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4110,10 +4214,10 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 22,
-          "median": 269.5,
-          "total": 9415,
-          "likes": 15,
+          "n": 23,
+          "median": 274,
+          "total": 10505,
+          "likes": 18,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4121,7 +4225,7 @@
         "18:30": {
           "n": 18,
           "median": 270.5,
-          "total": 6501,
+          "total": 6502,
           "likes": 15,
           "comments": 0,
           "saved": 0,
@@ -4184,6 +4288,16 @@
       },
       "top": [
         {
+          "key": "2026-11-27-1230-p03",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 1082,
+          "likes": 4,
+          "shares": 0,
+          "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
+        },
+        {
           "key": "2026-11-06-1230-r2",
           "kind": "reel",
           "lang": "pl",
@@ -4222,16 +4336,6 @@
           "likes": 3,
           "shares": 0,
           "hook": "Który znak to Ty: 1, 2 czy 3? Napisz numer w komentarzu."
-        },
-        {
-          "key": "2026-11-08-1230-r7",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 787,
-          "likes": 1,
-          "shares": 0,
-          "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu."
         }
       ],
       "bottom": [
@@ -4289,12 +4393,12 @@
     },
     "youtube": {
       "metric": "views",
-      "posts": 26,
+      "posts": 27,
       "by_kind": {
         "reel": {
-          "n": 26,
-          "median": 63.5,
-          "total": 2303,
+          "n": 27,
+          "median": 65,
+          "total": 2701,
           "likes": 2,
           "comments": 0,
           "saved": 0,
@@ -4303,9 +4407,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 26,
-          "median": 63.5,
-          "total": 2303,
+          "n": 27,
+          "median": 65,
+          "total": 2701,
           "likes": 2,
           "comments": 0,
           "saved": 0,
@@ -4314,9 +4418,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 14,
-          "median": 67.5,
-          "total": 1453,
+          "n": 15,
+          "median": 68,
+          "total": 1851,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4381,6 +4485,16 @@
           "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B."
         },
         {
+          "key": "2026-11-28-1230-cz1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 308,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie."
+        },
+        {
           "key": "2026-11-24-1230-p01",
           "kind": "reel",
           "lang": "pl",
@@ -4391,24 +4505,14 @@
           "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
         },
         {
-          "key": "2026-11-16-1230-r25",
+          "key": "2026-11-27-1230-p03",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 111,
+          "views": 181,
           "likes": 0,
           "shares": 0,
-          "hook": "U Ciebie jecie razem czy każdy osobno? Napisz w komentarzu."
-        },
-        {
-          "key": "2026-11-21-1230-r38",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 102,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Na którym kroku przepisu zwykle się gubisz? Napisz w komentarzu."
+          "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
         }
       ],
       "bottom": [
@@ -4466,7 +4570,7 @@
     }
   },
   "api_usage": {
-    "app": "{\"call_count\":0,\"total_cputime\":0,\"total_time\":0}",
+    "app": "{\"call_count\":2,\"total_cputime\":0,\"total_time\":1}",
     "buc": "{\"1306038305932559\":[{\"type\":\"pages\",\"call_count\":1,\"total_cputime\":1,\"total_time\":1,\"estimated_time_to_regain_access\":0}]}"
   }
 }
