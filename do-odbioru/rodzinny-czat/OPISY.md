@@ -1,9 +1,14 @@
-# „Rodzinny czat przed Wigilią”: trzy rolki do akceptacji właściciela
+# „Rodzinny czat przed Wigilią”: odcinki 1–3 w kolejce, odcinki 4–5 do akceptacji
 
 Stan na 24.11.2026, późnym wieczorem: właściciel zaakceptował serię („tak, wstaw do kolejki”).
 Odcinek 1 jest w kolejce na 28.11, odcinek 2 na 30.11, odcinek 3 na 3.12, każdy o 12:30 (`queue/…-cz1.json`, `-cz2`, `-cz3`).
 Tylko język polski, bez cen, bez płatnej promocji, bez sklepów i bez obietnic o funkcjach aplikacji.
 Ten katalog zostaje jako archiwum plików i opisów.
+
+**Stan na 29.11.2026: odcinki 4 i 5 są do akceptacji i nie są w kolejce.** Powstały, bo pierwszy odcinek po dobie
+miał 706 wyświetleń na TikToku i 308 na YouTube, przy medianie dotychczasowych rolek 263 i 60.
+Proponowane terminy: odcinek 4 w piątek 4.12, odcinek 5 we wtorek 8.12, w miejsce karuzel-quizów K10 i K12.
+To wymaga zgody właściciela, bo zmienia zaplanowane pozycje.
 
 Rozmowy są scenkami, nie cytatami: imiona i wypowiedzi są wymyślone. Liczby na ekranach końcowych pochodzą z planera
 i stron-odpowiedzi (odczyt 24.11.2026). W filmach nie ma zdjęć ani obrazów z AI; podkład i dźwięki wiadomości generuje własny kod.
@@ -15,7 +20,10 @@ i stron-odpowiedzi (odczyt 24.11.2026). W filmach nie ma zdjęć ani obrazów z 
 | `czat-1-kto-robi-barszcz.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 1 |
 | `czat-2-w-tym-roku-skromnie.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 2 |
 | `czat-3-ile-pierogow.mp4` | 1080×1920, 15,2 s, z dźwiękiem | odc. 3 |
+| `czat-4-trzy-paczki-maku.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 4, do akceptacji |
+| `czat-5-kiedy-lepimy-uszka.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 5, do akceptacji |
 | `czat-N-okladka.jpg` | 1080×1920 | okładki (koniec rozmowy) |
+| `czat-4-wpis-do-kolejki.json`, `czat-5-wpis-do-kolejki.json` | JSON | gotowe wpisy do kolejki, sprawdzone walidatorem publikatora |
 
 Układ każdej rolki: rozmowa na rodzinnej grupie (ok. 10 s), ekran planera albo strony-odpowiedzi (ok. 3 s), plansza „W BIO” (2,4 s).
 
@@ -161,6 +169,102 @@ Ile pierogów lepi się u Was? Napiszcie w komentarzu.
 
 YouTube: tytuł `Ile pierogów na 10 osób? Babcia: 200. Planer: 60`, opis jak na Facebooku z dopiskiem `?z=czat3-yt#n=10`.
 
+## Odcinek 4: „Trzy paczki maku” (do akceptacji)
+
+Napis nad rozmową: „Zakupy bez listy.”
+
+| Kto | Wiadomość |
+|---|---|
+| Ty | Mak kupiony ✅ |
+| Ciocia Basia | O, ja też kupiłam mak |
+| Tomek | Ja też. Dwie paczki |
+| Tata | 👍 |
+| Ty | A kto kupił śledzie? |
+| Ola | Myślałam, że Tomek |
+| Tomek | Myślałem, że ciocia |
+| Babcia Henia | To będzie kutia zamiast śledzi |
+
+Ekran końcowy: lista zakupów w planerze z wybranym „Pokaż listę dla: Ola” (m.in. filety śledziowe 400 g i mak 100 g), napis „Albo jeden link. Każdy widzi swoją listę.” Potem „Ułóż swoją Wigilię. W BIO. Darmowy planer, bez konta.”
+
+### Opis: Instagram, TikTok
+
+```
+Trzy osoby kupiły mak. Śledzi nie kupił nikt.
+
+Tak wyglądają zakupy na Wigilię bez jednej listy: każdy pamięta coś innego i każdy myśli, że resztę wziął ktoś inny.
+
+W darmowym planerze Wigilii wpisujesz przy każdej potrawie, kto ją robi. Potem każdy wybiera swoje imię i widzi tylko swoją część listy zakupów, z ilościami na liczbę gości.
+
+Bez konta i bez instalowania. Planer przygotowało WE.LIFE. Link masz w bio @welife.world.
+
+Wyślij tę rolkę osobie, która zawsze kupuje to samo co Ty.
+
+#wigilia #święta #listazakupów
+```
+
+### Opis: Facebook
+
+```
+Trzy osoby kupiły mak. Śledzi nie kupił nikt.
+
+Tak wyglądają zakupy na Wigilię bez jednej listy: każdy pamięta coś innego i każdy myśli, że resztę wziął ktoś inny.
+
+W darmowym planerze Wigilii wpisujesz przy każdej potrawie, kto ją robi. Potem każdy wybiera swoje imię i widzi tylko swoją część listy zakupów, z ilościami na liczbę gości. Bez konta i bez instalowania:
+https://pawelszczeciak.github.io/welife-social/wigilia/?z=czat4-fb#n=6
+
+Ilości są orientacyjne. Planer przygotowało WE.LIFE.
+```
+
+YouTube: tytuł `Rodzinny czat przed Wigilią: trzy paczki maku, zero śledzi`, opis jak na Facebooku z dopiskiem `?z=czat4-yt#n=6`.
+
+## Odcinek 5: „Kiedy lepimy uszka?” (do akceptacji)
+
+Napis nad rozmową: „Wszyscy gotują w Wigilię rano.”
+
+| Kto | Wiadomość |
+|---|---|
+| Ty | Kiedy lepimy uszka? |
+| Ciocia Basia | W Wigilię rano, będą świeże |
+| Tomek | Rano to ja lepię pierogi |
+| Ola | A ja robię śledzie. Też rano |
+| Tata | To ja nie przeszkadzam 👍 |
+| Babcia Henia | Dzieci. Uszka lepi się 2 dni wcześniej |
+| Babcia Henia | I mrozi |
+| Ty | Zapisuję. |
+
+Ekran końcowy: „Plan na 3 dni” w planerze z imionami (2 dni przed: Basia lepi uszka, Tomek pierogi, Ola zalewa śledzie), napis „Albo jeden link. Plan na 3 dni, z imionami.” Potem „Ułóż swoją Wigilię. W BIO. Darmowy planer, bez konta.”
+
+### Opis: Instagram, TikTok
+
+```
+Uszka, pierogi i śledzie. Wszystko w Wigilię rano.
+
+A potem o 16 nikt nie ma wolnego palnika. Babcia ma rację: uszka i pierogi można ulepić 2 dni wcześniej i zamrozić, a śledzie w oleju są najlepsze po 2 dniach.
+
+Darmowy planer Wigilii rozpisuje gotowanie na 3 dni: 2 dni przed, dzień przed i Wigilia. Jeśli wpiszesz, kto robi którą potrawę, każde zadanie ma imię.
+
+Bez konta i bez instalowania. Planer przygotowało WE.LIFE. Link masz w bio @welife.world.
+
+Wyślij tę rolkę osobie, która wszystko robi na ostatnią chwilę.
+
+#wigilia #święta #uszka
+```
+
+### Opis: Facebook
+
+```
+Uszka, pierogi i śledzie. Wszystko w Wigilię rano.
+
+A potem o 16 nikt nie ma wolnego palnika. Babcia ma rację: uszka i pierogi można ulepić 2 dni wcześniej i zamrozić, a śledzie w oleju są najlepsze po 2 dniach.
+
+Darmowy planer Wigilii rozpisuje gotowanie na 3 dni: 2 dni przed, dzień przed i Wigilia. Jeśli wpiszesz, kto robi którą potrawę, każde zadanie ma imię. Bez konta i bez instalowania:
+https://pawelszczeciak.github.io/welife-social/wigilia/?z=czat5-fb#n=6
+
+Planer przygotowało WE.LIFE.
+```
+
+YouTube: tytuł `Rodzinny czat przed Wigilią: kiedy lepimy uszka?`, opis jak na Facebooku z dopiskiem `?z=czat5-yt#n=6`.
+
 ## Co te materiały twierdzą
 
 | Twierdzenie | Skąd |
@@ -172,6 +276,10 @@ YouTube: tytuł `Ile pierogów na 10 osób? Babcia: 200. Planer: 60`, opis jak n
 | 6 pierogów, 6 uszek, ok. 250 ml barszczu i 1 dzwonko karpia na osobę | opisy porcji w planerze |
 | Na 10 osób 60 pierogów | strona `ile-pierogow-na-osobe/#n=10` |
 | Ilości są orientacyjne | to samo zastrzeżenie jest w planerze |
+| Każdy wybiera swoje imię i widzi tylko swoją część listy (odc. 4) | planer, sekcja 4, pole „Pokaż listę dla” |
+| Na liście Oli są filety śledziowe 400 g i mak 100 g (odc. 4) | planer, 6 osób, 10 potraw, śledzie i kutia przypisane Oli; odczyt 29.11.2026 |
+| Uszka i pierogi można ulepić 2 dni wcześniej i zamrozić, śledzie w oleju są najlepsze po 2 dniach (odc. 5) | teksty zadań w „Planie na 3 dni” planera |
+| Plan ma trzy dni: 2 dni przed, dzień przed i Wigilia, a zadania mają imiona (odc. 5) | planer, sekcja 5 |
 
 Czego tu nie ma: cen, sklepów, słowa „beta”, zachęty do zakładania konta, obietnic o funkcjach aplikacji, adresu `welife.world/wigilia`.
 
@@ -189,5 +297,5 @@ P04 na 7.12, K12 na 8.12, P07 na 9.12.
 ## Źródła
 
 `welife-app`, gałąź `claude/inspiring-maxwell-n89ylj`, katalog `marketing/instagram/kampania/rodzinny-czat/`:
-scenariusze `CZ1.json`, `CZ2.json`, `CZ3.json` i `kadry/`. Nowy typ ujęcia „chat” jest opisany na początku
+scenariusze `CZ1.json` do `CZ5.json` i `kadry/` (kadry odcinków 4 i 5 robi `kadry.cjs`, który sprawdza też, czy planer pokazuje to, o czym mówi rozmowa). Nowy typ ujęcia „chat” jest opisany na początku
 `marketing/instagram/tools/reel.mjs`. Render: `node marketing/instagram/tools/reel.mjs …/CZ1.json <wyjście>/CZ1.mp4`.

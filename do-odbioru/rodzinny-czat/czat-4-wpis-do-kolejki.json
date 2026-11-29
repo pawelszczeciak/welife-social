@@ -1,0 +1,24 @@
+{
+  "id": "2026-12-04-1230-cz4",
+  "publish_at": "2026-12-04T12:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube"
+  ],
+  "type": "reel",
+  "media": [
+    "media/CZ4.mp4"
+  ],
+  "cover": "media/CZ4-cover.jpg",
+  "ai_imagery": false,
+  "caption": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.\n\nTak wyglądają zakupy na Wigilię bez jednej listy: każdy pamięta coś innego i każdy myśli, że resztę wziął ktoś inny.\n\nW darmowym planerze Wigilii wpisujesz przy każdej potrawie, kto ją robi. Potem każdy wybiera swoje imię i widzi tylko swoją część listy zakupów, z ilościami na liczbę gości.\n\nBez konta i bez instalowania. Planer przygotowało WE.LIFE. Link masz w bio @welife.world.\n\nWyślij tę rolkę osobie, która zawsze kupuje to samo co Ty.\n\n#wigilia #święta #listazakupów",
+  "facebook": {
+    "message": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.\n\nTak wyglądają zakupy na Wigilię bez jednej listy: każdy pamięta coś innego i każdy myśli, że resztę wziął ktoś inny.\n\nW darmowym planerze Wigilii wpisujesz przy każdej potrawie, kto ją robi. Potem każdy wybiera swoje imię i widzi tylko swoją część listy zakupów, z ilościami na liczbę gości. Bez konta i bez instalowania:\nhttps://pawelszczeciak.github.io/welife-social/wigilia/?z=czat4-fb#n=6\n\nIlości są orientacyjne. Planer przygotowało WE.LIFE."
+  },
+  "youtube": {
+    "title": "Rodzinny czat przed Wigilią: trzy paczki maku, zero śledzi",
+    "description": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.\n\nTak wyglądają zakupy na Wigilię bez jednej listy: każdy pamięta coś innego i każdy myśli, że resztę wziął ktoś inny.\n\nW darmowym planerze Wigilii wpisujesz przy każdej potrawie, kto ją robi. Potem każdy wybiera swoje imię i widzi tylko swoją część listy zakupów, z ilościami na liczbę gości. Bez konta i bez instalowania:\nhttps://pawelszczeciak.github.io/welife-social/wigilia/?z=czat4-yt#n=6\n\nIlości są orientacyjne. Planer przygotowało WE.LIFE."
+  }
+}
