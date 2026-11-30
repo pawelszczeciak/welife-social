@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-11-29T12:12:28.794Z",
+  "collected_at": "2026-11-30T03:32:15.007Z",
   "instagram": {
     "followers": 3,
     "media_count": 93,
@@ -2333,6 +2333,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-11-29-1230-p05",
+        "id": "6b0c18125619eb41e9cf4aba",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7713556379167919393?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-11-29T11:38:03.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P05.mp4",
+        "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
+        "views": 722,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-11-28-1230-cz1",
         "id": "6b0ac01c930264682e3ebc4e",
         "permalink": "https://www.tiktok.com/@welife.world/video/7713185319184633121?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2391,7 +2407,7 @@
         "slot": "12:30",
         "media": "P02.mp4",
         "hook": "Spaghetti z sosem pomidorowym i bazylią: 20 minut, 14 g białka",
-        "views": 265,
+        "views": 266,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -2615,7 +2631,7 @@
         "slot": "12:30",
         "media": "R27.mp4",
         "hook": "W jakim języku gotujecie w domu? Napisz w komentarzu.",
-        "views": 240,
+        "views": 241,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3305,6 +3321,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-11-29-1230-p05",
+        "id": "6b0c19423c433f01903ee2e4",
+        "permalink": "https://www.youtube.com/watch?v=293yB_MZGa0",
+        "published_at": "2026-11-29T11:38:35.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P05.mp4",
+        "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
+        "views": 135,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-11-28-1230-cz1",
         "id": "6b0af28d68c237a78004e542",
         "permalink": "https://www.youtube.com/watch?v=SmjkUgX42VY",
@@ -3315,7 +3347,7 @@
         "slot": "12:30",
         "media": "CZ1.mp4",
         "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
-        "views": 308,
+        "views": 510,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3331,7 +3363,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 181,
+        "views": 189,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3347,7 +3379,7 @@
         "slot": "12:30",
         "media": "W2.mp4",
         "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15.",
-        "views": 37,
+        "views": 36,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3379,7 +3411,7 @@
         "slot": "12:30",
         "media": "P01.mp4",
         "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 243,
+        "views": 245,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3459,7 +3491,7 @@
         "slot": "18:30",
         "media": "R37.mp4",
         "hook": "Ile aplikacji masz do jedzenia i zakupów? Napisz liczbę w komentarzu.",
-        "views": 17,
+        "views": 19,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4180,13 +4212,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 61,
+      "posts": 62,
       "by_kind": {
         "reel": {
-          "n": 61,
-          "median": 271,
-          "total": 25686,
-          "likes": 38,
+          "n": 62,
+          "median": 272.5,
+          "total": 26410,
+          "likes": 40,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4194,10 +4226,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 47,
+          "n": 48,
           "median": 271,
-          "total": 20257,
-          "likes": 36,
+          "total": 20981,
+          "likes": 38,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4214,10 +4246,10 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 23,
-          "median": 274,
-          "total": 10505,
-          "likes": 18,
+          "n": 24,
+          "median": 274.5,
+          "total": 11229,
+          "likes": 20,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4393,12 +4425,12 @@
     },
     "youtube": {
       "metric": "views",
-      "posts": 27,
+      "posts": 28,
       "by_kind": {
         "reel": {
-          "n": 27,
-          "median": 65,
-          "total": 2701,
+          "n": 28,
+          "median": 65.5,
+          "total": 3049,
           "likes": 2,
           "comments": 0,
           "saved": 0,
@@ -4407,9 +4439,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 27,
-          "median": 65,
-          "total": 2701,
+          "n": 28,
+          "median": 65.5,
+          "total": 3049,
           "likes": 2,
           "comments": 0,
           "saved": 0,
@@ -4418,9 +4450,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 15,
-          "median": 68,
-          "total": 1851,
+          "n": 16,
+          "median": 71,
+          "total": 2197,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4429,7 +4461,7 @@
         "18:30": {
           "n": 9,
           "median": 53,
-          "total": 748,
+          "total": 750,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4465,6 +4497,16 @@
       },
       "top": [
         {
+          "key": "2026-11-28-1230-cz1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 510,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie."
+        },
+        {
           "key": "2026-11-14-1230-r12",
           "kind": "reel",
           "lang": "pl",
@@ -4485,21 +4527,11 @@
           "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B."
         },
         {
-          "key": "2026-11-28-1230-cz1",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 308,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie."
-        },
-        {
           "key": "2026-11-24-1230-p01",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 243,
+          "views": 245,
           "likes": 0,
           "shares": 0,
           "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
@@ -4509,7 +4541,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 181,
+          "views": 189,
           "likes": 0,
           "shares": 0,
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
@@ -4551,7 +4583,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "18:30",
-          "views": 17,
+          "views": 19,
           "likes": 0,
           "shares": 0,
           "hook": "Ile aplikacji masz do jedzenia i zakupów? Napisz liczbę w komentarzu."
@@ -4570,7 +4602,7 @@
     }
   },
   "api_usage": {
-    "app": "{\"call_count\":2,\"total_cputime\":0,\"total_time\":1}",
+    "app": "{\"call_count\":0,\"total_cputime\":0,\"total_time\":0}",
     "buc": "{\"1306038305932559\":[{\"type\":\"pages\",\"call_count\":1,\"total_cputime\":1,\"total_time\":1,\"estimated_time_to_regain_access\":0}]}"
   }
 }
