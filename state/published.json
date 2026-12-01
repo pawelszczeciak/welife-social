@@ -2866,5 +2866,20 @@
     "permalink": "https://www.youtube.com/watch?v=stSS49kvUFI",
     "published_at": "2026-11-30T11:38:32.406Z",
     "updated_at": "2026-11-30T11:37:25.618Z"
+  },
+  "2026-12-01-1230-w1:facebook": {
+    "attempts": 1,
+    "status": "published",
+    "id": "1306038305932559_122130006807483309",
+    "published_at": "2026-12-01T11:32:26.930Z",
+    "updated_at": "2026-12-01T11:31:27.583Z"
+  },
+  "2026-12-01-1230-w1:instagram": {
+    "attempts": 1,
+    "status": "published",
+    "id": "17915491155563127",
+    "permalink": "https://www.instagram.com/p/DgZ4RsFjNAN/",
+    "published_at": "2026-12-01T11:32:14.294Z",
+    "updated_at": "2026-12-01T11:31:27.583Z"
   }
 }
