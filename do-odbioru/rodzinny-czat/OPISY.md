@@ -1,14 +1,14 @@
-# „Rodzinny czat przed Wigilią”: odcinki 1–3 w kolejce, odcinki 4–5 do akceptacji
+# „Rodzinny czat przed Wigilią”: pięć odcinków, wszystkie zaakceptowane
 
 Stan na 24.11.2026, późnym wieczorem: właściciel zaakceptował serię („tak, wstaw do kolejki”).
 Odcinek 1 jest w kolejce na 28.11, odcinek 2 na 30.11, odcinek 3 na 3.12, każdy o 12:30 (`queue/…-cz1.json`, `-cz2`, `-cz3`).
 Tylko język polski, bez cen, bez płatnej promocji, bez sklepów i bez obietnic o funkcjach aplikacji.
 Ten katalog zostaje jako archiwum plików i opisów.
 
-**Stan na 29.11.2026: odcinki 4 i 5 są do akceptacji i nie są w kolejce.** Powstały, bo pierwszy odcinek po dobie
-miał 706 wyświetleń na TikToku i 308 na YouTube, przy medianie dotychczasowych rolek 263 i 60.
-Proponowane terminy: odcinek 4 w piątek 4.12, odcinek 5 we wtorek 8.12, w miejsce karuzel-quizów K10 i K12.
-To wymaga zgody właściciela, bo zmienia zaplanowane pozycje.
+**Stan na 2.12.2026: właściciel zaakceptował odcinki 4 i 5** („jedziemy ze wszystkim po kolei”). Odcinek 4 jest w kolejce
+na piątek 4.12, odcinek 5 na wtorek 8.12, oba o 12:30 (`queue/…-cz4.json`, `-cz5.json`). Zastąpiły karuzele-quizy K10 i K12,
+które przeszły do `held/zapas-2026-11/`. Odcinki powstały, bo pierwszy po dobie miał 706 wyświetleń na TikToku
+i 308 na YouTube, przy medianie dotychczasowych rolek 263 i 60.
 
 Rozmowy są scenkami, nie cytatami: imiona i wypowiedzi są wymyślone. Liczby na ekranach końcowych pochodzą z planera
 i stron-odpowiedzi (odczyt 24.11.2026). W filmach nie ma zdjęć ani obrazów z AI; podkład i dźwięki wiadomości generuje własny kod.
@@ -20,8 +20,8 @@ i stron-odpowiedzi (odczyt 24.11.2026). W filmach nie ma zdjęć ani obrazów z 
 | `czat-1-kto-robi-barszcz.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 1 |
 | `czat-2-w-tym-roku-skromnie.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 2 |
 | `czat-3-ile-pierogow.mp4` | 1080×1920, 15,2 s, z dźwiękiem | odc. 3 |
-| `czat-4-trzy-paczki-maku.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 4, do akceptacji |
-| `czat-5-kiedy-lepimy-uszka.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 5, do akceptacji |
+| `czat-4-trzy-paczki-maku.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 4, w kolejce na 4.12 |
+| `czat-5-kiedy-lepimy-uszka.mp4` | 1080×1920, 15,1 s, z dźwiękiem | odc. 5, w kolejce na 8.12 |
 | `czat-N-okladka.jpg` | 1080×1920 | okładki (koniec rozmowy) |
 | `czat-4-wpis-do-kolejki.json`, `czat-5-wpis-do-kolejki.json` | JSON | gotowe wpisy do kolejki, sprawdzone walidatorem publikatora |
 
@@ -169,7 +169,7 @@ Ile pierogów lepi się u Was? Napiszcie w komentarzu.
 
 YouTube: tytuł `Ile pierogów na 10 osób? Babcia: 200. Planer: 60`, opis jak na Facebooku z dopiskiem `?z=czat3-yt#n=10`.
 
-## Odcinek 4: „Trzy paczki maku” (do akceptacji)
+## Odcinek 4: „Trzy paczki maku” (4.12)
 
 Napis nad rozmową: „Zakupy bez listy.”
 
@@ -217,7 +217,7 @@ Ilości są orientacyjne. Planer przygotowało WE.LIFE.
 
 YouTube: tytuł `Rodzinny czat przed Wigilią: trzy paczki maku, zero śledzi`, opis jak na Facebooku z dopiskiem `?z=czat4-yt#n=6`.
 
-## Odcinek 5: „Kiedy lepimy uszka?” (do akceptacji)
+## Odcinek 5: „Kiedy lepimy uszka?” (8.12)
 
 Napis nad rozmową: „Wszyscy gotują w Wigilię rano.”
 
@@ -293,6 +293,8 @@ P04 na 7.12, K12 na 8.12, P07 na 9.12.
 | 28.11 (piątek) | P04 zupa pomidorowa | odc. 1 „Kto robi barszcz?” |
 | 30.11 (niedziela) | K12 karuzela | odc. 2 „W tym roku skromnie” |
 | 3.12 (środa) | P07 dorsz | odc. 3 „Ile pierogów?” |
+| 4.12 (piątek) | K10 karuzela-quiz (do wstrzymanych) | odc. 4 „Trzy paczki maku”, zgoda z 2.12 |
+| 8.12 (wtorek) | K12 karuzela-quiz (do wstrzymanych) | odc. 5 „Kiedy lepimy uszka?”, zgoda z 2.12 |
 
 ## Źródła
 

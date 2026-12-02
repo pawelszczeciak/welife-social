@@ -33,3 +33,6 @@ miały na TikToku ok. 250 wyświetleń każda i nie przyniosły obserwujących.
 
 W tym katalogu leżą pozycje zaplanowane wcześniej na 24.11–2.12 (rolki R43–R60, karty C14–C17, quizy K9, K11, K13).
 Pliki media zostały w `media/`. Można je przywrócić pojedynczo: nowe `publish_at` i `id`, przeniesienie do `queue/`.
+
+2.12.2026 doszły tu dwie karuzele-quizy, K10 (była na 4.12) i K12 (była na 8.12). Właściciel zgodził się zastąpić je
+odcinkami 4 i 5 serii „Rodzinny czat”, bo karuzele wychodzą tylko na Instagram i Facebook, gdzie nie mają odbioru.
