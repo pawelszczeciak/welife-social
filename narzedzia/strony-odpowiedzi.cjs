@@ -401,6 +401,9 @@ ${inneStrony(rel, "plan-przygotowan/")}`;
     fs.writeFileSync(plik, s.html);
   }
   const adresy = [BAZA, ...strony.map((s) => BAZA + s.sciezka)];
+  // „Plan tygodnia” leży obok planera Wigilii. Trafia do mapy strony tylko wtedy, gdy nie jest ukryty przed wyszukiwarkami.
+  const tydzien = path.join(SITE, "tydzien/index.html");
+  if (fs.existsSync(tydzien) && !/name="robots"[^>]*noindex/.test(fs.readFileSync(tydzien, "utf8"))) adresy.push(BAZA.replace(/wigilia\/$/, "tydzien/"));
   fs.writeFileSync(path.join(SITE, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${adresy.map((u) => `  <url><loc>${u}</loc><lastmod>${DZIS}</lastmod></url>`).join("\n")}
