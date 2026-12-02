@@ -1,12 +1,32 @@
 {
-  "collected_at": "2026-12-01T03:39:36.371Z",
+  "collected_at": "2026-12-02T03:36:42.514Z",
   "instagram": {
     "followers": 3,
-    "media_count": 94,
+    "media_count": 96,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-01-1230-w1",
+        "id": "17915491155563127",
+        "permalink": "https://www.instagram.com/p/DgZ4RsFjNAN/",
+        "published_at": "2026-12-01T11:32:08+0000",
+        "kind": "carousel",
+        "type": "carousel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "W1-01.jpg",
+        "hook": "Wigilia na 8 osób: lista zakupów z ilościami i plan gotowania na 3 dni",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-11-30-1230-cz2",
         "id": "18110828531209383",
@@ -2491,7 +2511,7 @@
         "slot": "18:30",
         "media": "R42.mp4",
         "hook": "O co zapytałbyś eNzi o 18:00? Napisz w komentarzu.",
-        "views": 238,
+        "views": 239,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -2779,7 +2799,7 @@
         "slot": "15:00",
         "media": "R28.mp4",
         "hook": "O której u Ciebie pada „co na obiad”? Napisz godzinę.",
-        "views": 246,
+        "views": 247,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3265,7 +3285,7 @@
         "slot": "07:45",
         "media": "R5.mp4",
         "hook": "Co najczęściej zostaje Ci w lodówce? Napisz w komentarzu.",
-        "views": 858,
+        "views": 860,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3383,7 +3403,7 @@
         "slot": "12:30",
         "media": "CZ2.mp4",
         "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku.",
-        "views": 88,
+        "views": 89,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3399,8 +3419,8 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 167,
-        "likes": 0,
+        "views": 177,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       },
@@ -3431,7 +3451,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 192,
+        "views": 193,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3841,8 +3861,17 @@
   "summary": {
     "instagram": {
       "metric": "likes",
-      "posts": 95,
+      "posts": 96,
       "by_kind": {
+        "carousel": {
+          "n": 13,
+          "median": 1,
+          "total": 10,
+          "likes": 10,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "reel": {
           "n": 66,
           "median": 0,
@@ -3860,20 +3889,11 @@
           "comments": 0,
           "saved": 0,
           "shares": 0
-        },
-        "carousel": {
-          "n": 12,
-          "median": 1,
-          "total": 10,
-          "likes": 10,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
         }
       },
       "by_lang": {
         "pl": {
-          "n": 69,
+          "n": 70,
           "median": 0,
           "total": 14,
           "likes": 14,
@@ -3893,7 +3913,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 25,
+          "n": 26,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4285,7 +4305,7 @@
         "reel": {
           "n": 63,
           "median": 274,
-          "total": 27165,
+          "total": 27169,
           "likes": 41,
           "comments": 0,
           "saved": 0,
@@ -4296,7 +4316,7 @@
         "pl": {
           "n": 49,
           "median": 271,
-          "total": 21736,
+          "total": 21740,
           "likes": 39,
           "comments": 0,
           "saved": 0,
@@ -4325,7 +4345,7 @@
         "18:30": {
           "n": 18,
           "median": 271,
-          "total": 6504,
+          "total": 6505,
           "likes": 15,
           "comments": 0,
           "saved": 0,
@@ -4352,7 +4372,7 @@
         "15:00": {
           "n": 7,
           "median": 515,
-          "total": 3061,
+          "total": 3062,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4369,8 +4389,8 @@
         },
         "07:45": {
           "n": 1,
-          "median": 858,
-          "total": 858,
+          "median": 860,
+          "total": 860,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4408,6 +4428,16 @@
           "hook": "Ile razy w tygodniu decydujesz, co na obiad? Napisz w komentarzu."
         },
         {
+          "key": "2026-11-06-0745-r5-tiktok",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "07:45",
+          "views": 860,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Co najczęściej zostaje Ci w lodówce? Napisz w komentarzu."
+        },
+        {
           "key": "2026-11-06-0730-r1-dzwiek",
           "kind": "reel",
           "lang": "pl",
@@ -4416,16 +4446,6 @@
           "likes": 1,
           "shares": 0,
           "hook": "Trzeci słoik passaty w szafce? Napisz, co u Ciebie najczęściej się dubluje."
-        },
-        {
-          "key": "2026-11-06-0745-r5-tiktok",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "07:45",
-          "views": 858,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Co najczęściej zostaje Ci w lodówce? Napisz w komentarzu."
         },
         {
           "key": "2026-11-07-1830-r15",
@@ -4498,8 +4518,8 @@
         "reel": {
           "n": 29,
           "median": 66,
-          "total": 3186,
-          "likes": 2,
+          "total": 3198,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4509,8 +4529,8 @@
         "pl": {
           "n": 29,
           "median": 66,
-          "total": 3186,
-          "likes": 2,
+          "total": 3198,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4520,8 +4540,8 @@
         "12:30": {
           "n": 17,
           "median": 74,
-          "total": 2333,
-          "likes": 1,
+          "total": 2345,
+          "likes": 2,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4609,7 +4629,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 192,
+          "views": 193,
           "likes": 0,
           "shares": 0,
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
