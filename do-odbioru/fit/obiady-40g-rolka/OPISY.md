@@ -1,11 +1,12 @@
-# „5 obiadów po 40 g białka”: rolka Fit do akceptacji właściciela
+# „5 obiadów po 40 g białka”: rolka Fit
 
-Stan na 26.11.2026: **do akceptacji, nie jest w kolejce**. Właściciel zlecił ją 26.11 („tak, przygotuj rolkę fit”).
+Stan na 2.12.2026: **zaakceptowana i w kolejce na piątek 1.01.2027, 12:30** (`queue/2027-01-01-1230-f2.json`).
+Właściciel zlecił ją 26.11 („tak, przygotuj rolkę fit”) i zaakceptował 2.12 razem z „Planem tygodnia”.
 To te same dania i te same liczby co zaakceptowana karuzela (`../obiady-40g/`), w formie 15-sekundowej rolki
 na TikToka, YouTube, Instagram i Facebook. Karuzela wyjdzie tylko na Instagramie i Facebooku, rolka niesie ten sam
 plan tam, gdzie konto ma najwięcej wyświetleń.
 
-Proponowany termin: **piątek 1.01.2027, 12:30**, dzień przed karuzelą (sobota 2.01, 12:30). W Nowy Rok ludzie mają
+Termin: **piątek 1.01.2027, 12:30**, dzień przed karuzelą (sobota 2.01, 12:30). W Nowy Rok ludzie mają
 czas i myślą o postanowieniach, a następnego dnia, gdy sklepy są otwarte, dostają pełną listę zakupów.
 
 Tylko język polski, bez cen, sklepów i płatnej promocji, bez kalorii, bez obietnic o zdrowiu i chudnięciu,
@@ -119,14 +120,13 @@ a wpis `ai_imagery: true`. Na zdjęciach widać dodatki, których nie ma w przep
 
 ## Co musi się stać przed publikacją
 
-1. Akceptacja tej rolki przez właściciela.
-2. Akceptacja „Planu tygodnia” (dziś ma `noindex` i nie prowadzi do niego żaden link); po niej planer staje się jawny.
-3. Link w bio Instagrama i TikToka prowadzi do planera tygodnia
+Rolka i „Plan tygodnia” są zaakceptowane (2.12.2026), planer jest jawny. Została jedna rzecz po stronie właściciela:
+przed 1.01 link w bio Instagrama i TikToka prowadzi do planera tygodnia
    (`https://pawelszczeciak.github.io/welife-social/tydzien/?z=ig-bio`, dla TikToka `?z=tt-bio`).
 
-## Gotowy wpis do kolejki
+## Wpis w kolejce
 
-`wpis-do-kolejki.json` przeszedł walidator publikatora dla Instagrama, Facebooka, TikToka i YouTube. Wstawienie:
+`wpis-do-kolejki.json` przeszedł walidator publikatora dla Instagrama, Facebooka, TikToka i YouTube. Został wstawiony 2.12.2026:
 
 1. skopiować `F2-rolka-5-obiadow-40g.mp4` do `media/F2.mp4` i `F2-okladka.jpg` do `media/F2-cover.jpg`,
 2. skopiować `wpis-do-kolejki.json` do `queue/2027-01-01-1230-f2.json` i uruchomić testy oraz `scripts/validate-queue.mjs`.

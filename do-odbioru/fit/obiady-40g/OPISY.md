@@ -1,9 +1,10 @@
 # „5 obiadów po 40 g białka”: karuzela Fit
 
-Stan na 26.11.2026: **zaakceptowana przez właściciela** („tak, karuzela fit zaakceptowana”). **Nie jest jeszcze w kolejce**,
-bo ostatni slajd i opis odsyłają do „Planu tygodnia”, a planer czeka na przegląd właściciela.
-Proponowany termin: **sobota 2.01.2027, 12:30**. To pierwszy dzień po Nowym Roku, w którym sklepy są otwarte,
-a lista zakupów obejmuje obiady od poniedziałku 4.01 do piątku 8.01.
+Stan na 2.12.2026: **zaakceptowana (26.11) i w kolejce na sobotę 2.01.2027, 12:30** (`queue/2027-01-02-1230-f1.json`).
+Właściciel zaakceptował 2.12 także „Plan tygodnia”, do którego odsyła ostatni slajd; planer jest od tego dnia jawny.
+Dzień wcześniej, 1.01, wychodzi rolka z tych samych dań (`../obiady-40g-rolka/`). 2 stycznia to pierwszy dzień po
+Nowym Roku, w którym sklepy są otwarte, a lista zakupów obejmuje obiady od poniedziałku 4.01 do piątku 8.01.
+
 Tylko język polski, bez cen, bez sklepów, bez płatnej promocji, bez obietnic o zdrowiu i chudnięciu, bez ekranów trybu „Fit i forma”.
 
 ## Pliki
@@ -129,17 +130,14 @@ i fasolkę przy steku. Dlatego opis mówi wprost, że to propozycja podania, a d
 
 ## Co jeszcze musi się stać przed publikacją
 
-1. ~~Akceptacja tej karuzeli przez właściciela.~~ Jest, 26.11.2026.
-2. Właściciel akceptuje „Plan tygodnia” (dziś ma `noindex` i nie prowadzi do niego żaden link). Po jego „tak” planer
-   staje się jawny i tego samego dnia karuzela trafia do kolejki.
-3. Przed publikacją link w bio Instagrama prowadzi do planera tygodnia
-   (`https://pawelszczeciak.github.io/welife-social/tydzien/?z=ig-bio`), bo opis mówi „Link masz w bio”.
+Jedna rzecz, po stronie właściciela: przed 1.01 link w bio Instagrama ma prowadzić do planera tygodnia
+(`https://pawelszczeciak.github.io/welife-social/tydzien/?z=ig-bio`), bo opis mówi „Link masz w bio”.
 
-## Gotowy wpis do kolejki
+## Wpis w kolejce
 
 `wpis-do-kolejki.json` w tym katalogu to kompletny wpis (karuzela, Instagram i Facebook, `ai_imagery: true`, bez
 Pinteresta, bo publikator przyjmuje tam tylko linki do welife.world). Przeszedł walidator publikatora dla obu platform.
-Wstawienie to dwa kroki:
+Został wstawiony 2.12.2026 w dwóch krokach:
 
 1. skopiować slajdy do `media/` pod nazwami `F1-01.jpg` … `F1-07.jpg` (w kolejności: okładka, plan, białko, lista 1,
    lista 2, przepis, cta),
