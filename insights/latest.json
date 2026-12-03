@@ -1,12 +1,32 @@
 {
-  "collected_at": "2026-12-02T03:36:42.514Z",
+  "collected_at": "2026-12-03T03:37:19.903Z",
   "instagram": {
-    "followers": 3,
-    "media_count": 96,
+    "followers": 4,
+    "media_count": 97,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-02-1230-p06",
+        "id": "18100576595123525",
+        "permalink": "https://www.instagram.com/reel/DgcdKAnhubx/",
+        "published_at": "2026-12-02T11:33:27+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P06.mp4",
+        "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
+        "likes": 1,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-01-1230-w1",
         "id": "17915491155563127",
@@ -18,7 +38,7 @@
         "slot": "12:30",
         "media": "W1-01.jpg",
         "hook": "Wigilia na 8 osób: lista zakupów z ilościami i plan gotowania na 3 dni",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -38,7 +58,7 @@
         "slot": "12:30",
         "media": "CZ2.mp4",
         "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku.",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -58,7 +78,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "likes": 0,
+        "likes": 2,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -78,7 +98,7 @@
         "slot": "12:30",
         "media": "CZ1.mp4",
         "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -398,7 +418,7 @@
         "slot": "08:30",
         "media": "K7-01.jpg",
         "hook": "Zakupy: jesteś A czy B? Wpisz w komentarzu swoje 4 litery.",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -1897,6 +1917,22 @@
     ],
     "posts": [
       {
+        "key": "2026-12-02-1230-p06",
+        "id": "2095968177725666",
+        "published_at": "2026-12-02T11:33:38+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P06.mp4",
+        "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
         "key": "2026-11-30-1230-cz2",
         "id": "1174695632187968",
         "published_at": "2026-11-30T11:38:11+0000",
@@ -2388,6 +2424,22 @@
     "followers": 1,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-02-1230-p06",
+        "id": "6b100b1eca0c99f08e309eaf",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7714668520382008609?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-02T11:33:46.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P06.mp4",
+        "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
+        "views": 690,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-11-30-1230-cz2",
         "id": "6b0d65f4d9d4c78197d6d35f",
@@ -3393,6 +3445,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-02-1230-p06",
+        "id": "6b100b15fb334c84866b4888",
+        "permalink": "https://www.youtube.com/watch?v=HwVOy1RyhMw",
+        "published_at": "2026-12-02T11:34:12.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P06.mp4",
+        "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
+        "views": 24,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-11-30-1230-cz2",
         "id": "6b0d657ff021bef4d509fcbd",
         "permalink": "https://www.youtube.com/watch?v=stSS49kvUFI",
@@ -3419,7 +3487,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 177,
+        "views": 182,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3451,7 +3519,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 193,
+        "views": 195,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3499,7 +3567,7 @@
         "slot": "12:30",
         "media": "P01.mp4",
         "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 247,
+        "views": 249,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3611,7 +3679,7 @@
         "slot": "18:30",
         "media": "R34.mp4",
         "hook": "Która to dziś Twoja szklanka wody? Napisz numer w komentarzu.",
-        "views": 48,
+        "views": 49,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3861,22 +3929,22 @@
   "summary": {
     "instagram": {
       "metric": "likes",
-      "posts": 96,
+      "posts": 97,
       "by_kind": {
-        "carousel": {
-          "n": 13,
-          "median": 1,
-          "total": 10,
-          "likes": 10,
+        "reel": {
+          "n": 67,
+          "median": 0,
+          "total": 24,
+          "likes": 24,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
-        "reel": {
-          "n": 66,
-          "median": 0,
-          "total": 19,
-          "likes": 19,
+        "carousel": {
+          "n": 13,
+          "median": 1,
+          "total": 12,
+          "likes": 12,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -3893,10 +3961,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 70,
+          "n": 71,
           "median": 0,
-          "total": 14,
-          "likes": 14,
+          "total": 21,
+          "likes": 21,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -3913,10 +3981,10 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 26,
+          "n": 27,
           "median": 0,
-          "total": 3,
-          "likes": 3,
+          "total": 9,
+          "likes": 9,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -3933,8 +4001,8 @@
         "08:30": {
           "n": 17,
           "median": 0,
-          "total": 2,
-          "likes": 2,
+          "total": 3,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4025,6 +4093,17 @@
           "hook": "Trzeci słoik passaty w szafce to nie przypadek. To lista zakupów pisana z pamięci."
         },
         {
+          "key": "2026-11-29-1230-p05",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 2,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
+        },
+        {
           "key": "2026-11-08-1230-r7",
           "kind": "reel",
           "lang": "pl",
@@ -4036,37 +4115,26 @@
           "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu."
         },
         {
-          "key": "2026-11-22-0830-k8",
+          "key": "2026-12-02-1230-p06",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 1,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
+        },
+        {
+          "key": "2026-12-01-1230-w1",
           "kind": "carousel",
           "lang": "pl",
-          "slot": "08:30",
+          "slot": "12:30",
           "likes": 1,
           "saved": null,
           "shares": null,
           "avg_watch_s": null,
-          "hook": "Który z tych 4 kroków robisz przed zakupami? Napisz numer w komentarzu."
-        },
-        {
-          "key": "2026-11-15-1500-r28",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "15:00",
-          "likes": 1,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "O której u Ciebie pada „co na obiad”? Napisz godzinę."
-        },
-        {
-          "key": "2026-11-13-1830-r21",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "likes": 1,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Czego nie znosisz w przepisach? Napisz w komentarzu."
+          "hook": "Wigilia na 8 osób: lista zakupów z ilościami i plan gotowania na 3 dni"
         }
       ],
       "bottom": [
@@ -4129,10 +4197,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 31,
+      "posts": 32,
       "by_kind": {
         "reel": {
-          "n": 31,
+          "n": 32,
           "median": 0,
           "total": 184,
           "likes": 0,
@@ -4143,7 +4211,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 29,
+          "n": 30,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4154,7 +4222,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 17,
+          "n": 18,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4225,6 +4293,16 @@
           "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
         },
         {
+          "key": "2026-12-02-1230-p06",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 0,
+          "likes": 0,
+          "shares": null,
+          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
+        },
+        {
           "key": "2026-11-30-1230-cz2",
           "kind": "reel",
           "lang": "pl",
@@ -4233,16 +4311,6 @@
           "likes": 0,
           "shares": null,
           "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku."
-        },
-        {
-          "key": "2026-11-29-1230-p05",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 0,
-          "likes": 0,
-          "shares": null,
-          "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
         }
       ],
       "bottom": [
@@ -4300,13 +4368,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 63,
+      "posts": 64,
       "by_kind": {
         "reel": {
-          "n": 63,
-          "median": 274,
-          "total": 27169,
-          "likes": 41,
+          "n": 64,
+          "median": 274.5,
+          "total": 27859,
+          "likes": 43,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4314,10 +4382,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 49,
-          "median": 271,
-          "total": 21740,
-          "likes": 39,
+          "n": 50,
+          "median": 272.5,
+          "total": 22430,
+          "likes": 41,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4334,10 +4402,10 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 25,
-          "median": 275,
-          "total": 11981,
-          "likes": 21,
+          "n": 26,
+          "median": 277,
+          "total": 12671,
+          "likes": 23,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4513,12 +4581,12 @@
     },
     "youtube": {
       "metric": "views",
-      "posts": 29,
+      "posts": 30,
       "by_kind": {
         "reel": {
-          "n": 29,
-          "median": 66,
-          "total": 3198,
+          "n": 30,
+          "median": 65.5,
+          "total": 3232,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4527,9 +4595,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 29,
-          "median": 66,
-          "total": 3198,
+          "n": 30,
+          "median": 65.5,
+          "total": 3232,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4538,9 +4606,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 17,
-          "median": 74,
-          "total": 2345,
+          "n": 18,
+          "median": 71,
+          "total": 2378,
           "likes": 2,
           "comments": 0,
           "saved": 0,
@@ -4549,7 +4617,7 @@
         "18:30": {
           "n": 9,
           "median": 53,
-          "total": 751,
+          "total": 752,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4619,7 +4687,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 247,
+          "views": 249,
           "likes": 0,
           "shares": 0,
           "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
@@ -4629,7 +4697,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 193,
+          "views": 195,
           "likes": 0,
           "shares": 0,
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
@@ -4677,14 +4745,14 @@
           "hook": "Ile aplikacji masz do jedzenia i zakupów? Napisz liczbę w komentarzu."
         },
         {
-          "key": "2026-11-18-1830-r32",
+          "key": "2026-12-02-1230-p06",
           "kind": "reel",
           "lang": "pl",
-          "slot": "18:30",
-          "views": 35,
+          "slot": "12:30",
+          "views": 24,
           "likes": 0,
           "shares": 0,
-          "hook": "Liczby na ekranie czy jedzenie bez liczenia? Napisz A albo B."
+          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
         }
       ]
     }
