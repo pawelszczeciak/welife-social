@@ -1,12 +1,32 @@
 {
-  "collected_at": "2026-12-03T03:37:19.903Z",
+  "collected_at": "2026-12-04T03:30:34.624Z",
   "instagram": {
     "followers": 4,
-    "media_count": 97,
+    "media_count": 98,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-03-1230-cz3",
+        "id": "17997177096083666",
+        "permalink": "https://www.instagram.com/reel/DgfB7RNMYCh/",
+        "published_at": "2026-12-03T11:33:02+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ3.mp4",
+        "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60.",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-02-1230-p06",
         "id": "18100576595123525",
@@ -18,7 +38,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -38,7 +58,7 @@
         "slot": "12:30",
         "media": "W1-01.jpg",
         "hook": "Wigilia na 8 osób: lista zakupów z ilościami i plan gotowania na 3 dni",
-        "likes": 1,
+        "likes": 2,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -1917,6 +1937,22 @@
     ],
     "posts": [
       {
+        "key": "2026-12-03-1230-cz3",
+        "id": "1513587980667136",
+        "published_at": "2026-12-03T11:33:11+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ3.mp4",
+        "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60.",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
         "key": "2026-12-02-1230-p06",
         "id": "2095968177725666",
         "published_at": "2026-12-02T11:33:38+0000",
@@ -2425,6 +2461,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-03-1230-cz3",
+        "id": "6b115f1d6a225346da982610",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7715039493547461921?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-03T11:33:19.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ3.mp4",
+        "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60.",
+        "views": 269,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-02-1230-p06",
         "id": "6b100b1eca0c99f08e309eaf",
         "permalink": "https://www.tiktok.com/@welife.world/video/7714668520382008609?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2435,7 +2487,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 690,
+        "views": 692,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -2979,7 +3031,7 @@
         "slot": "12:30",
         "media": "R10.mp4",
         "hook": "O której zwykle decydujesz, co na obiad? Napisz godzinę w komentarzu.",
-        "views": 782,
+        "views": 783,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3445,6 +3497,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-03-1230-cz3",
+        "id": "6b11600990ce4ea786331274",
+        "permalink": "https://www.youtube.com/watch?v=Ci1y_r4ftsE",
+        "published_at": "2026-12-03T11:33:48.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ3.mp4",
+        "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60.",
+        "views": 108,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-02-1230-p06",
         "id": "6b100b15fb334c84866b4888",
         "permalink": "https://www.youtube.com/watch?v=HwVOy1RyhMw",
@@ -3455,7 +3523,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 24,
+        "views": 37,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3487,7 +3555,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 182,
+        "views": 185,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3503,7 +3571,7 @@
         "slot": "12:30",
         "media": "CZ1.mp4",
         "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
-        "views": 521,
+        "views": 520,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3519,7 +3587,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 195,
+        "views": 196,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3567,7 +3635,7 @@
         "slot": "12:30",
         "media": "P01.mp4",
         "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 249,
+        "views": 250,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3929,13 +3997,13 @@
   "summary": {
     "instagram": {
       "metric": "likes",
-      "posts": 97,
+      "posts": 98,
       "by_kind": {
         "reel": {
-          "n": 67,
+          "n": 68,
           "median": 0,
-          "total": 24,
-          "likes": 24,
+          "total": 25,
+          "likes": 25,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -3943,8 +4011,8 @@
         "carousel": {
           "n": 13,
           "median": 1,
-          "total": 12,
-          "likes": 12,
+          "total": 13,
+          "likes": 13,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -3961,10 +4029,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 71,
+          "n": 72,
           "median": 0,
-          "total": 21,
-          "likes": 21,
+          "total": 23,
+          "likes": 23,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -3981,10 +4049,10 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 27,
+          "n": 28,
           "median": 0,
-          "total": 9,
-          "likes": 9,
+          "total": 11,
+          "likes": 11,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4093,6 +4161,28 @@
           "hook": "Trzeci słoik passaty w szafce to nie przypadek. To lista zakupów pisana z pamięci."
         },
         {
+          "key": "2026-12-02-1230-p06",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 2,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
+        },
+        {
+          "key": "2026-12-01-1230-w1",
+          "kind": "carousel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 2,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Wigilia na 8 osób: lista zakupów z ilościami i plan gotowania na 3 dni"
+        },
+        {
           "key": "2026-11-29-1230-p05",
           "kind": "reel",
           "lang": "pl",
@@ -4113,28 +4203,6 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu."
-        },
-        {
-          "key": "2026-12-02-1230-p06",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "likes": 1,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
-        },
-        {
-          "key": "2026-12-01-1230-w1",
-          "kind": "carousel",
-          "lang": "pl",
-          "slot": "12:30",
-          "likes": 1,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Wigilia na 8 osób: lista zakupów z ilościami i plan gotowania na 3 dni"
         }
       ],
       "bottom": [
@@ -4197,10 +4265,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 32,
+      "posts": 33,
       "by_kind": {
         "reel": {
-          "n": 32,
+          "n": 33,
           "median": 0,
           "total": 184,
           "likes": 0,
@@ -4211,7 +4279,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 30,
+          "n": 31,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4222,7 +4290,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 18,
+          "n": 19,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4293,6 +4361,16 @@
           "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
         },
         {
+          "key": "2026-12-03-1230-cz3",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 0,
+          "likes": 0,
+          "shares": null,
+          "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60."
+        },
+        {
           "key": "2026-12-02-1230-p06",
           "kind": "reel",
           "lang": "pl",
@@ -4301,16 +4379,6 @@
           "likes": 0,
           "shares": null,
           "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
-        },
-        {
-          "key": "2026-11-30-1230-cz2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 0,
-          "likes": 0,
-          "shares": null,
-          "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku."
         }
       ],
       "bottom": [
@@ -4368,12 +4436,12 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 64,
+      "posts": 65,
       "by_kind": {
         "reel": {
-          "n": 64,
-          "median": 274.5,
-          "total": 27859,
+          "n": 65,
+          "median": 274,
+          "total": 28131,
           "likes": 43,
           "comments": 0,
           "saved": 0,
@@ -4382,9 +4450,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 50,
-          "median": 272.5,
-          "total": 22430,
+          "n": 51,
+          "median": 271,
+          "total": 22702,
           "likes": 41,
           "comments": 0,
           "saved": 0,
@@ -4402,9 +4470,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 26,
-          "median": 277,
-          "total": 12671,
+          "n": 27,
+          "median": 275,
+          "total": 12943,
           "likes": 23,
           "comments": 0,
           "saved": 0,
@@ -4581,12 +4649,12 @@
     },
     "youtube": {
       "metric": "views",
-      "posts": 30,
+      "posts": 31,
       "by_kind": {
         "reel": {
-          "n": 30,
-          "median": 65.5,
-          "total": 3232,
+          "n": 31,
+          "median": 66,
+          "total": 3357,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4595,9 +4663,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 30,
-          "median": 65.5,
-          "total": 3232,
+          "n": 31,
+          "median": 66,
+          "total": 3357,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4606,9 +4674,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 18,
-          "median": 71,
-          "total": 2378,
+          "n": 19,
+          "median": 74,
+          "total": 2503,
           "likes": 2,
           "comments": 0,
           "saved": 0,
@@ -4657,7 +4725,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 521,
+          "views": 520,
           "likes": 0,
           "shares": 0,
           "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie."
@@ -4687,7 +4755,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 249,
+          "views": 250,
           "likes": 0,
           "shares": 0,
           "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
@@ -4697,7 +4765,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 195,
+          "views": 196,
           "likes": 0,
           "shares": 0,
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
@@ -4745,14 +4813,14 @@
           "hook": "Ile aplikacji masz do jedzenia i zakupów? Napisz liczbę w komentarzu."
         },
         {
-          "key": "2026-12-02-1230-p06",
+          "key": "2026-11-18-1830-r32",
           "kind": "reel",
           "lang": "pl",
-          "slot": "12:30",
-          "views": 24,
+          "slot": "18:30",
+          "views": 35,
           "likes": 0,
           "shares": 0,
-          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
+          "hook": "Liczby na ekranie czy jedzenie bez liczenia? Napisz A albo B."
         }
       ]
     }
