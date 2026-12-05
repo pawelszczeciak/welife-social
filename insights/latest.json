@@ -1,12 +1,32 @@
 {
-  "collected_at": "2026-12-04T03:30:34.624Z",
+  "collected_at": "2026-12-05T03:29:18.187Z",
   "instagram": {
     "followers": 4,
-    "media_count": 98,
+    "media_count": 99,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-04-1230-cz4",
+        "id": "17932665057181307",
+        "permalink": "https://www.instagram.com/reel/DghnZP3IAE3/",
+        "published_at": "2026-12-04T11:38:57+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ4.mp4",
+        "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-03-1230-cz3",
         "id": "17997177096083666",
@@ -1937,6 +1957,22 @@
     ],
     "posts": [
       {
+        "key": "2026-12-04-1230-cz4",
+        "id": "1496794695923392",
+        "published_at": "2026-12-04T11:39:06+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ4.mp4",
+        "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
         "key": "2026-12-03-1230-cz3",
         "id": "1513587980667136",
         "published_at": "2026-12-03T11:33:11+0000",
@@ -2461,6 +2497,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-04-1230-cz4",
+        "id": "6b12b19d9471cf8f90890f6f",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7715412108581539105?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-04T11:39:15.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ4.mp4",
+        "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.",
+        "views": 267,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-03-1230-cz3",
         "id": "6b115f1d6a225346da982610",
         "permalink": "https://www.tiktok.com/@welife.world/video/7715039493547461921?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2471,7 +2523,7 @@
         "slot": "12:30",
         "media": "CZ3.mp4",
         "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60.",
-        "views": 269,
+        "views": 393,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3497,6 +3549,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-04-1230-cz4",
+        "id": "6b12b0a1298ea390f5cb8184",
+        "permalink": "https://www.youtube.com/watch?v=qDODUTvYFgo",
+        "published_at": "2026-12-04T11:39:41.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "CZ4.mp4",
+        "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.",
+        "views": 75,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-03-1230-cz3",
         "id": "6b11600990ce4ea786331274",
         "permalink": "https://www.youtube.com/watch?v=Ci1y_r4ftsE",
@@ -3507,7 +3575,7 @@
         "slot": "12:30",
         "media": "CZ3.mp4",
         "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60.",
-        "views": 108,
+        "views": 88,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3523,7 +3591,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 37,
+        "views": 38,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3539,7 +3607,7 @@
         "slot": "12:30",
         "media": "CZ2.mp4",
         "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku.",
-        "views": 89,
+        "views": 90,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3603,7 +3671,7 @@
         "slot": "12:30",
         "media": "W2.mp4",
         "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15.",
-        "views": 36,
+        "views": 37,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3635,7 +3703,7 @@
         "slot": "12:30",
         "media": "P01.mp4",
         "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 250,
+        "views": 251,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3997,10 +4065,10 @@
   "summary": {
     "instagram": {
       "metric": "likes",
-      "posts": 98,
+      "posts": 99,
       "by_kind": {
         "reel": {
-          "n": 68,
+          "n": 69,
           "median": 0,
           "total": 25,
           "likes": 25,
@@ -4029,7 +4097,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 72,
+          "n": 73,
           "median": 0,
           "total": 23,
           "likes": 23,
@@ -4049,7 +4117,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 28,
+          "n": 29,
           "median": 0,
           "total": 11,
           "likes": 11,
@@ -4265,10 +4333,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 33,
+      "posts": 34,
       "by_kind": {
         "reel": {
-          "n": 33,
+          "n": 34,
           "median": 0,
           "total": 184,
           "likes": 0,
@@ -4279,7 +4347,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 31,
+          "n": 32,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4290,7 +4358,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 19,
+          "n": 20,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4361,6 +4429,16 @@
           "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
         },
         {
+          "key": "2026-12-04-1230-cz4",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 0,
+          "likes": 0,
+          "shares": null,
+          "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt."
+        },
+        {
           "key": "2026-12-03-1230-cz3",
           "kind": "reel",
           "lang": "pl",
@@ -4369,16 +4447,6 @@
           "likes": 0,
           "shares": null,
           "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60."
-        },
-        {
-          "key": "2026-12-02-1230-p06",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 0,
-          "likes": 0,
-          "shares": null,
-          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
         }
       ],
       "bottom": [
@@ -4436,13 +4504,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 65,
+      "posts": 66,
       "by_kind": {
         "reel": {
-          "n": 65,
-          "median": 274,
-          "total": 28131,
-          "likes": 43,
+          "n": 66,
+          "median": 274.5,
+          "total": 28522,
+          "likes": 44,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4450,10 +4518,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 51,
-          "median": 271,
-          "total": 22702,
-          "likes": 41,
+          "n": 52,
+          "median": 272.5,
+          "total": 23093,
+          "likes": 42,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4470,10 +4538,10 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 27,
-          "median": 275,
-          "total": 12943,
-          "likes": 23,
+          "n": 28,
+          "median": 277,
+          "total": 13334,
+          "likes": 24,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4649,12 +4717,12 @@
     },
     "youtube": {
       "metric": "views",
-      "posts": 31,
+      "posts": 32,
       "by_kind": {
         "reel": {
-          "n": 31,
-          "median": 66,
-          "total": 3357,
+          "n": 32,
+          "median": 66.5,
+          "total": 3416,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4663,9 +4731,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 31,
-          "median": 66,
-          "total": 3357,
+          "n": 32,
+          "median": 66.5,
+          "total": 3416,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4674,9 +4742,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 19,
-          "median": 74,
-          "total": 2503,
+          "n": 20,
+          "median": 74.5,
+          "total": 2562,
           "likes": 2,
           "comments": 0,
           "saved": 0,
@@ -4755,7 +4823,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 250,
+          "views": 251,
           "likes": 0,
           "shares": 0,
           "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
