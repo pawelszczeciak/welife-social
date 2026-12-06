@@ -111,7 +111,7 @@ Twoja rolka o 12:30: placki z cukinii.
 
 ## Niedziela 13.12: pierogi
 
-Twoja rolka: na razie nic w kolejce (dzisiejsza runda wieczorna ją uzupełni).
+Twoja rolka o 12:30: gulasz z indyka z kaszą gryczaną.
 
 **Gdzie szukać:** Instagram: `pierogi z kapustą i grzybami`, `#pierogi` · TikTok: `pierogi na wigilię` · YouTube Shorts: `lepienie pierogów`
 
