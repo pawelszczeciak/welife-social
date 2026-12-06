@@ -1,0 +1,113 @@
+# Rolki „Na żywo”: prawdziwe ujęcia (5 rolek do odbioru)
+
+Stan na 6.12.2026: **czekają na decyzję właściciela.** Nic z tego nie jest w kolejce.
+
+Odpowiedź na uwagę z 6.12 („te rolki są mega sztuczne i czerstwe”, „a co z aktywnością fizyczną”): zamiast scenki z czatu na morskim tle są prawdziwe ujęcia wideo na cały ekran z krótkimi napisami. Trzy rolki dotyczą aktywności, jedna zakupów, jedna planowania. Ok. 15 s, własny podkład, bez zdjęć AI (`ai_imagery: false`), bez ekranów aplikacji.
+
+Ujęcia pochodzą z Mixkit i mają licencję **Mixkit Stock Video Free License**, którą sprawdziłem na stronie każdego klipu. Pozwala ona na posty w mediach społecznościowych firmy i na YouTube, a przypis nie jest wymagany. Klipy z licencją Restricted (tylko użytek prywatny) są wykluczone. Lista klipów: welife-app `marketing/instagram/kampania/na-zywo/README.md`.
+
+Każde zdanie pochodzi z inwentarza funkcji (welife-app `marketing/instagram/kampania/funkcje/FUNKCJE.md`). Sprzęt sportowy: tylko Allegro, bo Codex potwierdził 6.12 w #941 `WELIFE_ALLEGRO_AFFILIATE_ENABLED=true` na produkcji. Decathlonu nie ma, bo wartości jego flagi nie da się odczytać (zmienna typu Secret).
+
+## Pliki
+
+| Rolka | Filar | Plik | Okładka |
+|---|---|---|---|
+| LA1 | Aktywność: bieg | `LA1.mp4` | `LA1-okladka.jpg` |
+| LA2 | Aktywność: trening w domu, sprzęt z Allegro | `LA2.mp4` | `LA2-okladka.jpg` |
+| LA3 | Aktywność: woda, waga, postępy | `LA3.mp4` | `LA3-okladka.jpg` |
+| LZ1 | Zakupy | `LZ1.mp4` | `LZ1-okladka.jpg` |
+| LP1 | Planowanie | `LP1.mp4` | `LP1-okladka.jpg` |
+
+Podgląd wszystkich: `arkusz-na-zywo.png` (jeden rząd na rolkę, po jednej klatce z każdego ujęcia).
+
+## Jeszcze lepiej: Twoje nagrania
+
+Stock jest prawdziwy, ale obcy. Najlepiej działałyby Twoje pionowe ujęcia po 3–5 s: wiązanie butów, zegarek po biegu, rozpakowywanie zakupów, otwarta lodówka, a przede wszystkim telefon w dłoni z prawdziwą listą zakupów WE.LIFE. Wrzuć je do folderu „nagrania” na Dysku albo tutaj, a podmienię nimi ujęcia z Mixkit.
+
+## Proponowany plan
+
+Zamiast rolek z czatem (do-odbioru/funkcje/): od 17.12 rolka „Na żywo” co drugi dzień, przeplatana przepisami: 17.12 LZ1, 19.12 LA1, 21.12 LA3, 27.12 LP1, 29.12 LA2. Wtedy rolka Fit F2 z 1.01 trafi na widzów, którzy już widzieli aktywność.
+
+## Opisy
+
+Instagram, TikTok, YouTube (pierwsza linia to tytuł YouTube): tekst niżej. Facebook: ten sam tekst, a zamiast zdania o bio link `https://welife.world/?utm_source=facebook&utm_medium=social&utm_campaign=<id wpisu>`. Pinterest: tytuł = pierwsza linia, opis = środkowy akapit + „Konto jest bezpłatne, bez karty.”
+
+### LA1: Bieg
+
+```
+5 km zrobione, ale gdzie to zapisać? Trening i jedzenie w jednym miejscu
+
+W trybie „Fit i forma” w WE.LIFE planujesz bieg w kalendarzu treningów, a po treningu odhaczasz sesję. Widzisz szacowane spalone kalorie, a obok kalorie i białko na dziś, więc łatwiej zbilansować jedzenie z ruchem. Spalone kalorie to szacunek, nie pomiar.
+
+Wyślij to osobie, z którą biegasz.
+
+Konto jest bezpłatne, bez karty. Link do WE.LIFE masz w bio @welife.world.
+
+Ujęcia w filmie są ilustracyjne (Mixkit).
+
+#bieganie #trening #fit
+```
+
+### LA2: Trening w domu i sprzęt z Allegro
+
+```
+Trening w domu? Sprzęt z Allegro i plan treningów w jednym miejscu
+
+W trybie „Fit i forma” w WE.LIFE zakładka „Sprzęt sportowy” prowadzi do Allegro, a zamówienie i płatność są na Allegro. Treningi planujesz w kalendarzu, wykonane sesje odhaczasz i widzisz szacowany wydatek energii obok tego, co jesz. Wydatek energii to szacunek, nie pomiar.
+
+Zapisz na start treningów w domu.
+
+Konto jest bezpłatne, bez karty. Link do WE.LIFE masz w bio @welife.world.
+
+Ujęcia w filmie są ilustracyjne (Mixkit).
+
+#treningwdomu #hantle #fit
+```
+
+### LA3: Woda, waga, postępy
+
+```
+Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku
+
+W WE.LIFE dopisujesz szklanki wody na bieżąco, także w rozmowie z eNzi. Pomiary wagi zapisujesz w Postępach i widzisz je na wykresie. Energię, makro i aktywność z dnia i tygodnia masz w jednym widoku.
+
+Wyślij to osobie, która zawsze zapomina o wodzie.
+
+Konto jest bezpłatne, bez karty. Link do WE.LIFE masz w bio @welife.world.
+
+Ujęcia w filmie są ilustracyjne (Mixkit).
+
+#woda #nawodnienie #zdrowenawyki
+```
+
+### LZ1: Zakupy
+
+```
+Zakupy bez zgadywania: lista z planu posiłków i oferty sklepów przy liście
+
+W WE.LIFE układasz plan posiłków, a lista zakupów układa się z niego sama i pomija to, co już masz w Spiżarni. Przy składnikach widzisz produkty sklepów partnerskich, a z listy jednym kliknięciem przechodzisz do oferty sklepu. Zamówienie i płatność są w sklepie partnera. Kupione odhaczasz, a po zakupach trafiają do Spiżarni.
+
+Wyślij to osobie, która robi u Was zakupy.
+
+Konto jest bezpłatne, bez karty. Link do WE.LIFE masz w bio @welife.world.
+
+Ujęcia w filmie są ilustracyjne (Mixkit).
+
+#listazakupów #zakupy #planposiłków
+```
+
+### LP1: Planowanie
+
+```
+Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania
+
+W WE.LIFE masz plan posiłków na dzień i tydzień, z przepisami krok po kroku. Lista zakupów układa się z planu, a zjedzony posiłek odhaczasz.
+
+Wyślij to osobie, która co wieczór pyta, co na obiad.
+
+Konto jest bezpłatne, bez karty. Link do WE.LIFE masz w bio @welife.world.
+
+Ujęcia w filmie są ilustracyjne (Mixkit).
+
+#coobiad #planposiłków #obiad
+```

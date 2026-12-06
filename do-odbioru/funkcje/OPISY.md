@@ -2,6 +2,8 @@
 
 Stan na 6.12.2026: **czekają na decyzję właściciela.** Nic z tego nie jest w kolejce.
 
+**Uwaga właściciela z 6.12: „te rolki są mega sztuczne i czerstwe”.** Zamiast nich proponuję serię z prawdziwymi ujęciami w `do-odbioru/na-zywo/`. Te pliki zostają tylko jako zapas; nie wchodzą do kolejki bez wyraźnej zgody.
+
 Format: scenka z czatu (wymyślona) → 4 korzyści „W WE.LIFE” → „Bezpłatne konto, bez karty. W BIO”. Ok. 15 s, własny podkład, bez ekranów aplikacji i bez zdjęć AI (`ai_imagery: false`). Każde zdanie pochodzi z inwentarza funkcji (welife-app `marketing/instagram/kampania/funkcje/FUNKCJE.md`): tylko to, co mówi dziś welife.world albo potwierdził odczyt produkcji.
 
 Hasło przewodnie (zgoda właściciela 6.12): „Plan, lista zakupów i oferty sklepów w jednym miejscu. Z listy jednym kliknięciem przechodzisz do oferty sklepu.”
