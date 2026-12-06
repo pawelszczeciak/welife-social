@@ -3012,6 +3012,11 @@
     "published_at": "2026-12-05T11:37:49.875Z",
     "updated_at": "2026-12-05T11:37:02.014Z"
   },
+  "2026-12-05-1230-p08:pinterest": {
+    "attempts": 0,
+    "status": "skipped_stale",
+    "updated_at": "2026-12-06T11:37:56.616Z"
+  },
   "2026-12-05-1230-p08:tiktok": {
     "attempts": 1,
     "status": "published",
@@ -3031,5 +3036,20 @@
     "permalink": "https://www.youtube.com/watch?v=UKpu-B7XoUw",
     "published_at": "2026-12-05T11:38:06.397Z",
     "updated_at": "2026-12-05T11:37:02.014Z"
+  },
+  "2026-12-06-1230-w3:facebook": {
+    "attempts": 1,
+    "status": "published",
+    "id": "1306038305932559_122131179189483309",
+    "published_at": "2026-12-06T11:38:57.480Z",
+    "updated_at": "2026-12-06T11:37:56.616Z"
+  },
+  "2026-12-06-1230-w3:instagram": {
+    "attempts": 1,
+    "status": "published",
+    "id": "18082082423741937",
+    "permalink": "https://www.instagram.com/p/Dgmw_sIjXPS/",
+    "published_at": "2026-12-06T11:38:43.050Z",
+    "updated_at": "2026-12-06T11:37:56.616Z"
   }
 }
