@@ -111,3 +111,21 @@ Ujęcia w filmie są ilustracyjne (Mixkit).
 
 #coobiad #planposiłków #obiad
 ```
+
+### LD1: Jeden dzień z WE.LIFE (8 funkcji w 18 s; do decyzji, poza kolejką)
+
+Szybki montaż „dzień z życia”: 8 ujęć po 1,7 s, przy każdym godzina i jedna funkcja (plan dnia, lista z planu, Spiżarnia, przepis krok po kroku, kalendarz treningów, szacowane spalone kalorie, woda, bilans dnia). Proponowany termin: 23.12, 12:30.
+
+```
+Jeden dzień, jedna aplikacja: plan, zakupy, Spiżarnia, trening i woda w WE.LIFE
+
+Rano masz plan posiłków na dziś, przed zakupami listę ułożoną z planu, a kupione produkty po zakupach trafiają do Spiżarni. Obiad gotujesz z przepisu krok po kroku. Bieg planujesz w kalendarzu treningów i widzisz szacowane spalone kalorie, a wieczorem wodę, kalorie i aktywność z całego dnia masz w jednym widoku. Spalone kalorie to szacunek, nie pomiar.
+
+Który moment dnia jest u Ciebie najbardziej chaotyczny? Napisz w komentarzu.
+
+Konto jest bezpłatne, bez karty. Link do WE.LIFE masz w bio @welife.world.
+
+Ujęcia w filmie są ilustracyjne (Mixkit).
+
+#planposiłków #listazakupów #trening
+```
