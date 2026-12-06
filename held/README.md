@@ -6,6 +6,10 @@ na produkcji (`WELIFE_WEBEPARTNERS_AFFILIATE_ENABLED=true`, Bee osobno). Wtedy: 
 i `id` z datą, przenieś plik do `queue/` i dodaj pliki media (R17, K5 z welife-app).
 Każdy post ujawnia linki partnerskie i możliwą prowizję.
 
+**6.12.2026:** właściciel napisał, że sklepy są podpięte i mają być widoczne w postach. Od tego dnia opisy rolek-przepisów
+mówią ogólnie o produktach sklepów partnerskich na liście (tak jak strona welife.world). Posty wymieniające konkretne sklepy
+z tego katalogu nadal czekają, aż wiadomo, które sklepy są włączone na produkcji (nagranie ekranu: `do-odbioru/sklepy/NAGRANIE.md`).
+
 ## Wersje angielskie (`en/`), wstrzymane 11.11.2026
 
 Decyzja właściciela: jedno konto = jeden język. Na obecnych kontach (@welife.world na Instagramie i TikToku,
