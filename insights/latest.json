@@ -1,12 +1,32 @@
 {
-  "collected_at": "2026-12-05T03:29:18.187Z",
+  "collected_at": "2026-12-06T03:30:14.343Z",
   "instagram": {
     "followers": 4,
-    "media_count": 99,
+    "media_count": 100,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-05-1230-p08",
+        "id": "18094856501302587",
+        "permalink": "https://www.instagram.com/reel/DgkMCx0qO4f/",
+        "published_at": "2026-12-05T11:37:41+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P08.mp4",
+        "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-04-1230-cz4",
         "id": "17932665057181307",
@@ -1957,6 +1977,22 @@
     ],
     "posts": [
       {
+        "key": "2026-12-05-1230-p08",
+        "id": "1175717874982570",
+        "published_at": "2026-12-05T11:37:50+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P08.mp4",
+        "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
         "key": "2026-12-04-1230-cz4",
         "id": "1496794695923392",
         "published_at": "2026-12-04T11:39:06+0000",
@@ -2497,6 +2533,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-05-1230-p08",
+        "id": "6b1403480efd242be1484332",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7715782860392631591?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-05T11:37:59.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P08.mp4",
+        "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
+        "views": 286,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-04-1230-cz4",
         "id": "6b12b19d9471cf8f90890f6f",
         "permalink": "https://www.tiktok.com/@welife.world/video/7715412108581539105?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2507,7 +2559,7 @@
         "slot": "12:30",
         "media": "CZ4.mp4",
         "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.",
-        "views": 267,
+        "views": 268,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -2603,7 +2655,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 1083,
+        "views": 1084,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -3549,6 +3601,22 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-05-1230-p08",
+        "id": "6b140347c160285ff169d2e2",
+        "permalink": "https://www.youtube.com/watch?v=UKpu-B7XoUw",
+        "published_at": "2026-12-05T11:38:27.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P08.mp4",
+        "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
+        "views": 78,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-04-1230-cz4",
         "id": "6b12b0a1298ea390f5cb8184",
         "permalink": "https://www.youtube.com/watch?v=qDODUTvYFgo",
@@ -3591,7 +3659,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 38,
+        "views": 39,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3607,7 +3675,7 @@
         "slot": "12:30",
         "media": "CZ2.mp4",
         "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku.",
-        "views": 90,
+        "views": 91,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3623,7 +3691,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 185,
+        "views": 187,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4065,10 +4133,10 @@
   "summary": {
     "instagram": {
       "metric": "likes",
-      "posts": 99,
+      "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 69,
+          "n": 70,
           "median": 0,
           "total": 25,
           "likes": 25,
@@ -4097,7 +4165,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 73,
+          "n": 74,
           "median": 0,
           "total": 23,
           "likes": 23,
@@ -4117,7 +4185,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 29,
+          "n": 30,
           "median": 0,
           "total": 11,
           "likes": 11,
@@ -4333,10 +4401,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 34,
+      "posts": 35,
       "by_kind": {
         "reel": {
-          "n": 34,
+          "n": 35,
           "median": 0,
           "total": 184,
           "likes": 0,
@@ -4347,7 +4415,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 32,
+          "n": 33,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4358,7 +4426,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 20,
+          "n": 21,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4429,6 +4497,16 @@
           "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
         },
         {
+          "key": "2026-12-05-1230-p08",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 0,
+          "likes": 0,
+          "shares": null,
+          "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników"
+        },
+        {
           "key": "2026-12-04-1230-cz4",
           "kind": "reel",
           "lang": "pl",
@@ -4437,16 +4515,6 @@
           "likes": 0,
           "shares": null,
           "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt."
-        },
-        {
-          "key": "2026-12-03-1230-cz3",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 0,
-          "likes": 0,
-          "shares": null,
-          "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60."
         }
       ],
       "bottom": [
@@ -4504,12 +4572,12 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 66,
+      "posts": 67,
       "by_kind": {
         "reel": {
-          "n": 66,
-          "median": 274.5,
-          "total": 28522,
+          "n": 67,
+          "median": 275,
+          "total": 28810,
           "likes": 44,
           "comments": 0,
           "saved": 0,
@@ -4518,9 +4586,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 52,
-          "median": 272.5,
-          "total": 23093,
+          "n": 53,
+          "median": 274,
+          "total": 23381,
           "likes": 42,
           "comments": 0,
           "saved": 0,
@@ -4538,9 +4606,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 28,
-          "median": 277,
-          "total": 13334,
+          "n": 29,
+          "median": 279,
+          "total": 13622,
           "likes": 24,
           "comments": 0,
           "saved": 0,
@@ -4616,7 +4684,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 1083,
+          "views": 1084,
           "likes": 4,
           "shares": 0,
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
@@ -4717,12 +4785,12 @@
     },
     "youtube": {
       "metric": "views",
-      "posts": 32,
+      "posts": 33,
       "by_kind": {
         "reel": {
-          "n": 32,
-          "median": 66.5,
-          "total": 3416,
+          "n": 33,
+          "median": 67,
+          "total": 3498,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4731,9 +4799,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 32,
-          "median": 66.5,
-          "total": 3416,
+          "n": 33,
+          "median": 67,
+          "total": 3498,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -4742,9 +4810,9 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 20,
-          "median": 74.5,
-          "total": 2562,
+          "n": 21,
+          "median": 75,
+          "total": 2644,
           "likes": 2,
           "comments": 0,
           "saved": 0,
