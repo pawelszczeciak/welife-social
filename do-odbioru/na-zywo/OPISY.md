@@ -1,6 +1,6 @@
 # Rolki „Na żywo”: prawdziwe ujęcia (5 rolek do odbioru)
 
-Stan na 6.12.2026: **czekają na decyzję właściciela.** Nic z tego nie jest w kolejce.
+Stan na 6.12.2026: **zaakceptowane przez właściciela** („teraz wygląda to znacznie lepiej”, „takiego formatu rolek się trzymajmy”). W kolejce na 12:30: 17.12 LZ1, 19.12 LA1, 21.12 LA3, 27.12 LP1, 29.12 LA2.
 
 Odpowiedź na uwagę z 6.12 („te rolki są mega sztuczne i czerstwe”, „a co z aktywnością fizyczną”): zamiast scenki z czatu na morskim tle są prawdziwe ujęcia wideo na cały ekran z krótkimi napisami. Trzy rolki dotyczą aktywności, jedna zakupów, jedna planowania. Ok. 15 s, własny podkład, bez zdjęć AI (`ai_imagery: false`), bez ekranów aplikacji.
 
