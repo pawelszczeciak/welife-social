@@ -2,6 +2,8 @@
 
 Stan na 6.12.2026: **zaakceptowane przez właściciela** („teraz wygląda to znacznie lepiej”, „takiego formatu rolek się trzymajmy”). W kolejce na 12:30: 17.12 LZ1, 19.12 LA1, 21.12 LA3, 27.12 LP1, 29.12 LA2.
 
+**7.12.2026, decyzja właściciela:** „to zmień kolejkę aby poszły nowe rolki te stare są słabe”. Nowe rolki idą od razu, codziennie o 12:30: 8.12 LD1, 9.12 LZ1, 10.12 LA1, 11.12 LZ2 („Koszyk”, „Optymalizuj” i zakupy do domu; render z welife-app `marketing/instagram/kampania/na-zywo/LZ2-koszyk.json`), 12.12 LP1, 13.12 LA3, 14.12 LA2. Stare rolki z przepisami P07–P15 i CZ5 przeniesione do `held/stare-2026-12/` (automat ich nie czyta).
+
 Odpowiedź na uwagę z 6.12 („te rolki są mega sztuczne i czerstwe”, „a co z aktywnością fizyczną”): zamiast scenki z czatu na morskim tle są prawdziwe ujęcia wideo na cały ekran z krótkimi napisami. Trzy rolki dotyczą aktywności, jedna zakupów, jedna planowania. Ok. 15 s, własny podkład, bez zdjęć AI (`ai_imagery: false`), bez ekranów aplikacji.
 
 Ujęcia pochodzą z Mixkit i mają licencję **Mixkit Stock Video Free License**, którą sprawdziłem na stronie każdego klipu. Pozwala ona na posty w mediach społecznościowych firmy i na YouTube, a przypis nie jest wymagany. Klipy z licencją Restricted (tylko użytek prywatny) są wykluczone. Lista klipów: welife-app `marketing/instagram/kampania/na-zywo/README.md`.
@@ -112,7 +114,7 @@ Ujęcia w filmie są ilustracyjne (Mixkit).
 #coobiad #planposiłków #obiad
 ```
 
-### LD1: Jeden dzień z WE.LIFE (8 funkcji w 18 s; do decyzji, poza kolejką)
+### LD1: Jeden dzień z WE.LIFE (8 funkcji w 18 s; w kolejce 8.12)
 
 Szybki montaż „dzień z życia”: 8 ujęć po 1,7 s, przy każdym godzina i jedna funkcja (plan dnia, lista z planu, Spiżarnia, przepis krok po kroku, kalendarz treningów, szacowane spalone kalorie, woda, bilans dnia). Proponowany termin: 23.12, 12:30.
 
