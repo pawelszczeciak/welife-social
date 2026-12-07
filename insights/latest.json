@@ -1,12 +1,32 @@
 {
-  "collected_at": "2026-12-06T03:30:14.343Z",
+  "collected_at": "2026-12-07T03:32:51.076Z",
   "instagram": {
     "followers": 4,
-    "media_count": 100,
+    "media_count": 102,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-06-1230-w3",
+        "id": "18082082423741937",
+        "permalink": "https://www.instagram.com/p/Dgmw_sIjXPS/",
+        "published_at": "2026-12-06T11:38:38+0000",
+        "kind": "carousel",
+        "type": "carousel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "W3-01.jpg",
+        "hook": "Kto robi barszcz? Wigilia na 6 osób: podział zadań, lista zakupów i plan na 3 dni",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-05-1230-p08",
         "id": "18094856501302587",
@@ -1946,26 +1966,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-02-k1-ig",
-        "id": "18188598721416746",
-        "permalink": "https://www.instagram.com/p/DfPKxxzl8Fo/",
-        "published_at": "2026-11-02T11:10:51+0000",
-        "kind": "carousel",
-        "type": "carousel",
-        "lang": "pl",
-        "slot": "12:00",
-        "media": "K1-01-okladka.jpg",
-        "hook": "Trzeci słoik passaty w szafce to nie przypadek. To lista zakupów pisana z pamięci.",
-        "likes": 3,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -2002,7 +2002,7 @@
         "slot": "12:30",
         "media": "CZ4.mp4",
         "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt.",
-        "views": 0,
+        "views": 1,
         "reactions": 0,
         "comments": 0,
         "shares": null,
@@ -3611,7 +3611,7 @@
         "slot": "12:30",
         "media": "P08.mp4",
         "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
-        "views": 78,
+        "views": 77,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3771,7 +3771,7 @@
         "slot": "12:30",
         "media": "P01.mp4",
         "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 251,
+        "views": 252,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4135,20 +4135,20 @@
       "metric": "likes",
       "posts": 100,
       "by_kind": {
+        "carousel": {
+          "n": 13,
+          "median": 1,
+          "total": 10,
+          "likes": 10,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "reel": {
           "n": 70,
           "median": 0,
           "total": 25,
           "likes": 25,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "carousel": {
-          "n": 13,
-          "median": 1,
-          "total": 13,
-          "likes": 13,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4167,8 +4167,8 @@
         "pl": {
           "n": 74,
           "median": 0,
-          "total": 23,
-          "likes": 23,
+          "total": 20,
+          "likes": 20,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4185,7 +4185,7 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 30,
+          "n": 31,
           "median": 0,
           "total": 11,
           "likes": 11,
@@ -4273,29 +4273,9 @@
           "comments": 0,
           "saved": 0,
           "shares": 0
-        },
-        "12:00": {
-          "n": 1,
-          "median": 3,
-          "total": 3,
-          "likes": 3,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
         }
       },
       "top": [
-        {
-          "key": "2026-11-02-k1-ig",
-          "kind": "carousel",
-          "lang": "pl",
-          "slot": "12:00",
-          "likes": 3,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Trzeci słoik passaty w szafce to nie przypadek. To lista zakupów pisana z pamięci."
-        },
         {
           "key": "2026-12-02-1230-p06",
           "kind": "reel",
@@ -4339,6 +4319,17 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu."
+        },
+        {
+          "key": "2026-11-30-1230-cz2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 1,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku."
         }
       ],
       "bottom": [
@@ -4406,7 +4397,7 @@
         "reel": {
           "n": 35,
           "median": 0,
-          "total": 184,
+          "total": 185,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4417,7 +4408,7 @@
         "pl": {
           "n": 33,
           "median": 0,
-          "total": 1,
+          "total": 2,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4428,7 +4419,7 @@
         "12:30": {
           "n": 21,
           "median": 0,
-          "total": 0,
+          "total": 1,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4487,6 +4478,16 @@
           "shares": null
         },
         {
+          "key": "2026-12-04-1230-cz4",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 1,
+          "likes": 0,
+          "shares": null,
+          "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt."
+        },
+        {
           "key": "2026-11-14-1830-r22",
           "kind": "reel",
           "lang": "pl",
@@ -4505,16 +4506,6 @@
           "likes": 0,
           "shares": null,
           "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników"
-        },
-        {
-          "key": "2026-12-04-1230-cz4",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 0,
-          "likes": 0,
-          "shares": null,
-          "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt."
         }
       ],
       "bottom": [
@@ -4891,7 +4882,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 251,
+          "views": 252,
           "likes": 0,
           "shares": 0,
           "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
