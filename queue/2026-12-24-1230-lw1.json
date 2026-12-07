@@ -1,0 +1,25 @@
+{
+  "id": "2026-12-24-1230-lw1",
+  "publish_at": "2026-12-24T12:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube",
+    "pinterest"
+  ],
+  "type": "reel",
+  "media": [
+    "media/LW1.mp4"
+  ],
+  "cover": "media/LW1-cover.jpg",
+  "ai_imagery": false,
+  "caption": "Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE\n\nLista zakupów z planu, kupione produkty odhaczone i przeniesione do Spiżarni, a w Spiżarni widać, co zostało w domu. W WE.LIFE zakupy, dom i plan dnia masz w jednym miejscu, więc dziś możesz skupić się na stole i bliskich. Spokojnych Świąt.\n\nKonto jest bezpłatne, bez karty. Link do WE.LIFE masz w bio @welife.world.\n\nUjęcia w filmie są ilustracyjne (Mixkit).\n\n#święta #wigilia #dom",
+  "facebook": {
+    "message": "Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE\n\nLista zakupów z planu, kupione produkty odhaczone i przeniesione do Spiżarni, a w Spiżarni widać, co zostało w domu. W WE.LIFE zakupy, dom i plan dnia masz w jednym miejscu, więc dziś możesz skupić się na stole i bliskich. Spokojnych Świąt.\n\nKonto jest bezpłatne, bez karty.\n\nZałóż bezpłatne konto: https://welife.world/?utm_source=facebook&utm_medium=social&utm_campaign=2026-12-24-1230-lw1\n\nUjęcia w filmie są ilustracyjne (Mixkit).\n\n#święta #wigilia #dom"
+  },
+  "pinterest": {
+    "title": "Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE",
+    "description": "Lista zakupów z planu, kupione produkty odhaczone i przeniesione do Spiżarni, a w Spiżarni widać, co zostało w domu. W WE.LIFE zakupy, dom i plan dnia masz w jednym miejscu, więc dziś możesz skupić się na stole i bliskich. Spokojnych Świąt. Konto jest bezpłatne, bez karty."
+  }
+}
