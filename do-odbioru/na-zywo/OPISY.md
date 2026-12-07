@@ -9,6 +9,12 @@ Stan na 6.12.2026: **zaakceptowane przez właściciela** („teraz wygląda to z
 - Z opisów rolek na 8–14.12 usunięte zachęty („Wyślij to osobie…”, „Zapisz na start…”, „Napisz w komentarzu”): w statystykach ze 100 postów jest 0 udostępnień i 0 komentarzy. Każdy opis ma teraz linijkę „WE.LIFE to jedno miejsce na codzienne sprawy: zakupy, dom, treningi i plan dnia.”
 - F2 (1.01) i F1 (2.01), „5 obiadów po 40 g białka”, przeniesione do `held/stare-2026-12/`: to stary format i obraz aplikacji żywieniowej.
 
+**7.12.2026, trzecia uwaga właściciela:** „poza możliwością zakupu trzeba też podkreślać, że można zoptymalizować koszyk zakupów oraz wyłapać najlepsze promocje dnia”; „rolki muszą też wspominać o innych możliwościach jak tworzenie własnych przepisów / własna książka kucharska, przygotowywanie potraw, zdrowe i zbilansowane żywienie wraz z bilansem kalorii i to wszystko za darmo bez żadnych abonamentów i dodatkowych opłat”. Skutki:
+- Wszystkie 23 opisy w kolejce od 8.12: linijka „W WE.LIFE optymalizujesz koszyk zakupów i wyłapujesz promocje dnia, planujesz zbilansowane posiłki z bilansem kalorii, gotujesz z przepisów krok po kroku, a dom i treningi masz w tym samym miejscu.” i CTA „Wszystko za darmo: bez abonamentu i bez dodatkowych opłat. Link do WE.LIFE masz w bio @welife.world.”
+- Filmy od 8.12 ponownie wyrenderowane: karta końcowa „ZA DARMO, BEZ ABONAMENTU”; listy w rolkach zakupowych z „Optymalizuj” koszyk, „Oferty dnia” i „Max promo”.
+- Nowa rolka LB1 (zbilansowane posiłki, przepisy krok po kroku, bilans kalorii) 9.12 o 20:30.
+- LK1 („Moja Książka”, własne przepisy) gotowa w `held/ksiazka-do-potwierdzenia/`; wejdzie 28.12 po potwierdzeniu przez Codexa, że książka kucharska jest włączona na produkcji (#941).
+
 Odpowiedź na uwagę z 6.12 („te rolki są mega sztuczne i czerstwe”, „a co z aktywnością fizyczną”): zamiast scenki z czatu na morskim tle są prawdziwe ujęcia wideo na cały ekran z krótkimi napisami. Trzy rolki dotyczą aktywności, jedna zakupów, jedna planowania. Ok. 15 s, własny podkład, bez zdjęć AI (`ai_imagery: false`), bez ekranów aplikacji.
 
 Ujęcia pochodzą z Mixkit i mają licencję **Mixkit Stock Video Free License**, którą sprawdziłem na stronie każdego klipu. Pozwala ona na posty w mediach społecznościowych firmy i na YouTube, a przypis nie jest wymagany. Klipy z licencją Restricted (tylko użytek prywatny) są wykluczone. Lista klipów: welife-app `marketing/instagram/kampania/na-zywo/README.md`.
