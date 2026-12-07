@@ -4,6 +4,11 @@ Stan na 6.12.2026: **zaakceptowane przez właściciela** („teraz wygląda to z
 
 **7.12.2026, decyzja właściciela:** „to zmień kolejkę aby poszły nowe rolki te stare są słabe”. Nowe rolki idą od razu, codziennie o 12:30: 8.12 LD1, 9.12 LZ1, 10.12 LA1, 11.12 LZ2 („Koszyk”, „Optymalizuj” i zakupy do domu; render z welife-app `marketing/instagram/kampania/na-zywo/LZ2-koszyk.json`), 12.12 LP1, 13.12 LA3, 14.12 LA2. Stare rolki z przepisami P07–P15 i CZ5 przeniesione do `held/stare-2026-12/` (automat ich nie czyta).
 
+**7.12.2026, druga decyzja właściciela:** „chcę aby nowe rolki i posty w nowych formatach zostały jak najszybciej wdrożone do publikacji We.Life nie jest aplikacją żywieniową”. Skutki:
+- 17 nowych rolek „Na żywo” w kolejce na 15–31.12, codziennie o 12:30 (LE1, LO1, LR1, LT1, LS1, LZ3, LI1, LF1, LZ4, LW1, LW2, LT2, LE2, LP2, LT3, LZ5, LD2). Pokazują WE.LIFE jako jedno miejsce na codzienne sprawy: zakupy do domu z chemią i kosmetykami, Spiżarnię, domowników, treningi, wodę, eNzi i instalację na telefonie. Scenariusze, harmonogram i zasady opisów: welife-app `marketing/instagram/kampania/na-zywo/README.md`, pełne opisy w plikach `queue/2026-12-*.json`.
+- Z opisów rolek na 8–14.12 usunięte zachęty („Wyślij to osobie…”, „Zapisz na start…”, „Napisz w komentarzu”): w statystykach ze 100 postów jest 0 udostępnień i 0 komentarzy. Każdy opis ma teraz linijkę „WE.LIFE to jedno miejsce na codzienne sprawy: zakupy, dom, treningi i plan dnia.”
+- F2 (1.01) i F1 (2.01), „5 obiadów po 40 g białka”, przeniesione do `held/stare-2026-12/`: to stary format i obraz aplikacji żywieniowej.
+
 Odpowiedź na uwagę z 6.12 („te rolki są mega sztuczne i czerstwe”, „a co z aktywnością fizyczną”): zamiast scenki z czatu na morskim tle są prawdziwe ujęcia wideo na cały ekran z krótkimi napisami. Trzy rolki dotyczą aktywności, jedna zakupów, jedna planowania. Ok. 15 s, własny podkład, bez zdjęć AI (`ai_imagery: false`), bez ekranów aplikacji.
 
 Ujęcia pochodzą z Mixkit i mają licencję **Mixkit Stock Video Free License**, którą sprawdziłem na stronie każdego klipu. Pozwala ona na posty w mediach społecznościowych firmy i na YouTube, a przypis nie jest wymagany. Klipy z licencją Restricted (tylko użytek prywatny) są wykluczone. Lista klipów: welife-app `marketing/instagram/kampania/na-zywo/README.md`.
