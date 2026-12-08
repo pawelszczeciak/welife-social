@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-07T03:32:51.076Z",
+  "collected_at": "2026-12-08T03:30:13.112Z",
   "instagram": {
     "followers": 4,
-    "media_count": 102,
+    "media_count": 104,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-07-2030-le1",
+        "id": "18081675830721196",
+        "permalink": "https://www.instagram.com/reel/DgqNZy6gcyP/",
+        "published_at": "2026-12-07T19:44:57+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE1.mp4",
+        "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-07-1230-p04",
+        "id": "17875862769643764",
+        "permalink": "https://www.instagram.com/reel/DgpViJyAWIp/",
+        "published_at": "2026-12-07T11:36:42+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P04.mp4",
+        "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-06-1230-w3",
         "id": "18082082423741937",
@@ -1931,41 +1971,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": null,
-        "id": "18178928263443846",
-        "permalink": "https://www.instagram.com/reel/DfVAfmblF5s/",
-        "published_at": "2026-11-04T17:36:44+0000",
-        "kind": "reel",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-02-r1",
-        "id": "18436559476180491",
-        "permalink": "https://www.instagram.com/reel/DfP3AkvHdO5/",
-        "published_at": "2026-11-02T17:37:37+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R1.mp4",
-        "hook": "Link do darmowej bety WE.LIFE masz w bio @welife.world.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1976,6 +1981,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-07-2030-le1",
+        "id": "1168205115573289",
+        "published_at": "2026-12-07T19:45:06+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE1.mp4",
+        "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-07-1230-p04",
+        "id": "1857162575618286",
+        "published_at": "2026-12-07T11:36:51+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P04.mp4",
+        "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-05-1230-p08",
         "id": "1175717874982570",
@@ -2532,6 +2569,38 @@
     "followers": 1,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-07-2030-le1",
+        "id": "6b1714e7cb0a5cf4758a072a",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7716650602201222439?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-07T19:45:16.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE1.mp4",
+        "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi",
+        "views": 77,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-07-1230-p04",
+        "id": "6b16d4ed9e4cce7ef11f4199",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7716524781092244775?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-07T11:37:00.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P04.mp4",
+        "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
+        "views": 274,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-05-1230-p08",
         "id": "6b1403480efd242be1484332",
@@ -3529,70 +3598,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-05-1830-r13",
-        "id": "6af4d70fa3168a2e75795728",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7704742893977701664?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-05T17:37:11.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R13.mp4",
-        "hook": "Wiesz rano, co na obiad, czy decydujesz o 18:00? Napisz A albo B w komentarzu.",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-05-1500-r3-en",
-        "id": "6af4d70fa3168a2e75795727",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7704690248248233249?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-05T14:12:56.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R3-en.mp4",
-        "hook": "Do you count calories? Comment YES or NO.",
-        "views": 337,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-05-1230-r3",
-        "id": "6af4d70fa3168a2e75795726",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7704650144590941473?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-05T11:37:20.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R3.mp4",
-        "hook": "Liczysz kalorie czy nie? Napisz TAK albo NIE w komentarzu.",
-        "views": 184,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-04-r5",
-        "id": "6af4d70fa3168a2e75795725",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7704371786682502432?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-04T17:37:04.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R5.mp4",
-        "hook": "Co najczęściej zostaje Ci w lodówce? Napisz w komentarzu.",
-        "views": 1,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3600,6 +3605,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-07-2030-le1",
+        "id": "6b1714d2a3c0409a8e034bf1",
+        "permalink": "https://www.youtube.com/watch?v=noqi18tQlto",
+        "published_at": "2026-12-07T19:45:38.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE1.mp4",
+        "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi",
+        "views": 324,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-07-1230-p04",
+        "id": "6b16d4d256098ca622355932",
+        "permalink": "https://www.youtube.com/watch?v=KQMtmRgNWZo",
+        "published_at": "2026-12-07T11:37:33.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "P04.mp4",
+        "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
+        "views": 69,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-05-1230-p08",
         "id": "6b140347c160285ff169d2e2",
@@ -3659,7 +3696,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 39,
+        "views": 40,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3691,7 +3728,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 187,
+        "views": 189,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3723,7 +3760,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 196,
+        "views": 198,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4135,20 +4172,20 @@
       "metric": "likes",
       "posts": 100,
       "by_kind": {
+        "reel": {
+          "n": 70,
+          "median": 0,
+          "total": 23,
+          "likes": 23,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "carousel": {
           "n": 13,
           "median": 1,
           "total": 10,
           "likes": 10,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "reel": {
-          "n": 70,
-          "median": 0,
-          "total": 25,
-          "likes": 25,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4165,10 +4202,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 74,
+          "n": 75,
           "median": 0,
-          "total": 20,
-          "likes": 20,
+          "total": 19,
+          "likes": 19,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4184,8 +4221,17 @@
         }
       },
       "by_slot": {
+        "20:30": {
+          "n": 1,
+          "median": 0,
+          "total": 0,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "12:30": {
-          "n": 31,
+          "n": 32,
           "median": 0,
           "total": 11,
           "likes": 11,
@@ -4194,10 +4240,10 @@
           "shares": 0
         },
         "18:30": {
-          "n": 19,
+          "n": 18,
           "median": 0,
-          "total": 4,
-          "likes": 4,
+          "total": 3,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4392,10 +4438,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 35,
+      "posts": 37,
       "by_kind": {
         "reel": {
-          "n": 35,
+          "n": 37,
           "median": 0,
           "total": 185,
           "likes": 0,
@@ -4406,7 +4452,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 33,
+          "n": 35,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -4416,8 +4462,17 @@
         }
       },
       "by_slot": {
+        "20:30": {
+          "n": 1,
+          "median": 0,
+          "total": 0,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "12:30": {
-          "n": 21,
+          "n": 22,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4498,14 +4553,14 @@
           "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
         },
         {
-          "key": "2026-12-05-1230-p08",
+          "key": "2026-12-07-2030-le1",
           "kind": "reel",
           "lang": "pl",
-          "slot": "12:30",
+          "slot": "20:30",
           "views": 0,
           "likes": 0,
           "shares": null,
-          "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników"
+          "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi"
         }
       ],
       "bottom": [
@@ -4563,13 +4618,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 67,
+      "posts": 65,
       "by_kind": {
         "reel": {
-          "n": 67,
+          "n": 65,
           "median": 275,
-          "total": 28810,
-          "likes": 44,
+          "total": 28639,
+          "likes": 45,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4577,18 +4632,18 @@
       },
       "by_lang": {
         "pl": {
-          "n": 53,
-          "median": 274,
-          "total": 23381,
-          "likes": 42,
+          "n": 52,
+          "median": 274.5,
+          "total": 23547,
+          "likes": 43,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 12,
-          "median": 298,
-          "total": 3955,
+          "n": 11,
+          "median": 259,
+          "total": 3618,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4596,19 +4651,28 @@
         }
       },
       "by_slot": {
+        "20:30": {
+          "n": 1,
+          "median": 77,
+          "total": 77,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "12:30": {
           "n": 29,
           "median": 279,
-          "total": 13622,
-          "likes": 24,
+          "total": 13712,
+          "likes": 25,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 18,
+          "n": 16,
           "median": 271,
-          "total": 6505,
+          "total": 6504,
           "likes": 15,
           "comments": 0,
           "saved": 0,
@@ -4633,9 +4697,9 @@
           "shares": 0
         },
         "15:00": {
-          "n": 7,
-          "median": 515,
-          "total": 3062,
+          "n": 6,
+          "median": 527.5,
+          "total": 2725,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4723,16 +4787,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-05-1830-r13",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 0,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Wiesz rano, co na obiad, czy decydujesz o 18:00? Napisz A albo B w komentarzu."
-        },
-        {
           "key": "2026-11-05-2100-r13-en",
           "kind": "reel",
           "lang": "en",
@@ -4763,26 +4817,36 @@
           "hook": "What do you throw away most from your fridge? Tell us in the comments."
         },
         {
-          "key": "2026-11-04-r5",
+          "key": "2026-11-06-2100-r14-en",
           "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 1,
+          "lang": "en",
+          "slot": "21:00",
+          "views": 2,
           "likes": 0,
           "shares": 0,
-          "hook": "Co najczęściej zostaje Ci w lodówce? Napisz w komentarzu."
+          "hook": "Are you A or B? Tell us in the comments."
+        },
+        {
+          "key": "2026-12-07-2030-le1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 77,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi"
         }
       ]
     },
     "youtube": {
       "metric": "views",
-      "posts": 33,
+      "posts": 35,
       "by_kind": {
         "reel": {
-          "n": 33,
-          "median": 67,
-          "total": 3498,
-          "likes": 3,
+          "n": 35,
+          "median": 68,
+          "total": 3896,
+          "likes": 5,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4790,21 +4854,30 @@
       },
       "by_lang": {
         "pl": {
-          "n": 33,
-          "median": 67,
-          "total": 3498,
-          "likes": 3,
+          "n": 35,
+          "median": 68,
+          "total": 3896,
+          "likes": 5,
           "comments": 0,
           "saved": 0,
           "shares": 0
         }
       },
       "by_slot": {
+        "20:30": {
+          "n": 1,
+          "median": 324,
+          "total": 324,
+          "likes": 1,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "12:30": {
-          "n": 21,
-          "median": 75,
-          "total": 2644,
-          "likes": 2,
+          "n": 22,
+          "median": 74.5,
+          "total": 2718,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4878,6 +4951,16 @@
           "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B."
         },
         {
+          "key": "2026-12-07-2030-le1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 324,
+          "likes": 1,
+          "shares": 0,
+          "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi"
+        },
+        {
           "key": "2026-11-24-1230-p01",
           "kind": "reel",
           "lang": "pl",
@@ -4886,16 +4969,6 @@
           "likes": 0,
           "shares": 0,
           "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
-        },
-        {
-          "key": "2026-11-27-1230-p03",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 196,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
         }
       ],
       "bottom": [
