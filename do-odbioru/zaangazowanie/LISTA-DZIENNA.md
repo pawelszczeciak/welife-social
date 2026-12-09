@@ -66,9 +66,9 @@ Twoja rolka o 12:30: dorsz z masłem czosnkowym.
 
 ## Czwartek 10.12: szybkie obiady w tygodniu przed świętami
 
-Twoja rolka o 12:30: leczo z kiełbasą.
+Twoja rolka o 12:30: „5 km zrobione, ale gdzie to zapisać?” (Na żywo, Fit i forma). O 20:30: „Optymalizuj treningi i zakupy”.
 
-**Gdzie szukać:** Instagram: `szybki obiad`, `#obiadnaszybko` · TikTok: `obiad w 30 minut` · YouTube Shorts: `szybki obiad przepis`
+**Gdzie szukać:** Instagram: `szybki obiad`, `#obiadnaszybko` · TikTok: `obiad w 30 minut` · YouTube Shorts: `szybki obiad przepis` · bieganie: Instagram `#bieganie`, TikTok `bieganie zimą`
 
 **Pod obiadem z jednej patelni (rozwinięcie):**
 > Grudzień to najlepszy moment na takie dania. Wszyscy myślą już o świętach, a obiad i tak musi być codziennie.
@@ -76,13 +76,21 @@ Twoja rolka o 12:30: leczo z kiełbasą.
 **Pytanie:**
 > Planujesz obiady na cały tydzień naraz, czy decydujesz rano?
 
+**Pod bieganiem (pytanie):**
+> Biegasz w grudniu? Czy zimą wygrywa u Ciebie trening w domu, bo po ciemku i w błocie po prostu się nie chce?
+
+**Pod Twoją rolką w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta o spalone kalorie: „Spalone kalorie są w WE.LIFE szacowane, nie mierzone. Widzisz je obok kalorii i białka z jedzenia na dziś.”
+- Ktoś pyta o zegarek: „Trening planujesz i odhaczasz sam w kalendarzu treningów, bez łączenia z zegarkiem.”
+- Ktoś pyta, czy to płatne: „Konto jest bezpłatne, bez karty.”
+
 ---
 
 ## Piątek 11.12: śniadania i śledzie
 
-Twoja rolka o 12:30: jajecznica na maśle.
+Twoja rolka o 12:30: „Ile wyjdą całe zakupy? „Optymalizuj” wycenia koszyk z listy” (Na żywo, zakupy).
 
-**Gdzie szukać:** Instagram: `jajecznica`, `śledzie w oleju` · TikTok: `śledzie na wigilię` · YouTube Shorts: `śledzie w oleju przepis`
+**Gdzie szukać:** Instagram: `jajecznica`, `śledzie w oleju` · TikTok: `śledzie na wigilię` · YouTube Shorts: `śledzie w oleju przepis` · zakupy: Instagram `lista zakupów`, TikTok `zakupy na cały tydzień`
 
 **Pod jajecznicą (dane z przepisu):**
 > Średni ogień, mieszanie przez 3-4 minuty i zdjęcie z patelni, zanim całkiem się zetnie. Wtedy zostaje kremowa.
@@ -90,13 +98,20 @@ Twoja rolka o 12:30: jajecznica na maśle.
 **Pod śledziami (brakujący przypadek):**
 > Śledzie w oleju z cebulą są najlepsze po 2 dniach, więc to idealna rzecz na weekend przed Wigilią. Licz ok. 60 g na osobę.
 
+**Pod listą zakupów (pytanie):**
+> Robisz listę zakupów na cały tydzień, czy dopisujesz rzeczy na bieżąco w telefonie?
+
+**Pod Twoją rolką w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, w jakich sklepach: „Na liście widzisz oferty sklepów partnerskich ze zdjęciem i ceną opakowania. Z listy przechodzisz do oferty, a zamówienie i płatność są w sklepie partnera.” Nazw sklepów nie podawaj.
+- Ktoś pyta, czy zamówi w aplikacji: „Nie. W WE.LIFE układasz listę i sprawdzasz oferty, a zamówienie, płatność i dostawa są w sklepie partnera.”
+
 ---
 
 ## Sobota 12.12: lista zakupów na Wigilię
 
-Twoja rolka o 12:30: placki z cukinii.
+Twoja rolka o 12:30: „Co dziś na obiad? Plan posiłków na cały tydzień” (Na żywo, plan). O 20:30: „Plany żywieniowe i ruch dla całej rodziny”.
 
-**Gdzie szukać:** Instagram: `lista zakupów na wigilię`, `przygotowania do świąt` · TikTok: `lista zakupów wigilia` · YouTube Shorts: `zakupy na święta`
+**Gdzie szukać:** Instagram: `lista zakupów na wigilię`, `przygotowania do świąt` · TikTok: `lista zakupów wigilia` · YouTube Shorts: `zakupy na święta` · plan: Instagram `plan posiłków`, TikTok `jadłospis na tydzień`
 
 **Pod listą zakupów (dane):**
 > Na 6 osób i 9 potraw wychodzi ok. 23 pozycje. Spisanie ich tydzień wcześniej i podział, kto co kupuje, oszczędza jedną kłótnię 23 grudnia.
@@ -107,13 +122,20 @@ Twoja rolka o 12:30: placki z cukinii.
 **Pod plackami z cukinii (dane z przepisu):**
 > Odstawienie startej cukinii na 10 minut i dobre odciśnięcie robi tu całą różnicę, inaczej ciasto robi się wodniste.
 
+**Pod planem posiłków (pytanie):**
+> Ile obiadów w tygodniu gotujecie od zera? A ile razy ratują Was resztki z wczoraj?
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, skąd przepisy: „Plan na dzień i tydzień układasz z przepisów w WE.LIFE, każdy jest rozpisany krok po kroku. Lista zakupów układa się z planu i pomija to, co masz już w Spiżarni.”
+- Pod rolką o rodzinie ktoś pyta o alergie: „Każdego domownika dodajesz z jego dietą, alergenami i liczbą posiłków, a plan i lista uwzględniają wszystkich. Przy alergii i tak sprawdzaj skład, bo to pomoc w planowaniu, a nie gwarancja.”
+
 ---
 
 ## Niedziela 13.12: pierogi
 
-Twoja rolka o 12:30: gulasz z indyka z kaszą gryczaną.
+Twoja rolka o 12:30: „Ile dziś wypiłeś wody?” (Na żywo, woda i waga).
 
-**Gdzie szukać:** Instagram: `pierogi z kapustą i grzybami`, `#pierogi` · TikTok: `pierogi na wigilię` · YouTube Shorts: `lepienie pierogów`
+**Gdzie szukać:** Instagram: `pierogi z kapustą i grzybami`, `#pierogi` · TikTok: `pierogi na wigilię` · YouTube Shorts: `lepienie pierogów` · woda: Instagram `#nawodnienie`, TikTok `ile wody dziennie`
 
 **Pod pytaniem „ile ulepić” (dane):**
 > Przy kilku potrawach na stole 6 pierogów na osobę wystarcza. Na 10 osób to ok. 60 sztuk, reszta i tak ląduje w zamrażarce.
@@ -123,6 +145,12 @@ Twoja rolka o 12:30: gulasz z indyka z kaszą gryczaną.
 
 **Pytanie:**
 > U Was tylko z kapustą i grzybami, czy ruskie też lądują na wigilijnym stole?
+
+**Pod wodą (pytanie):**
+> Woda zimą? Czy w grudniu wygrywa u Ciebie herbata, a o wodzie przypominasz sobie dopiero wieczorem, kiedy dzień już się kończy?
+
+**Pod Twoją rolką w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta o zegarek albo wagę łazienkową: „Szklanki wody i pomiary wagi dopisujesz sam, także w rozmowie z eNzi. Wagę widzisz potem na wykresie w Postępach.”
 
 ---
 
