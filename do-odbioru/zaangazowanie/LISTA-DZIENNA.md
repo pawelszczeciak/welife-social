@@ -133,7 +133,7 @@ Twoja rolka o 12:30: „Co dziś na obiad? Plan posiłków na cały tydzień” 
 
 ## Niedziela 13.12: pierogi
 
-Twoja rolka o 12:30: „Ile dziś wypiłeś wody?” (Na żywo, woda i waga).
+Twoja rolka o 12:30: „Ile dziś wypiłeś wody?” (Na żywo, woda i waga). O 20:30: gulasz z indyka z kaszą gryczaną (przepis).
 
 **Gdzie szukać:** Instagram: `pierogi z kapustą i grzybami`, `#pierogi` · TikTok: `pierogi na wigilię` · YouTube Shorts: `lepienie pierogów` · woda: Instagram `#nawodnienie`, TikTok `ile wody dziennie`
 
