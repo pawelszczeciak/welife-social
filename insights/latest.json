@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-09T03:35:18.558Z",
+  "collected_at": "2026-12-10T03:35:34.238Z",
   "instagram": {
     "followers": 4,
-    "media_count": 106,
+    "media_count": 108,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-09-2030-lb1",
+        "id": "18291420481289670",
+        "permalink": "https://www.instagram.com/reel/DgvWQhOi-Fb/",
+        "published_at": "2026-12-09T19:38:52+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LB1.mp4",
+        "hook": "Zbilansowane posiłki i bilans kalorii bez kartki i kalkulatora, za darmo w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-09-1230-lz1",
+        "id": "18122959313068631",
+        "permalink": "https://www.instagram.com/reel/DgufiNPBpWN/",
+        "published_at": "2026-12-09T11:40:21+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ1.mp4",
+        "hook": "Zakupy bez zgadywania: lista z planu posiłków i oferty sklepów przy liście",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-08-2030-lz6",
         "id": "18109523327630321",
@@ -338,7 +378,7 @@
         "slot": "12:30",
         "media": "P01.mp4",
         "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-05-1000-c1-en",
-        "id": "17915022768472945",
-        "permalink": "https://www.instagram.com/p/DfWr-wNDMq4/",
-        "published_at": "2026-11-05T09:15:40+0000",
-        "kind": "image",
-        "type": "image",
-        "lang": "en",
-        "slot": "10:00",
-        "media": "C1-en.jpg",
-        "hook": "Do you know what's for dinner by morning, or decide at 6 pm? Comment A or B.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-05-0830-c1",
-        "id": "18498874813128411",
-        "permalink": "https://www.instagram.com/p/DfWhtidH9qO/",
-        "published_at": "2026-11-05T07:45:52+0000",
-        "kind": "image",
-        "type": "image",
-        "lang": "pl",
-        "slot": "08:30",
-        "media": "C1.jpg",
-        "hook": "Wiesz rano, co na obiad, czy decydujesz o 18:00? Napisz A albo B.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-09-2030-lb1",
+        "id": "1199224472558145",
+        "published_at": "2026-12-09T19:38:59+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LB1.mp4",
+        "hook": "Zbilansowane posiłki i bilans kalorii bez kartki i kalkulatora, za darmo w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-09-1230-lz1",
+        "id": "2767488177002134",
+        "published_at": "2026-12-09T11:40:32+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ1.mp4",
+        "hook": "Zakupy bez zgadywania: lista z planu posiłków i oferty sklepów przy liście",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-08-2030-lz6",
         "id": "1193192466570140",
@@ -2612,6 +2644,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-09-2030-lb1",
+        "id": "6b19c2a047ee81a00bed820c",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7717391209219591463?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-09T19:39:09.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LB1.mp4",
+        "hook": "Zbilansowane posiłki i bilans kalorii bez kartki i kalkulatora, za darmo w WE.LIFE",
+        "views": 176,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-09-1230-lz1",
+        "id": "6b19403695102482b02a863d",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7717267939375746337?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-09T11:40:49.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ1.mp4",
+        "hook": "Zakupy bez zgadywania: lista z planu posiłków i oferty sklepów przy liście",
+        "views": 257,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-08-2030-lz6",
         "id": "6b187c61fde1610cbbd9f4ba",
         "permalink": "https://www.tiktok.com/@welife.world/video/7717019813918346529?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2622,7 +2686,7 @@
         "slot": "20:30",
         "media": "LZ6.mp4",
         "hook": "Oszczędzaj czas na zakupach: lista z planu, oferty przy liście i „Optymalizuj” koszyk",
-        "views": 93,
+        "views": 115,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -2638,7 +2702,7 @@
         "slot": "12:30",
         "media": "LD1.mp4",
         "hook": "Jeden dzień, jedna aplikacja: plan, zakupy, Spiżarnia, trening i woda w WE.LIFE",
-        "views": 168,
+        "views": 217,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -2830,7 +2894,7 @@
         "slot": "12:30",
         "media": "P02.mp4",
         "hook": "Spaghetti z sosem pomidorowym i bazylią: 20 minut, 14 g białka",
-        "views": 266,
+        "views": 268,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3150,7 +3214,7 @@
         "slot": "15:00",
         "media": "R28.mp4",
         "hook": "O której u Ciebie pada „co na obiad”? Napisz godzinę.",
-        "views": 247,
+        "views": 248,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3278,7 +3342,7 @@
         "slot": "12:30",
         "media": "R10.mp4",
         "hook": "O której zwykle decydujesz, co na obiad? Napisz godzinę w komentarzu.",
-        "views": 783,
+        "views": 784,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3300,7 +3364,7 @@
         "permalink": "https://www.tiktok.com/@welife.world/video/7707015339799743766?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
         "published_at": "2026-11-11T20:35:48.000Z",
         "kind": "reel",
-        "views": 747,
+        "views": 748,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3544,70 +3608,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-07-1230-r6",
-        "id": "6af4d70fa3168a2e75795730",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7705392419453406497?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-07T11:37:44.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R6.mp4",
-        "hook": "Jaki jest Twój obiad na gorszy dzień? Napisz w komentarzu.",
-        "views": 410,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-06-2100-r14-en",
-        "id": "6af4d70fa3168a2e7579572f",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7705153864948845856?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-06T20:11:59.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "21:00",
-        "media": "R14-en.mp4",
-        "hook": "Are you A or B? Tell us in the comments.",
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-06-1830-r14",
-        "id": "6af4d70fa3168a2e7579572e",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7705114172203224353?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-06T17:37:58.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R14.mp4",
-        "hook": "Jesteś A czy B? Napisz w komentarzu.",
-        "views": 271,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-06-1500-r2-en",
-        "id": "6af4d70fa3168a2e7579572d",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7705061356596137249?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-06T14:13:05.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R2-en.mp4",
-        "hook": "How many times a week do you decide what's for dinner? Tell us in the comments.",
-        "views": 259,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3615,6 +3615,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-09-2030-lb1",
+        "id": "6b19c3fd933e4c2b4f2f40e9",
+        "permalink": "https://www.youtube.com/watch?v=ZFA-CSKzayY",
+        "published_at": "2026-12-09T19:39:40.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LB1.mp4",
+        "hook": "Zbilansowane posiłki i bilans kalorii bez kartki i kalkulatora, za darmo w WE.LIFE",
+        "views": 163,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-09-1230-lz1",
+        "id": "6b19419b65bdec91aed19b8f",
+        "permalink": "https://www.youtube.com/watch?v=djUDNuKMh7w",
+        "published_at": "2026-12-09T11:41:23.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ1.mp4",
+        "hook": "Zakupy bez zgadywania: lista z planu posiłków i oferty sklepów przy liście",
+        "views": 63,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-08-2030-lz6",
         "id": "6b187dc546a51dafc0ed8ea7",
@@ -3626,7 +3658,7 @@
         "slot": "20:30",
         "media": "LZ6.mp4",
         "hook": "Oszczędzaj czas na zakupach: lista z planu, oferty przy liście i „Optymalizuj” koszyk",
-        "views": 95,
+        "views": 97,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3642,7 +3674,7 @@
         "slot": "12:30",
         "media": "LD1.mp4",
         "hook": "Jeden dzień, jedna aplikacja: plan, zakupy, Spiżarnia, trening i woda w WE.LIFE",
-        "views": 48,
+        "views": 49,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3674,7 +3706,7 @@
         "slot": "12:30",
         "media": "P04.mp4",
         "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
-        "views": 73,
+        "views": 75,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3770,7 +3802,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 191,
+        "views": 193,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4215,10 +4247,10 @@
       "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 70,
+          "n": 72,
           "median": 0,
-          "total": 21,
-          "likes": 21,
+          "total": 22,
+          "likes": 22,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4233,10 +4265,10 @@
           "shares": 0
         },
         "image": {
-          "n": 17,
+          "n": 15,
           "median": 0,
-          "total": 3,
-          "likes": 3,
+          "total": 2,
+          "likes": 2,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4244,19 +4276,19 @@
       },
       "by_lang": {
         "pl": {
-          "n": 77,
+          "n": 78,
           "median": 0,
-          "total": 19,
-          "likes": 19,
+          "total": 20,
+          "likes": 20,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 18,
+          "n": 17,
           "median": 1,
-          "total": 12,
-          "likes": 12,
+          "total": 11,
+          "likes": 11,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4264,7 +4296,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 2,
+          "n": 3,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4273,10 +4305,10 @@
           "shares": 0
         },
         "12:30": {
-          "n": 33,
+          "n": 34,
           "median": 0,
-          "total": 11,
-          "likes": 11,
+          "total": 12,
+          "likes": 12,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4291,7 +4323,7 @@
           "shares": 0
         },
         "08:30": {
-          "n": 17,
+          "n": 16,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4336,10 +4368,10 @@
           "shares": 0
         },
         "10:00": {
-          "n": 6,
+          "n": 5,
           "median": 1,
-          "total": 5,
-          "likes": 5,
+          "total": 4,
+          "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4422,17 +4454,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-05-0830-c1",
-          "kind": "image",
-          "lang": "pl",
-          "slot": "08:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Wiesz rano, co na obiad, czy decydujesz o 18:00? Napisz A albo B."
-        },
-        {
           "key": "2026-11-05-1830-r13",
           "kind": "reel",
           "lang": "pl",
@@ -4475,15 +4496,26 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Ile razy w tygodniu decydujesz, co na obiad? Napisz w komentarzu."
+        },
+        {
+          "key": "2026-11-06-1830-r14",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "18:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Jesteś A czy B? Napisz w komentarzu."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 39,
+      "posts": 41,
       "by_kind": {
         "reel": {
-          "n": 39,
+          "n": 41,
           "median": 0,
           "total": 185,
           "likes": 0,
@@ -4494,7 +4526,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 37,
+          "n": 39,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -4505,7 +4537,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 2,
+          "n": 3,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4514,7 +4546,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 23,
+          "n": 24,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4595,14 +4627,14 @@
           "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
         },
         {
-          "key": "2026-12-08-2030-lz6",
+          "key": "2026-12-09-2030-lb1",
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
           "views": 0,
           "likes": 0,
           "shares": null,
-          "hook": "Oszczędzaj czas na zakupach: lista z planu, oferty przy liście i „Optymalizuj” koszyk"
+          "hook": "Zbilansowane posiłki i bilans kalorii bez kartki i kalkulatora, za darmo w WE.LIFE"
         }
       ],
       "bottom": [
@@ -4660,13 +4692,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 63,
+      "posts": 61,
       "by_kind": {
         "reel": {
-          "n": 63,
+          "n": 61,
           "median": 275,
-          "total": 26657,
-          "likes": 45,
+          "total": 26224,
+          "likes": 44,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4675,17 +4707,17 @@
       "by_lang": {
         "pl": {
           "n": 51,
-          "median": 274,
-          "total": 21565,
-          "likes": 43,
+          "median": 271,
+          "total": 21392,
+          "likes": 42,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 10,
-          "median": 387,
-          "total": 3618,
+          "n": 8,
+          "median": 527.5,
+          "total": 3357,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4694,9 +4726,9 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 2,
-          "median": 218.5,
-          "total": 437,
+          "n": 3,
+          "median": 176,
+          "total": 635,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -4704,17 +4736,17 @@
         },
         "12:30": {
           "n": 29,
-          "median": 279,
-          "total": 13089,
-          "likes": 25,
+          "median": 275,
+          "total": 12988,
+          "likes": 24,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 16,
+          "n": 15,
           "median": 271,
-          "total": 6504,
+          "total": 6233,
           "likes": 15,
           "comments": 0,
           "saved": 0,
@@ -4739,18 +4771,18 @@
           "shares": 0
         },
         "15:00": {
-          "n": 6,
-          "median": 527.5,
-          "total": 2725,
+          "n": 5,
+          "median": 540,
+          "total": 2467,
           "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "21:00": {
-          "n": 5,
-          "median": 120,
-          "total": 1140,
+          "n": 4,
+          "median": 180,
+          "total": 1138,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4831,21 +4863,11 @@
           "hook": "What do you throw away most from your fridge? Tell us in the comments."
         },
         {
-          "key": "2026-11-06-2100-r14-en",
-          "kind": "reel",
-          "lang": "en",
-          "slot": "21:00",
-          "views": 2,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Are you A or B? Tell us in the comments."
-        },
-        {
           "key": "2026-12-08-2030-lz6",
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 93,
+          "views": 115,
           "likes": 0,
           "shares": 0,
           "hook": "Oszczędzaj czas na zakupach: lista z planu, oferty przy liście i „Optymalizuj” koszyk"
@@ -4859,17 +4881,27 @@
           "likes": 0,
           "shares": 0,
           "hook": "How many dinners do you plan at once: 1 day, 3–4 days or the whole week? Tell us in the comments."
+        },
+        {
+          "key": "2026-12-09-2030-lb1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 176,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Zbilansowane posiłki i bilans kalorii bez kartki i kalkulatora, za darmo w WE.LIFE"
         }
       ]
     },
     "youtube": {
       "metric": "views",
-      "posts": 37,
+      "posts": 39,
       "by_kind": {
         "reel": {
-          "n": 37,
+          "n": 39,
           "median": 68,
-          "total": 4043,
+          "total": 4276,
           "likes": 5,
           "comments": 0,
           "saved": 0,
@@ -4878,9 +4910,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 37,
+          "n": 39,
           "median": 68,
-          "total": 4043,
+          "total": 4276,
           "likes": 5,
           "comments": 0,
           "saved": 0,
@@ -4889,18 +4921,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 2,
-          "median": 208.5,
-          "total": 417,
+          "n": 3,
+          "median": 163,
+          "total": 582,
           "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 23,
-          "median": 74,
-          "total": 2772,
+          "n": 24,
+          "median": 74.5,
+          "total": 2840,
           "likes": 3,
           "comments": 0,
           "saved": 0,
