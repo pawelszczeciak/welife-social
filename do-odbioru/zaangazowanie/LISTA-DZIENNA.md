@@ -88,7 +88,7 @@ Twoja rolka o 12:30: „5 km zrobione, ale gdzie to zapisać?” (Na żywo, Fit 
 
 ## Piątek 11.12: śniadania i śledzie
 
-Twoja rolka o 12:30: „Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich” (Na żywo, zakupy). O 20:30 nic: LG1 („Udostępnij plan”) wstrzymana 10.12, funkcji nie ma jeszcze na produkcji.
+Twoja rolka o 12:30: „Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich” (Na żywo, zakupy). O 20:30: „Jeden obiad dla całej rodziny?” (LG3, „Połącz posiłek dla rodziny”); LG1 („Udostępnij plan”) wstrzymana, funkcji nie ma na produkcji.
 
 **Gdzie szukać:** Instagram: `jajecznica`, `śledzie w oleju` · TikTok: `śledzie na wigilię` · YouTube Shorts: `śledzie w oleju przepis` · zakupy: Instagram `lista zakupów`, TikTok `zakupy na cały tydzień`
 

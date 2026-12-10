@@ -160,3 +160,7 @@ Facebook w LW3 i LG2 linkuje prosto do strony (`/lista-zakupow-na-wigilie`, `/ja
 ## 10.12: LT3 (29.12) ręcznie z utworem
 
 Właściciel: utwór „I am ready to jump” (Mr. Polska) jest w bibliotece dźwięków konta, „zdejmij LT3 z automatu”. LT3 na Instagram i TikTok publikujesz ręcznie 29.12 ok. 12:30 z tym dźwiękiem: instrukcja i opis w `LT3-RECZNIE.md`, pliki `LT3.mp4` i `LT3-okladka.jpg`. Facebook, YouTube i Pinterest idą automatem z obecnym podkładem.
+
+## 10.12: LG3 zamiast LG1 (11.12, 20:30)
+
+Właściciel: „chodzi o Połącz posiłek dla rodziny”, „wypuszczamy rolkę”. LG3 „Jeden obiad dla całej rodziny?” pokazuje „Połącz posiłek dla rodziny” w eNzi: danie zastępuje posiłki domowników i połączonych partnerów w tej porze, alergeny sprawdzane ponownie, zapis po potwierdzeniu, „Rozłącz” zdejmuje połączenie. Plik `queue/2026-12-11-2030-lg3.json`, muzyka Mixkit 852 „Music and Life”. Odczyt flag `WELIFE_FAMILY_COMBINE_ATOMIC_ENABLED` i `WELIFE_ENZI_PLATFORM_ACTIONS_ENABLED` zlecony Codexowi (welife-app#941); jeśli wyjdzie, że funkcja jest wyłączona, LG3 trafi do `held/` przed publikacją.
