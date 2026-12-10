@@ -144,3 +144,15 @@ Ujęcia w filmie są ilustracyjne (Mixkit).
 
 #planposiłków #listazakupów #trening
 ```
+
+## 10.12.2026: nowe rolki o wspólnym planowaniu i Wigilii
+
+Decyzje właściciela z 10.12: „zaktualizuj zakres funkcjonalności We.Life i przygotuj nowe rolki”, „można dodać rolkę o mealshare dla grupy”, „Meal sharing działa już na produkcji”. Inwentarz funkcji zaktualizowany (`welife-app` `marketing/instagram/kampania/funkcje/FUNKCJE.md`, stan 10.12). Opisy są w plikach kolejki:
+
+| Termin | Rolka | O czym | Plik kolejki |
+|---|---|---|---|
+| 11.12, 20:30 | LG1 | „Udostępnij plan” osobie z Rodziny: podgląd, decyzja odbiorcy, nic bez zgody | `queue/2026-12-11-2030-lg1.json` |
+| 16.12, 20:30 | LW3 | Lista zakupów na Wigilię: 7 potraw, 2–16 osób, plan na trzy dni, „Wyślij listę” (strona bez konta) | `queue/2026-12-16-2030-lw3.json` |
+| 18.12, 20:30 | LG2 | Jadłospis na tydzień dla grupy 1–8 osób, „Wyślij listę” na czat grupy (strona bez konta) | `queue/2026-12-18-2030-lg2.json` |
+
+Facebook w LW3 i LG2 linkuje prosto do strony (`/lista-zakupow-na-wigilie`, `/jadlospisy/obiady-na-caly-tydzien`) z UTM. Meal Share z programami i budżetem grupy (#960) nie jest w rolkach: pakiet bazy ma status NOT_APPLIED.
