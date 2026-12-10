@@ -151,7 +151,7 @@ Decyzje właściciela z 10.12: „zaktualizuj zakres funkcjonalności We.Life i 
 
 | Termin | Rolka | O czym | Plik kolejki |
 |---|---|---|---|
-| 11.12, 20:30 | LG1 | „Udostępnij plan” osobie z Rodziny: podgląd, decyzja odbiorcy, nic bez zgody | `queue/2026-12-11-2030-lg1.json` |
+| ~~11.12, 20:30~~ | LG1 | **Wstrzymana 10.12** (`held/2026-12-11-2030-lg1.json`): odczyt Codexa 20:15 UTC — na produkcji brak `NEXT_PUBLIC_PLAN_SHARE_ENABLED` i brak tabel/RPC `plan_share_*`, więc przycisku „Udostępnij plan” nie ma. Wraca do kolejki po włączeniu funkcji. | — |
 | 16.12, 20:30 | LW3 | Lista zakupów na Wigilię: 7 potraw, 2–16 osób, plan na trzy dni, „Wyślij listę” (strona bez konta) | `queue/2026-12-16-2030-lw3.json` |
 | 18.12, 20:30 | LG2 | Jadłospis na tydzień dla grupy 1–8 osób, „Wyślij listę” na czat grupy (strona bez konta) | `queue/2026-12-18-2030-lg2.json` |
 
