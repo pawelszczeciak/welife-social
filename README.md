@@ -61,7 +61,7 @@ w 2 darmowych kontach Zernio razem z TikTokiem). Pionowy film do 3 minut YouTube
   a po 24 h dana rolka nie jest już nadrabiana.
 - **Co wychodzi:** tytuł = pierwsza linia opisu (do 100 znaków) albo `youtube.title`; opis = opis posta, w którym
   „w bio @welife.world” zamienia się na „na welife.world”, plus link `…?utm_source=youtube&utm_campaign=<id>`
-  (albo własny `youtube.description`); okładka jako miniatura; film publiczny, nie „dla dzieci”, kategoria Howto & Style;
+  (albo własny `youtube.description`), a rolka dostaje `#shorts` w linii hashtagów; okładka jako miniatura; film publiczny, nie „dla dzieci”, kategoria Howto & Style;
   przy `ai_imagery` zgłoszone treści syntetyczne (YouTube może dodać etykietę).
 - Zmienne opcjonalne: `YOUTUBE_VISIBILITY` (`public`/`unlisted`/`private`), `YOUTUBE_CATEGORY_ID`,
   sekret `ZERNIO_YOUTUBE_ACCOUNT_ID` (tylko gdy w Zernio są dwa kanały).
@@ -257,7 +257,8 @@ platforma jest pomijana bez błędu.
    Zmienna repo (opcjonalna): `TIKTOK_PRIVACY` (domyślnie `SELF_ONLY`; po ewentualnym audycie `PUBLIC_TO_EVERYONE`).
 8. Actions → **Sprawdź konfigurację** → log pokaże `TikTok: @konto · prywatność: ...`.
 9. Do postów w `queue/` dopisz `"tiktok"` w `platforms` (tylko rolki). Opis bierze się z `caption`
-   albo z `tiktok.caption`; maks. 5 hashtagów i 2200 znaków.
+   albo z `tiktok.caption`; do linii hashtagów dochodzą tagi z `tiktok.tags` (np. `["#przepisy", "#gotowaniewdomu",
+   "#pomysłnaobiad"]`, bez powtórzeń). Razem maks. 8 hashtagów (5 z opisu + 3 dodatkowe) i 2200 znaków.
 
 ### Jak działają tokeny
 

@@ -7,6 +7,30 @@ import { join } from "node:path";
 export const PLATFORMS = ["instagram", "facebook", "tiktok", "youtube", "pinterest"];
 export const TYPES = ["reel", "carousel", "image", "text"];
 const IG_HASHTAG_LIMIT = 5;
+// TikTok nie ma takiego limitu jak Instagram; nasza zasada: 5 hashtagów z opisu + najwyżej 3 z post.tiktok.tags.
+const TIKTOK_HASHTAG_LIMIT = 8;
+
+// Dokleja hashtagi do ostatniej linii złożonej z samych hashtagów (bez powtórzeń, bez względu na wielkość liter).
+// Gdy opis nie ma takiej linii, hashtagi idą nowym akapitem na końcu.
+export function withTags(text, tags = []) {
+  const have = new Set((text.match(/#[\p{L}\p{N}_]+/gu) ?? []).map((t) => t.toLowerCase()));
+  const add = [];
+  for (const raw of tags) {
+    const t = raw.startsWith("#") ? raw : `#${raw}`;
+    if (have.has(t.toLowerCase())) continue;
+    have.add(t.toLowerCase());
+    add.push(t);
+  }
+  if (!add.length) return text;
+  const lines = text.split("\n");
+  for (let i = lines.length - 1; i >= 0; i--) {
+    if (/^(#[\p{L}\p{N}_]+\s*)+$/u.test(lines[i].trim())) {
+      lines[i] = `${lines[i].trimEnd()} ${add.join(" ")}`;
+      return lines.join("\n");
+    }
+  }
+  return `${text.trimEnd()}\n\n${add.join(" ")}`;
+}
 
 export function loadQueue(dir) {
   return readdirSync(dir)
@@ -17,12 +41,14 @@ export function loadQueue(dir) {
 
 export function textFor(post, platform) {
   if (platform === "facebook" && post.facebook?.message) return post.facebook.message;
-  if (platform === "tiktok" && post.tiktok?.caption) return post.tiktok.caption;
+  if (platform === "tiktok") return withTags(post.tiktok?.caption ?? post.caption ?? "", post.tiktok?.tags);
   if (platform === "youtube") {
-    if (post.youtube?.description) return post.youtube.description;
+    // #shorts przy rolkach: YouTube łatwiej łączy film z półką Shorts.
+    const shorts = post.type === "reel" ? ["#shorts"] : [];
+    if (post.youtube?.description) return withTags(post.youtube.description, shorts);
     // Na YouTube nie ma „linku w bio”: kierujemy wprost na stronę i dodajemy link z oznaczeniem źródła.
     const base = (post.caption ?? "").replace(/w bio @welife\.world/g, "na welife.world").replace(/in our bio @welife\.world/g, "at welife.world");
-    return `${base}\n\nhttps://welife.world/?utm_source=youtube&utm_medium=social&utm_campaign=${post.id}`;
+    return withTags(`${base}\n\nhttps://welife.world/?utm_source=youtube&utm_medium=social&utm_campaign=${post.id}`, shorts);
   }
   if (platform === "pinterest") {
     if (post.pinterest?.description) return post.pinterest.description;
@@ -97,7 +123,8 @@ export function validate(post, platform, root) {
   }
   if (platform === "instagram" || platform === "tiktok") {
     const tags = text.match(/(?:^|\s)#\w+/gu) ?? [];
-    if (tags.length > IG_HASHTAG_LIMIT) errors.push(`${tags.length} hashtagów, limit to ${IG_HASHTAG_LIMIT}`);
+    const limit = platform === "tiktok" ? TIKTOK_HASHTAG_LIMIT : IG_HASHTAG_LIMIT;
+    if (tags.length > limit) errors.push(`${tags.length} hashtagów, limit to ${limit}`);
     if (text.length > 2200) errors.push("opis dłuższy niż 2200 znaków");
   }
   const media = post.media ?? [];
