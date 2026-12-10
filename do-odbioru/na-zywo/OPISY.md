@@ -156,3 +156,7 @@ Decyzje właściciela z 10.12: „zaktualizuj zakres funkcjonalności We.Life i 
 | 18.12, 20:30 | LG2 | Jadłospis na tydzień dla grupy 1–8 osób, „Wyślij listę” na czat grupy (strona bez konta) | `queue/2026-12-18-2030-lg2.json` |
 
 Facebook w LW3 i LG2 linkuje prosto do strony (`/lista-zakupow-na-wigilie`, `/jadlospisy/obiady-na-caly-tydzien`) z UTM. Meal Share z programami i budżetem grupy (#960) nie jest w rolkach: pakiet bazy ma status NOT_APPLIED.
+
+## 10.12: LT3 (29.12) ręcznie z utworem
+
+Właściciel: utwór „I am ready to jump” (Mr. Polska) jest w bibliotece dźwięków konta, „zdejmij LT3 z automatu”. LT3 na Instagram i TikTok publikujesz ręcznie 29.12 ok. 12:30 z tym dźwiękiem: instrukcja i opis w `LT3-RECZNIE.md`, pliki `LT3.mp4` i `LT3-okladka.jpg`. Facebook, YouTube i Pinterest idą automatem z obecnym podkładem.
