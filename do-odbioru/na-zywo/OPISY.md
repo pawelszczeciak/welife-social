@@ -164,3 +164,7 @@ Właściciel: utwór „I am ready to jump” (Mr. Polska) jest w bibliotece dź
 ## 10.12: LG3 zamiast LG1 (11.12, 20:30)
 
 Właściciel: „chodzi o Połącz posiłek dla rodziny”, „wypuszczamy rolkę”. LG3 „Jeden obiad dla całej rodziny?” pokazuje „Połącz posiłek dla rodziny” w eNzi: danie zastępuje posiłki domowników i połączonych partnerów w tej porze, alergeny sprawdzane ponownie, zapis po potwierdzeniu, „Rozłącz” zdejmuje połączenie. Plik `queue/2026-12-11-2030-lg3.json`, muzyka Mixkit 852 „Music and Life”. Odczyt flag `WELIFE_FAMILY_COMBINE_ATOMIC_ENABLED` i `WELIFE_ENZI_PLATFORM_ACTIONS_ENABLED` zlecony Codexowi (welife-app#941); jeśli wyjdzie, że funkcja jest wyłączona, LG3 trafi do `held/` przed publikacją.
+
+## 11.12: LZ7 „Wyślij listę” (20.12, 20:30)
+
+Właściciel 11.12: „przycisk jest, działa”, „tak, zrób rolkę o Wyślij listę”. LZ7 „Kto dziś idzie do sklepu?” pokazuje przycisk „Wyślij listę” w Zakupach: wysyłka SMS-em, na czat albo e-mailem, tylko pozycje do kupienia z ilościami, domownik nie potrzebuje konta, bez udostępniania lista trafia do schowka. Plik `queue/2026-12-20-2030-lz7.json`, muzyka Mixkit 862 „Christmas Gifts”. Okładka `media/LZ7-cover.jpg`.
