@@ -35,7 +35,7 @@ Od stycznia więcej ruchu? Treningi w kalendarzu WE.LIFE
 
 W WE.LIFE planujesz treningi w kalendarzu, korzystasz z szablonów i odhaczasz wykonane sesje. Pomiary wagi zapisujesz w Postępach i widzisz je na wykresie, a aktywność z dnia i tygodnia masz w jednym widoku.
 
-W WE.LIFE optymalizujesz treningi i zakupy, oszczędzasz czas na zakupach, wyłapujesz promocje dnia, gotujesz z przepisów krok po kroku i planujesz zbilansowane posiłki z bilansem kalorii dla całej rodziny. Część codziennych spraw przejmuje eNzi: proponuje plan, listę i treningi, a Ty zatwierdzasz.
+W WE.LIFE optymalizujesz treningi i zakupy, oszczędzasz czas na zakupach, wyłapujesz promocje dnia, gotujesz z przepisów krok po kroku i planujesz zbilansowane posiłki. Część codziennych spraw przejmuje eNzi: proponuje plan, listę i treningi, a Ty zatwierdzasz.
 
 Wszystko za darmo: bez abonamentu i bez dodatkowych opłat. Link do WE.LIFE masz w bio @welife.world.
 
