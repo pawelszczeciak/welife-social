@@ -208,3 +208,21 @@ export async function publishPinterestZernio(env, call, accountId, post, mediaUr
   });
   return readResult(res, "pinterest", "Pinterest");
 }
+
+// Stan posta po przyjęciu: GET /v1/posts/{id} (docs.zernio.com/guides/post-lifecycle). TikTok przetwarza film
+// do 48 h, a publiczny adres podaje asynchronicznie, więc POST /posts zwykle kończy się "publishing" bez linku.
+// 404 = Zernio nie zna już tego posta (np. usunięty rekord): status "not_found", bez rzucania błędu.
+export async function zernioPostStatus(call, postId, platform) {
+  const res = await call("GET", `/posts/${encodeURIComponent(postId)}`);
+  if (res.status === 404) return { status: "not_found", entryStatus: null, permalink: null, error: null, category: null };
+  if (res.status !== 200) throw apiError("stan posta", res);
+  const p = res.json.post ?? {};
+  const entry = (p.platforms ?? []).find((x) => String(x.platform ?? "").toLowerCase() === platform) ?? {};
+  return {
+    status: p.status ?? "unknown",
+    entryStatus: entry.status ?? null,
+    permalink: entry.platformPostUrl ?? null,
+    error: entry.errorMessage ?? null,
+    category: entry.errorCategory ?? null,
+  };
+}

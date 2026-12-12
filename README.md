@@ -212,6 +212,14 @@ może to zmienić), oznaczeniem promocji własnej marki (`brand_organic`), oznac
 5. Actions → **Sprawdź konfigurację** → Run workflow. W logu ma być
    `TikTok (Zernio): … · konto … · prywatność: PUBLIC_TO_EVERYONE, …`.
 
+**Stan po przyjęciu (od 12.12.2026).** TikTok przetwarza film do 48 h i podaje publiczny adres później, więc przy wysyłce
+Zernio odpowiada zwykle `publishing` bez linku. Każdy przebieg na żywo pyta więc Zernio (`GET /v1/posts/{id}`) o posty
+TikTok/YouTube/Pinterest z ostatnich 14 dni (zmienna `ZERNIO_REFRESH_DAYS`), najnowsze najpierw, najwyżej 20 zapytań
+(`ZERNIO_REFRESH_MAX`), i zapisuje w `state/published.json` zmiany: `zernio_status`, `zernio_entry_status` i `permalink`.
+Przestaje pytać, gdy post ma stan końcowy i link, albo stan końcowy i minęły 72 h. Jeśli platforma odrzuci film już po
+przyjęciu, wpis dostaje `status: "failed"` z powodem od Zernio i przebieg jest czerwony (`NIEOPUBLIKOWANE …`).
+Błąd samego odczytu stanu to tylko `UWAGA` w logu.
+
 Limity Zernio: 25 postów na godzinę na konto; duplikat tego samego tekstu w ciągu 24 h jest
 odrzucany (automat traktuje go jako już opublikowany). Ponowienie po błędzie używa nowego
 klucza idempotencji, więc nie tworzy dwóch postów.

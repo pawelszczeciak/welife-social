@@ -11,7 +11,7 @@ import { join, resolve, dirname } from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import { loadQueue, validate, makeGraph, publishInstagram, publishFacebook } from "./lib.mjs";
 import { tiktokConfigured, getTikTokAccess, publishTikTok } from "./tiktok.mjs";
-import { zernioConfigured, makeZernio, findTikTokAccount, publishTikTokZernio, findYouTubeAccount, publishYouTubeZernio, findPinterestAccount, publishPinterestZernio } from "./zernio.mjs";
+import { zernioConfigured, makeZernio, findTikTokAccount, publishTikTokZernio, findYouTubeAccount, publishYouTubeZernio, findPinterestAccount, publishPinterestZernio, zernioPostStatus } from "./zernio.mjs";
 
 // Platformy opcjonalne, tylko przez Zernio: bez podłączonego konta pozycja czeka (bez zużywania prób)
 // i po 24 h jest pomijana.
@@ -82,6 +82,7 @@ export async function run(env = process.env, { root = resolve(dirname(fileURLToP
 
   let failures = 0;
   let changed = false;
+  const touched = new Set(); // wpisy zmienione w tym przebiegu: stanu w Zernio nie sprawdzamy od razu po wysyłce
   for (const post of loadQueue(join(root, "queue"))) {
     const due = Date.parse(post.publish_at);
     for (const platform of post.platforms ?? []) {
@@ -92,6 +93,7 @@ export async function run(env = process.env, { root = resolve(dirname(fileURLToP
       if (due > now) continue;
       const set = (patch) => {
         state[key] = { ...entry, ...patch, updated_at: new Date(now).toISOString() };
+        touched.add(key);
         changed = true;
       };
       if (now - due > staleMs && !post.force) {
@@ -133,7 +135,7 @@ export async function run(env = process.env, { root = resolve(dirname(fileURLToP
           const mediaUrl = await pickMedia(post);
           zernioAccount ??= await findTikTokAccount(env, zernio);
           const result = await publishTikTokZernio(env, zernio, zernioAccount.id, post, mediaUrl, { attempt: entry.attempts + 1 });
-          set({ status: "published", via: "zernio", id: result.id, zernio_status: result.status, permalink: result.permalink, attempts: entry.attempts + 1, published_at: new Date().toISOString() });
+          set({ status: "published", via: "zernio", id: result.id, zernio_status: result.status, permalink: result.permalink, attempts: entry.attempts + 1, published_at: new Date(now).toISOString() });
           log(`OPUBLIKOWANE ${key} przez Zernio → ${result.permalink ?? result.id} (${result.status})`);
           continue;
         }
@@ -147,7 +149,7 @@ export async function run(env = process.env, { root = resolve(dirname(fileURLToP
           }
           const mediaUrl = await pickMedia(post, platform);
           const result = await optional.publish(env, zernio, account.id, post, mediaUrl, { attempt: entry.attempts + 1 });
-          set({ status: "published", via: "zernio", id: result.id, zernio_status: result.status, permalink: result.permalink, attempts: entry.attempts + 1, published_at: new Date().toISOString() });
+          set({ status: "published", via: "zernio", id: result.id, zernio_status: result.status, permalink: result.permalink, attempts: entry.attempts + 1, published_at: new Date(now).toISOString() });
           log(`OPUBLIKOWANE ${key} przez Zernio → ${result.permalink ?? result.id} (${result.status})`);
           continue;
         }
@@ -214,12 +216,64 @@ export async function run(env = process.env, { root = resolve(dirname(fileURLToP
       }
     }
   }
+  if (live && viaZernio) {
+    const refreshed = await refreshZernio(state, zernio, {
+      now, log, skip: touched,
+      windowMs: Number(env.ZERNIO_REFRESH_DAYS ?? 14) * 24 * HOUR,
+      max: Number(env.ZERNIO_REFRESH_MAX ?? 20),
+    });
+    if (refreshed) changed = true;
+  }
   if (changed) writeFileSync(statePath, JSON.stringify(sortKeys(state), null, 2) + "\n");
   // Wyczerpane próby nie mogą zniknąć po jednym czerwonym przebiegu: dopóki pozycja z ostatnich
   // ALERT_WINDOW_HOURS (domyślnie 48) jest "failed" i nikt jej nie potwierdził, przebieg jest czerwony.
   const unresolved = findUnresolved(state, loadQueue(join(root, "queue")), now, Number(env.ALERT_WINDOW_HOURS ?? 48) * HOUR);
   for (const u of unresolved) log(`::error::NIEOPUBLIKOWANE ${u.key} (próby: ${u.attempts}): ${u.error ?? "brak opisu"}`);
   return { failures, changed, live, unresolved };
+}
+
+// Stan postów przyjętych przez Zernio (TikTok, YouTube, Pinterest). Przy wysyłce zapisujemy tylko odpowiedź
+// POST /posts, a TikTok odpowiada wtedy zwykle "publishing" bez linku. Tu, przy każdym przebiegu na żywo, pytamy
+// Zernio o posty z ostatnich ZERNIO_REFRESH_DAYS dni (domyślnie 14), najnowsze najpierw, najwyżej ZERNIO_REFRESH_MAX
+// (domyślnie 20) zapytań. Zapisujemy tylko zmiany (bez znacznika czasu sprawdzenia, żeby nie commitować co 10 minut).
+// Koniec sprawdzania: stan końcowy z linkiem, albo stan końcowy i 72 h od wysyłki (TikTok bywa bez linku).
+// Wpis odrzucony przez platformę po przyjęciu dostaje status "failed", więc alarm findUnresolved go pokaże.
+const ZERNIO_FINAL = new Set(["published", "failed", "partial", "cancelled", "not_found"]);
+const LINK_WAIT_MS = 72 * HOUR;
+
+export async function refreshZernio(state, call, { now = Date.now(), windowMs = 14 * 24 * HOUR, max = 20, log = console.log, skip = new Set() } = {}) {
+  const due = Object.entries(state)
+    .filter(([key, e]) => !skip.has(key) && e?.via === "zernio" && e.status === "published" && e.id)
+    .map(([key, e]) => ({ key, e, at: Date.parse(e.published_at) }))
+    .filter(({ e, at }) => Number.isFinite(at) && now - at <= windowMs
+      && !(ZERNIO_FINAL.has(e.zernio_status) && (e.permalink || now - at > LINK_WAIT_MS)))
+    .sort((a, b) => b.at - a.at)
+    .slice(0, Math.max(0, max));
+  let updated = 0;
+  for (const { key, e } of due) {
+    const platform = key.slice(key.lastIndexOf(":") + 1);
+    let s;
+    try {
+      s = await zernioPostStatus(call, e.id, platform);
+    } catch (err) {
+      log(`UWAGA ${key}: nie udało się odczytać stanu w Zernio (${err.message}); spróbuję w kolejnym przebiegu`);
+      continue;
+    }
+    const patch = { zernio_status: s.status };
+    if (s.entryStatus) patch.zernio_entry_status = s.entryStatus;
+    if (s.permalink) patch.permalink = s.permalink;
+    if (s.entryStatus === "failed") {
+      patch.status = "failed";
+      patch.error = `Zernio przyjął post, ale ${platform} go nie opublikował: ${s.error ?? s.category ?? "brak opisu"}`;
+    }
+    const diff = Object.entries(patch).some(([k, v]) => e[k] !== v);
+    if (!diff) continue;
+    state[key] = { ...e, ...patch, updated_at: new Date(now).toISOString() };
+    updated++;
+    if (patch.status === "failed") log(`BŁĄD ${key}: ${patch.error}`);
+    else log(`ZERNIO ${key}: ${s.status}${s.entryStatus ? ` (${platform}: ${s.entryStatus})` : ""}${s.permalink ? ` → ${s.permalink}` : ""}`);
+  }
+  return updated;
 }
 
 // Pozycje w stanie "failed" (próby wyczerpane), bez "acknowledged": true, których termin mieści się w oknie.

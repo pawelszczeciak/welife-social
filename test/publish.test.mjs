@@ -372,7 +372,7 @@ test("TikTok: nowy sekret TIKTOK_REFRESH_TOKEN (ponowna autoryzacja) ma pierwsze
 });
 
 // --- TikTok przez Zernio ---------------------------------------------------------------
-async function mockZernio({ accounts = [{ _id: "acc_tt", platform: "tiktok", username: "welife.world" }], failPosts = 0, boards = [] } = {}) {
+async function mockZernio({ accounts = [{ _id: "acc_tt", platform: "tiktok", username: "welife.world" }], failPosts = 0, boards = [], postStatus = "published", posts = {} } = {}) {
   const calls = [];
   let fails = failPosts;
   const server = createServer(async (req, res) => {
@@ -404,7 +404,17 @@ async function mockZernio({ accounts = [{ _id: "acc_tt", platform: "tiktok", use
       }
       const platform = call.json?.platforms?.[0]?.platform ?? "tiktok";
       const link = platform === "youtube" ? "https://www.youtube.com/watch?v=abc123" : platform === "pinterest" ? "https://www.pinterest.com/pin/123/" : "https://www.tiktok.com/@welife.world/video/1";
+      if (postStatus === "publishing") {
+        // TikTok przetwarza film: Zernio odpowiada "publishing", bez linku (docs: post-lifecycle).
+        return send(201, { message: "ok", post: { _id: "zp_1", status: "publishing", platforms: [{ platform, status: "uploading" }] } });
+      }
       return send(201, { message: "ok", post: { _id: platform === "youtube" ? "zp_yt" : "zp_1", status: "published", platforms: [{ platform, status: "published", platformPostUrl: link }] } });
+    }
+    // GET /posts/{id}: stan po przyjęciu; posts[id] = { code?, body } albo brak (404).
+    const got = url.pathname.match(/^\/api\/v1\/posts\/([^/]+)$/);
+    if (got && req.method === "GET") {
+      const r = posts[decodeURIComponent(got[1])];
+      return r ? send(r.code ?? 200, r.body) : send(404, { error: "not_found" });
     }
     send(404, { error: "not_found" });
   });
@@ -665,4 +675,80 @@ test("YouTube i Pinterest dostają adres pliku bez „@” (GitHub raw), TikTok 
   for (const p of ["youtube", "pinterest"]) assert.doesNotMatch(JSON.stringify(byPlatform[p]), /@abc123/, `${p}: adres z „@”`);
   media.close();
   z.close();
+});
+
+// --- Stan postów po przyjęciu przez Zernio ---------------------------------------------
+test("Zernio: TikTok \"publishing\" bez linku; kolejny przebieg pyta o stan i zapisuje link, potem przestaje pytać", async () => {
+  const posts = {};
+  const z = await mockZernio({ postStatus: "publishing", posts });
+  const root = fixture([ttReel()]);
+  await run(zernioEnv(z), { root, ...quiet });
+  let s = state(root)["r1:tiktok"];
+  assert.deepEqual([s.status, s.zernio_status, s.permalink], ["published", "publishing", null]);
+  assert.equal(z.calls.filter((c) => c.method === "GET" && c.path.startsWith("/api/v1/posts/")).length, 0, "ten sam przebieg nie pyta od razu po wysyłce");
+  posts.zp_1 = { body: { post: { _id: "zp_1", status: "publishing", platforms: [{ platform: "tiktok", status: "uploading" }] } } };
+  const logs = [];
+  await run(zernioEnv(z, { NOW: "2026-11-02T19:00:00+01:00" }), { root, log: (l) => logs.push(l) });
+  assert.equal(state(root)["r1:tiktok"].zernio_entry_status, "uploading");
+  posts.zp_1 = { body: { post: { _id: "zp_1", status: "published", platforms: [{ platform: "tiktok", status: "published", platformPostUrl: "https://www.tiktok.com/@welife.world/video/77" }] } } };
+  await run(zernioEnv(z, { NOW: "2026-11-02T19:10:00+01:00" }), { root, log: (l) => logs.push(l) });
+  s = state(root)["r1:tiktok"];
+  assert.deepEqual([s.status, s.zernio_status, s.zernio_entry_status, s.permalink], ["published", "published", "published", "https://www.tiktok.com/@welife.world/video/77"]);
+  assert.ok(logs.some((l) => l === "ZERNIO r1:tiktok: published (tiktok: published) → https://www.tiktok.com/@welife.world/video/77"));
+  assert.equal(z.calls.filter((c) => c.method === "POST" && c.path === "/api/v1/posts").length, 1, "bez ponownej publikacji");
+  const gets = () => z.calls.filter((c) => c.method === "GET" && c.path === "/api/v1/posts/zp_1").length;
+  const before = gets();
+  await run(zernioEnv(z, { NOW: "2026-11-02T19:20:00+01:00" }), { root, ...quiet });
+  assert.equal(gets(), before, "stan końcowy z linkiem: bez kolejnych zapytań");
+  assert.doesNotMatch(readFileSync(join(root, "state", "published.json"), "utf8"), /sk_test/);
+  z.close();
+});
+
+test("Zernio: TikTok odrzucił film po przyjęciu → status failed z powodem i alarm NIEOPUBLIKOWANE", async () => {
+  const posts = {};
+  const z = await mockZernio({ postStatus: "publishing", posts });
+  const root = fixture([ttReel()]);
+  await run(zernioEnv(z), { root, ...quiet });
+  posts.zp_1 = { body: { post: { _id: "zp_1", status: "failed", platforms: [{ platform: "tiktok", status: "failed", errorMessage: "Video rejected: music copyright", errorCategory: "platform_rejected" }] } } };
+  const logs = [];
+  const r = await run(zernioEnv(z, { NOW: "2026-11-02T19:00:00+01:00" }), { root, log: (l) => logs.push(l) });
+  const s = state(root)["r1:tiktok"];
+  assert.equal(s.status, "failed");
+  assert.match(s.error, /tiktok go nie opublikował: Video rejected: music copyright/);
+  assert.deepEqual(r.unresolved.map((u) => u.key), ["r1:tiktok"]);
+  assert.ok(logs.some((l) => l.startsWith("::error::NIEOPUBLIKOWANE r1:tiktok")));
+  z.close();
+});
+
+test("Zernio: błąd odczytu stanu to tylko uwaga; tryb próbny i stare wpisy nie pytają; limit zapytań na przebieg", async () => {
+  const posts = { zp_1: { code: 500, body: { error: "upstream" } } };
+  const z = await mockZernio({ postStatus: "publishing", posts });
+  const root = fixture([ttReel()]);
+  await run(zernioEnv(z), { root, ...quiet });
+  const logs = [];
+  const r = await run(zernioEnv(z, { NOW: "2026-11-02T19:00:00+01:00" }), { root, log: (l) => logs.push(l) });
+  assert.equal(r.failures, 0);
+  assert.equal(state(root)["r1:tiktok"].zernio_status, "publishing");
+  assert.ok(logs.some((l) => /^UWAGA r1:tiktok: nie udało się odczytać stanu w Zernio \(Zernio stan posta: HTTP 500/.test(l)));
+  const gets = () => z.calls.filter((c) => c.method === "GET" && c.path.startsWith("/api/v1/posts/")).length;
+  let before = gets();
+  await run(zernioEnv(z, { PUBLISH_LIVE: "false", NOW: "2026-11-02T19:10:00+01:00" }), { root, ...quiet });
+  assert.equal(gets(), before, "tryb próbny nie pyta Zernio");
+  await run(zernioEnv(z, { NOW: "2026-11-20T19:00:00+01:00" }), { root, ...quiet });
+  assert.equal(gets(), before, "wpis starszy niż 14 dni nie jest sprawdzany");
+  z.close();
+
+  // Limit: najwyżej ZERNIO_REFRESH_MAX zapytań, najnowsze najpierw.
+  const { refreshZernio } = await import("../scripts/publish.mjs");
+  const asked = [];
+  const call = async (method, path) => {
+    asked.push(path);
+    return { status: 200, json: { post: { status: "publishing", platforms: [{ platform: "tiktok", status: "uploading" }] } } };
+  };
+  const now = Date.parse("2026-11-10T12:00:00Z");
+  const st = {};
+  for (let i = 1; i <= 5; i++) st[`p${i}:tiktok`] = { status: "published", via: "zernio", id: `z${i}`, zernio_status: "publishing", permalink: null, published_at: new Date(now - i * 3600e3).toISOString() };
+  const n = await refreshZernio(st, call, { now, max: 2, log: () => {} });
+  assert.deepEqual(asked, ["/posts/z1", "/posts/z2"]);
+  assert.equal(n, 2);
 });
