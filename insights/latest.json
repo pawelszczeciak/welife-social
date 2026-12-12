@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-11T03:34:56.971Z",
+  "collected_at": "2026-12-12T03:33:40.233Z",
   "instagram": {
     "followers": 4,
-    "media_count": 110,
+    "media_count": 112,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-11-2030-lg3",
+        "id": "18422833687094300",
+        "permalink": "https://www.instagram.com/reel/Dg0f-DAtHNP/",
+        "published_at": "2026-12-11T19:39:36+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LG3.mp4",
+        "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-11-1230-lz2",
+        "id": "18105333515552709",
+        "permalink": "https://www.instagram.com/reel/DgzpHHqhKLe/",
+        "published_at": "2026-12-11T11:40:15+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ2.mp4",
+        "hook": "Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-10-2030-lo2",
         "id": "17962257726336739",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-05-2100-r13-en",
-        "id": "18108846998214388",
-        "permalink": "https://www.instagram.com/reel/DfX3DoCFeuZ/",
-        "published_at": "2026-11-05T20:12:01+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "21:00",
-        "media": "R13-en.mp4",
-        "hook": "Do you know in the morning what's for dinner, or decide at 6 pm? Comment A or B.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-05-1830-r13",
-        "id": "17914031364474209",
-        "permalink": "https://www.instagram.com/reel/DfXlS28Em7_/",
-        "published_at": "2026-11-05T17:36:44+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R13.mp4",
-        "hook": "Wiesz rano, co na obiad, czy decydujesz o 18:00? Napisz A albo B w komentarzu.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-11-2030-lg3",
+        "id": "30109571408634372",
+        "published_at": "2026-12-11T19:39:45+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LG3.mp4",
+        "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-11-1230-lz2",
+        "id": "1692324265754159",
+        "published_at": "2026-12-11T11:40:26+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ2.mp4",
+        "hook": "Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-10-2030-lo2",
         "id": "1488212783426089",
@@ -2049,7 +2081,7 @@
         "slot": "12:30",
         "media": "LZ1.mp4",
         "hook": "Zakupy bez zgadywania: lista z planu posiłków i oferty sklepów przy liście",
-        "views": 0,
+        "views": 1,
         "reactions": 0,
         "comments": 0,
         "shares": null,
@@ -2097,7 +2129,7 @@
         "slot": "20:30",
         "media": "LE1.mp4",
         "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi",
-        "views": 0,
+        "views": 1,
         "reactions": 0,
         "comments": 0,
         "shares": null,
@@ -2672,9 +2704,41 @@
     ]
   },
   "tiktok": {
-    "followers": 2,
+    "followers": 3,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-11-2030-lg3",
+        "id": "6b1c6cc824f9d7093c538efb",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7718133555393613095?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-11T19:39:55.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LG3.mp4",
+        "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
+        "views": 141,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-11-1230-lz2",
+        "id": "6b1be9cd0ea6368b83602000",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7718010050094091553?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-11T11:40:39.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ2.mp4",
+        "hook": "Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich",
+        "views": 205,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-10-2030-lo2",
         "id": "6b1b245559105dc7fca2591a",
@@ -2686,8 +2750,8 @@
         "slot": "20:30",
         "media": "LO2.mp4",
         "hook": "Optymalizuj treningi i zakupy: kalendarz treningów i „Optymalizuj” koszyk w jednym miejscu",
-        "views": 107,
-        "likes": 1,
+        "views": 396,
+        "likes": 2,
         "comments": 0,
         "shares": 0
       },
@@ -2702,8 +2766,8 @@
         "slot": "12:30",
         "media": "LA1.mp4",
         "hook": "5 km zrobione, ale gdzie to zapisać? Trening i jedzenie w jednym miejscu",
-        "views": 275,
-        "likes": 0,
+        "views": 348,
+        "likes": 2,
         "comments": 0,
         "shares": 0
       },
@@ -2862,7 +2926,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 694,
+        "views": 695,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3134,8 +3198,8 @@
         "slot": "12:30",
         "media": "R36.mp4",
         "hook": "Które pytanie męczy Cię najbardziej: 1, 2 czy 3? Napisz numer.",
-        "views": 239,
-        "likes": 0,
+        "views": 240,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       },
@@ -3150,7 +3214,7 @@
         "slot": "18:30",
         "media": "R32.mp4",
         "hook": "Liczby na ekranie czy jedzenie bez liczenia? Napisz A albo B.",
-        "views": 263,
+        "views": 264,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3182,7 +3246,7 @@
         "slot": "12:30",
         "media": "R27.mp4",
         "hook": "W jakim języku gotujecie w domu? Napisz w komentarzu.",
-        "views": 242,
+        "views": 243,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3524,7 +3588,7 @@
         "slot": "18:30",
         "media": "R18.mp4",
         "hook": "Ile obiadów planujesz naraz: 1 dzień, 3–4 dni czy cały tydzień? Napisz w komentarzu.",
-        "views": 765,
+        "views": 766,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3540,71 +3604,7 @@
         "slot": "15:00",
         "media": "R8-en.mp4",
         "hook": "Do you know what you spend on food each week, or guess? Comment KNOW or GUESS.",
-        "views": 547,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-09-1230-r8",
-        "id": "6af4d70fa3168a2e75795738",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706135016916421920?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-09T11:39:27.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R8.mp4",
-        "hook": "Wiesz, ile wydajesz tygodniowo na jedzenie, czy zgadujesz? Napisz WIEM albo ZGADUJĘ.",
-        "views": 758,
-        "likes": 3,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-08-2100-r16-en",
-        "id": "6af4d70fa3168a2e75795737",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7705896190012869920?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-08T20:12:37.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "21:00",
-        "media": "R16-en.mp4",
-        "hook": "What do you throw away most from your fridge? Tell us in the comments.",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-08-1830-r16",
-        "id": "6af4d70fa3168a2e75795736",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7705856154789793056?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-08T17:37:14.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R16.mp4",
-        "hook": "Co najczęściej wyrzucasz z lodówki? Napisz w komentarzu.",
-        "views": 0,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-08-1500-r7-en",
-        "id": "6af4d70fa3168a2e75795735",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7705802873656937760?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-08T14:10:32.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R7-en.mp4",
-        "hook": "Do you keep receipts or bin them straight away? Tell us in the comments.",
-        "views": 515,
+        "views": 548,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3616,6 +3616,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-11-2030-lg3",
+        "id": "6b1c6ef126ba67761a25b0f2",
+        "permalink": "https://www.youtube.com/watch?v=qHS4VPKPON8",
+        "published_at": "2026-12-11T19:40:17.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LG3.mp4",
+        "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
+        "views": 95,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-11-1230-lz2",
+        "id": "6b1bebb0994ef9633e864e38",
+        "permalink": "https://www.youtube.com/watch?v=WfxibbA4xSI",
+        "published_at": "2026-12-11T11:41:03.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ2.mp4",
+        "hook": "Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich",
+        "views": 50,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-10-2030-lo2",
         "id": "6b1b26e86b322a0560bbc76e",
         "permalink": "https://www.youtube.com/watch?v=evkvJxzc6No",
@@ -3626,7 +3658,7 @@
         "slot": "20:30",
         "media": "LO2.mp4",
         "hook": "Optymalizuj treningi i zakupy: kalendarz treningów i „Optymalizuj” koszyk w jednym miejscu",
-        "views": 51,
+        "views": 45,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3642,7 +3674,7 @@
         "slot": "12:30",
         "media": "LA1.mp4",
         "hook": "5 km zrobione, ale gdzie to zapisać? Trening i jedzenie w jednym miejscu",
-        "views": 116,
+        "views": 114,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3754,7 +3786,7 @@
         "slot": "12:30",
         "media": "P08.mp4",
         "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
-        "views": 79,
+        "views": 80,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3834,7 +3866,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 194,
+        "views": 196,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4281,8 +4313,8 @@
         "reel": {
           "n": 72,
           "median": 0,
-          "total": 20,
-          "likes": 20,
+          "total": 19,
+          "likes": 19,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4308,7 +4340,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 79,
+          "n": 80,
           "median": 0,
           "total": 19,
           "likes": 19,
@@ -4317,10 +4349,10 @@
           "shares": 0
         },
         "en": {
-          "n": 16,
+          "n": 15,
           "median": 1,
-          "total": 10,
-          "likes": 10,
+          "total": 9,
+          "likes": 9,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4328,7 +4360,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 4,
+          "n": 5,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4337,7 +4369,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 34,
+          "n": 35,
           "median": 0,
           "total": 11,
           "likes": 11,
@@ -4346,7 +4378,7 @@
           "shares": 0
         },
         "18:30": {
-          "n": 18,
+          "n": 17,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4391,10 +4423,10 @@
           "shares": 0
         },
         "21:00": {
-          "n": 6,
+          "n": 5,
           "median": 0,
-          "total": 2,
-          "likes": 2,
+          "total": 1,
+          "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4486,17 +4518,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-05-1830-r13",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Wiesz rano, co na obiad, czy decydujesz o 18:00? Napisz A albo B w komentarzu."
-        },
-        {
           "key": "2026-11-06-0730-r1-dzwiek",
           "kind": "reel",
           "lang": "pl",
@@ -4539,17 +4560,28 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Jesteś A czy B? Napisz w komentarzu."
+        },
+        {
+          "key": "2026-11-07-0830-c2",
+          "kind": "image",
+          "lang": "pl",
+          "slot": "08:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Ile słoików passaty masz teraz w szafce? Przyznaj się w komentarzu."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 43,
+      "posts": 45,
       "by_kind": {
         "reel": {
-          "n": 43,
+          "n": 45,
           "median": 0,
-          "total": 185,
+          "total": 187,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4558,9 +4590,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 41,
+          "n": 43,
           "median": 0,
-          "total": 2,
+          "total": 4,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4569,18 +4601,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 4,
+          "n": 5,
           "median": 0,
-          "total": 0,
+          "total": 1,
           "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 25,
+          "n": 26,
           "median": 0,
-          "total": 1,
+          "total": 2,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4639,6 +4671,26 @@
           "shares": null
         },
         {
+          "key": "2026-12-09-1230-lz1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 1,
+          "likes": 0,
+          "shares": null,
+          "hook": "Zakupy bez zgadywania: lista z planu posiłków i oferty sklepów przy liście"
+        },
+        {
+          "key": "2026-12-07-2030-le1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 1,
+          "likes": 0,
+          "shares": null,
+          "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi"
+        },
+        {
           "key": "2026-12-04-1230-cz4",
           "kind": "reel",
           "lang": "pl",
@@ -4647,26 +4699,6 @@
           "likes": 0,
           "shares": null,
           "hook": "Trzy osoby kupiły mak. Śledzi nie kupił nikt."
-        },
-        {
-          "key": "2026-11-14-1830-r22",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 1,
-          "likes": 0,
-          "shares": null,
-          "hook": "Dla ilu osób gotujesz? Napisz liczbę w komentarzu."
-        },
-        {
-          "key": "2026-12-10-2030-lo2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "20:30",
-          "views": 0,
-          "likes": 0,
-          "shares": null,
-          "hook": "Optymalizuj treningi i zakupy: kalendarz treningów i „Optymalizuj” koszyk w jednym miejscu"
         }
       ],
       "bottom": [
@@ -4724,13 +4756,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 59,
+      "posts": 57,
       "by_kind": {
         "reel": {
-          "n": 59,
+          "n": 57,
           "median": 273,
-          "total": 23810,
-          "likes": 39,
+          "total": 23251,
+          "likes": 40,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4740,16 +4772,16 @@
         "pl": {
           "n": 51,
           "median": 271,
-          "total": 20295,
-          "likes": 38,
+          "total": 20250,
+          "likes": 39,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 6,
-          "median": 377.5,
-          "total": 2039,
+          "n": 4,
+          "median": 394,
+          "total": 1525,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4758,27 +4790,27 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 4,
-          "median": 194,
-          "total": 839,
-          "likes": 2,
+          "n": 5,
+          "median": 273,
+          "total": 1269,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
           "n": 29,
-          "median": 275,
-          "total": 12487,
+          "median": 274,
+          "total": 12010,
           "likes": 22,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 14,
+          "n": 13,
           "median": 271,
-          "total": 5433,
+          "total": 5435,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -4803,17 +4835,17 @@
           "shares": 0
         },
         "15:00": {
-          "n": 4,
-          "median": 531,
-          "total": 1927,
+          "n": 3,
+          "median": 548,
+          "total": 1413,
           "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "21:00": {
-          "n": 3,
-          "median": 120,
+          "n": 2,
+          "median": 180,
           "total": 360,
           "likes": 0,
           "comments": 0,
@@ -4875,36 +4907,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-08-1830-r16",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 0,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Co najczęściej wyrzucasz z lodówki? Napisz w komentarzu."
-        },
-        {
-          "key": "2026-11-08-2100-r16-en",
-          "kind": "reel",
-          "lang": "en",
-          "slot": "21:00",
-          "views": 0,
-          "likes": 0,
-          "shares": 0,
-          "hook": "What do you throw away most from your fridge? Tell us in the comments."
-        },
-        {
-          "key": "2026-12-10-2030-lo2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "20:30",
-          "views": 107,
-          "likes": 1,
-          "shares": 0,
-          "hook": "Optymalizuj treningi i zakupy: kalendarz treningów i „Optymalizuj” koszyk w jednym miejscu"
-        },
-        {
           "key": "2026-12-08-2030-lz6",
           "kind": "reel",
           "lang": "pl",
@@ -4923,17 +4925,47 @@
           "likes": 0,
           "shares": 0,
           "hook": "How many dinners do you plan at once: 1 day, 3–4 days or the whole week? Tell us in the comments."
+        },
+        {
+          "key": "2026-12-11-2030-lg3",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 141,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE"
+        },
+        {
+          "key": "2026-12-11-1230-lz2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 205,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich"
+        },
+        {
+          "key": "2026-12-08-1230-ld1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 217,
+          "likes": 1,
+          "shares": 0,
+          "hook": "Jeden dzień, jedna aplikacja: plan, zakupy, Spiżarnia, trening i woda w WE.LIFE"
         }
       ]
     },
     "youtube": {
       "metric": "views",
-      "posts": 41,
+      "posts": 43,
       "by_kind": {
         "reel": {
-          "n": 41,
+          "n": 43,
           "median": 68,
-          "total": 4453,
+          "total": 4593,
           "likes": 5,
           "comments": 0,
           "saved": 0,
@@ -4942,9 +4974,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 41,
+          "n": 43,
           "median": 68,
-          "total": 4453,
+          "total": 4593,
           "likes": 5,
           "comments": 0,
           "saved": 0,
@@ -4953,18 +4985,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 4,
-          "median": 129,
-          "total": 632,
+          "n": 5,
+          "median": 97,
+          "total": 721,
           "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 25,
-          "median": 75,
-          "total": 2967,
+          "n": 26,
+          "median": 74.5,
+          "total": 3018,
           "likes": 3,
           "comments": 0,
           "saved": 0,
