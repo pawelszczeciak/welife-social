@@ -1,4 +1,4 @@
-# Dzienna lista: gdzie komentować i co napisać (7–13.12.2026)
+# Dzienna lista: gdzie komentować i co napisać (14–20.12.2026)
 
 Kwadrans dziennie z Twojego konta @welife.world, ręcznie. Nic tu nie publikuje się samo.
 
@@ -8,7 +8,7 @@ Kwadrans dziennie z Twojego konta @welife.world, ręcznie. Nic tu nie publikuje 
 2. **Ile:** 5–8 komentarzy dziennie. Pod tym samym kontem najwyżej raz w tygodniu.
 3. **Jak:** weź gotowy komentarz z dnia i **dopasuj jedno słowo do posta** (danie, liczba osób, coś, co autor powiedział). Ten sam tekst nigdy dwa razy. Jeśli komentarz nie pasuje do posta, nie wklejaj go na siłę, tylko pomiń post.
 4. **Nigdy:** linków, „zapraszam na profil”, nazwy WE.LIFE, emoji na początku, „super post”. Ludzie klikają w profil, gdy komentarz jest konkretny, nie gdy coś się im proponuje.
-5. **Twoja rolka o 12:30:** przez pierwszą godzinę odpowiadaj na każdy komentarz pod nią, choćby jednym zdaniem.
+5. **Twoje rolki o 12:30 i 20:30:** przez pierwszą godzinę po każdej odpowiadaj na każdy komentarz pod nią, choćby jednym zdaniem.
 
 Najszybsza droga do komentarzy dopasowanych do konkretnego posta: wklej mi tu 5 postów (tekst albo zrzut ekranu z nazwą konta), a dostaniesz po jednym komentarzu do każdego.
 
@@ -16,152 +16,159 @@ Liczby w komentarzach pochodzą z planera Wigilii i z przepisów WE.LIFE, więc 
 
 ---
 
-## Poniedziałek 7.12: barszcz
+## Poniedziałek 14.12: kompot z suszu
 
-Twoja rolka o 12:30: zupa pomidorowa z ryżem.
+Twoja rolka o 12:30: „Trening w domu? Sprzęt z Allegro i plan treningów w jednym miejscu” (Na żywo, Fit). O 20:30: „Część codziennych obowiązków oddajesz eNzi” (Na żywo, eNzi).
 
-**Gdzie szukać:** Instagram (wyszukiwarka): `barszcz wigilijny`, `#barszczczerwony` · TikTok: `barszcz czerwony na wigilię` · YouTube Shorts: `barszcz wigilijny przepis`
+**Gdzie szukać:** Instagram: `kompot z suszu`, `#kompotzsuszu` · TikTok: `kompot z suszu na wigilię` · YouTube Shorts: `kompot wigilijny` · trening: Instagram `trening w domu`, TikTok `ćwiczenia w domu`
 
-**Pod przepisem na barszcz (dane):**
-> Przy kilku potrawach na stole wystarcza ok. 250 ml barszczu na osobę, czyli na 8 osób 2 litry. Na litr idzie ok. 600 g buraków.
+**Pod kompotem (dane):**
+> Na osobę liczy się ok. 250 ml kompotu, czyli na 8 osób 2 litry. Suszu wystarcza ok. 30 g na osobę.
 
-**Pod barszczem robionym w Wigilię (brakujący przypadek):**
-> Warto go ugotować dzień wcześniej, na drugi dzień jest lepszy. W Wigilię zostaje tylko podgrzać i nie zagotować.
+**Pod gotowaniem w Wigilię (brakujący przypadek):**
+> Kompot można ugotować dzień przed Wigilią i odstawić do wystudzenia. Jedna rzecz mniej na ostatni dzień.
 
-**Pytanie, gdy autor robi zakwas:**
-> Ile dni przed Wigilią nastawiasz zakwas? Tego w przepisach zwykle brakuje.
-
----
-
-## Wtorek 8.12: uszka
-
-Twoja rolka o 12:30: czat „Kiedy lepimy uszka?”. Odpowiadaj na komentarze, to rolka, przy której ludzie lubią pisać, jak jest u nich.
-
-**Gdzie szukać:** Instagram: `uszka z grzybami`, `#uszka` · TikTok: `uszka do barszczu` · YouTube Shorts: `uszka wigilijne`
-
-**Pod lepieniem uszek (brakujący przypadek):**
-> Dobrze dopisać, że uszka można ulepić 2 dni przed Wigilią i zamrozić. W Wigilię zostaje tylko je ugotować tuż przed kolacją.
-
-**Pod pytaniem „ile zrobić” (dane):**
-> Do barszczu liczy się zwykle 6 uszek na osobę, więc na 8 osób to niecałe 50. Każdy, kto lepił 150, wie, ile zostaje.
-
-**Jedno zdanie, gdy post nic więcej nie potrzebuje:**
-> Te zakładki wyglądają, jakby ktoś je lepił od czterdziestu lat.
-
----
-
-## Środa 9.12: ryba na Wigilię
-
-Twoja rolka o 12:30: dorsz z masłem czosnkowym.
-
-**Gdzie szukać:** Instagram: `karp na wigilię`, `ryba po grecku` · TikTok: `karp smażony`, `ryba po grecku przepis` · YouTube Shorts: `ryba po grecku`
-
-**Pod karpiem (dane):**
-> Jedno dzwonko na osobę, czyli ok. 180 g, wystarcza, kiedy obok jest jeszcze ryba po grecku i śledzie.
-
-**Pod rybą po grecku (rozwinięcie):**
-> Najlepsza jest zrobiona dzień wcześniej, bo musi się przegryźć. Jedna rzecz mniej do zrobienia 24 grudnia.
-
----
-
-## Czwartek 10.12: szybkie obiady w tygodniu przed świętami
-
-Twoja rolka o 12:30: „5 km zrobione, ale gdzie to zapisać?” (Na żywo, Fit i forma). O 20:30: „Optymalizuj treningi i zakupy”.
-
-**Gdzie szukać:** Instagram: `szybki obiad`, `#obiadnaszybko` · TikTok: `obiad w 30 minut` · YouTube Shorts: `szybki obiad przepis` · bieganie: Instagram `#bieganie`, TikTok `bieganie zimą`
-
-**Pod obiadem z jednej patelni (rozwinięcie):**
-> Grudzień to najlepszy moment na takie dania. Wszyscy myślą już o świętach, a obiad i tak musi być codziennie.
-
-**Pytanie:**
-> Planujesz obiady na cały tydzień naraz, czy decydujesz rano?
-
-**Pod bieganiem (pytanie):**
-> Biegasz w grudniu? Czy zimą wygrywa u Ciebie trening w domu, bo po ciemku i w błocie po prostu się nie chce?
-
-**Pod Twoją rolką w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta o spalone kalorie: „Spalone kalorie są w WE.LIFE szacowane, nie mierzone. Widzisz je obok kalorii i białka z jedzenia na dziś.”
-- Ktoś pyta o zegarek: „Trening planujesz i odhaczasz sam w kalendarzu treningów, bez łączenia z zegarkiem.”
-- Ktoś pyta, czy to płatne: „Konto jest bezpłatne, bez karty.”
-
----
-
-## Piątek 11.12: śniadania i śledzie
-
-Twoja rolka o 12:30: „Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich” (Na żywo, zakupy). O 20:30: „Jeden obiad dla całej rodziny?” (LG3, „Połącz posiłek dla rodziny”); LG1 („Udostępnij plan”) wstrzymana, funkcji nie ma na produkcji.
-
-**Gdzie szukać:** Instagram: `jajecznica`, `śledzie w oleju` · TikTok: `śledzie na wigilię` · YouTube Shorts: `śledzie w oleju przepis` · zakupy: Instagram `lista zakupów`, TikTok `zakupy na cały tydzień`
-
-**Pod jajecznicą (dane z przepisu):**
-> Średni ogień, mieszanie przez 3-4 minuty i zdjęcie z patelni, zanim całkiem się zetnie. Wtedy zostaje kremowa.
-
-**Pod śledziami (brakujący przypadek):**
-> Śledzie w oleju z cebulą są najlepsze po 2 dniach, więc to idealna rzecz na weekend przed Wigilią. Licz ok. 60 g na osobę.
-
-**Pod listą zakupów (pytanie):**
-> Robisz listę zakupów na cały tydzień, czy dopisujesz rzeczy na bieżąco w telefonie?
-
-**Pod Twoją rolką w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta, w jakich sklepach: „Na liście widzisz oferty sklepów partnerskich ze zdjęciem i ceną opakowania. Z listy przechodzisz do oferty, a zamówienie i płatność są w sklepie partnera.” Nazw sklepów nie podawaj.
-- Ktoś pyta, czy zamówi w aplikacji: „Nie. W WE.LIFE układasz listę i sprawdzasz oferty, a zamówienie, płatność i dostawa są w sklepie partnera.”
-
----
-
-## Sobota 12.12: lista zakupów na Wigilię
-
-Twoja rolka o 12:30: „Co dziś na obiad? Plan posiłków na cały tydzień” (Na żywo, plan). O 20:30: „Plany żywieniowe i ruch dla całej rodziny”.
-
-**Gdzie szukać:** Instagram: `lista zakupów na wigilię`, `przygotowania do świąt` · TikTok: `lista zakupów wigilia` · YouTube Shorts: `zakupy na święta` · plan: Instagram `plan posiłków`, TikTok `jadłospis na tydzień`
-
-**Pod listą zakupów (dane):**
-> Na 6 osób i 9 potraw wychodzi ok. 23 pozycje. Spisanie ich tydzień wcześniej i podział, kto co kupuje, oszczędza jedną kłótnię 23 grudnia.
-
-**Pytanie:**
-> Robicie jedne duże zakupy, czy każdy kupuje do swojej potrawy?
-
-**Pod plackami z cukinii (dane z przepisu):**
-> Odstawienie startej cukinii na 10 minut i dobre odciśnięcie robi tu całą różnicę, inaczej ciasto robi się wodniste.
-
-**Pod planem posiłków (pytanie):**
-> Ile obiadów w tygodniu gotujecie od zera? A ile razy ratują Was resztki z wczoraj?
+**Pod treningiem w domu (pytanie):**
+> Ile razy w tygodniu udaje Ci się poćwiczyć w grudniu? Czy przed świętami trening pierwszy wypada z kalendarza?
 
 **Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta, skąd przepisy: „Plan na dzień i tydzień układasz z przepisów w WE.LIFE, każdy jest rozpisany krok po kroku. Lista zakupów układa się z planu i pomija to, co masz już w Spiżarni.”
-- Pod rolką o rodzinie ktoś pyta o alergie: „Każdego domownika dodajesz z jego dietą, alergenami i liczbą posiłków, a plan i lista uwzględniają wszystkich. Przy alergii i tak sprawdzaj skład, bo to pomoc w planowaniu, a nie gwarancja.”
+- Ktoś pyta o sprzęt: „W trybie „Fit i forma” zakładka „Sprzęt sportowy” prowadzi do Allegro. Zamówienie i płatność są już na Allegro.”
+- Ktoś pyta, czy eNzi sam coś zmienia: „Nie. eNzi proponuje plan, listę i treningi, a Ty zatwierdzasz każdą zmianę. Piszesz do niego, głosowo nie działa. To asystent AI, więc może się pomylić.”
 
 ---
 
-## Niedziela 13.12: pierogi
+## Wtorek 15.12: kapusta z grochem
 
-Twoja rolka o 12:30: „Ile dziś wypiłeś wody?” (Na żywo, woda i waga). O 20:30: gulasz z indyka z kaszą gryczaną (przepis).
+Twoja rolka o 12:30: „Obniżki bez przeglądania gazetek: „Oferty dnia” i „Max promo”” (Na żywo, zakupy). O 20:30: makaron z tuńczykiem i kukurydzą (przepis).
 
-**Gdzie szukać:** Instagram: `pierogi z kapustą i grzybami`, `#pierogi` · TikTok: `pierogi na wigilię` · YouTube Shorts: `lepienie pierogów` · woda: Instagram `#nawodnienie`, TikTok `ile wody dziennie`
+**Gdzie szukać:** Instagram: `kapusta z grochem`, `#kapustazgrochem` · TikTok: `kapusta z grochem na wigilię` · YouTube Shorts: `kapusta z grochem przepis` · obiad: TikTok `makaron z tuńczykiem`
 
-**Pod pytaniem „ile ulepić” (dane):**
-> Przy kilku potrawach na stole 6 pierogów na osobę wystarcza. Na 10 osób to ok. 60 sztuk, reszta i tak ląduje w zamrażarce.
+**Pod kapustą z grochem (dane):**
+> Na osobę wystarcza ok. 120 g, więc na 8 osób niecały kilogram. Grochu idzie ok. 20 g na osobę.
 
-**Pod lepieniem w Wigilię (brakujący przypadek):**
-> Pierogi też można ulepić 2 dni wcześniej i zamrozić. W Wigilię zostaje ugotowanie i cebulka.
+**Pod gotowaniem grochu (brakujący przypadek):**
+> Groch najlepiej namoczyć na noc 2 dni przed Wigilią. Dzień przed gotujesz go z kapustą, a w Wigilię już tylko podgrzewasz.
+
+**Pod makaronem z tuńczykiem (dane z przepisu):**
+> Na jedną porcję wystarcza 80 g makaronu i 100 g kukurydzy. Tuńczyka warto odcedzić, zanim trafi do miski.
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, skąd obniżki: „„Oferty dnia” pokazują produkty sklepów partnerskich, których cena właśnie spadła, a obok wcześniejszą najniższą cenę. Zamówienie i płatność są w sklepie partnera.” Nazw sklepów nie podawaj.
+
+---
+
+## Środa 16.12: ryba po grecku
+
+Twoja rolka o 12:30: „Cały dom na jednej liście: domownicy z własnymi preferencjami” (Na żywo, domownicy). O 20:30: „Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama” (Na żywo, Wigilia).
+
+**Gdzie szukać:** Instagram: `ryba po grecku`, `#rybapogrecku` · TikTok: `ryba po grecku na wigilię` · YouTube Shorts: `ryba po grecku przepis` · Wigilia: Instagram `wigilia dla rodziny`, TikTok `ile jedzenia na wigilię`
+
+**Pod rybą po grecku (dane):**
+> Na osobę liczy się ok. 200 g, z czego ryby jest ok. 100 g, a reszta to warzywa. Na 10 osób wystarcza więc kilogram ryby.
+
+**Pod robieniem w Wigilię (brakujący przypadek):**
+> Ryba po grecku musi się przegryźć, więc najlepiej zrobić ją dzień przed Wigilią. Wtedy w samą Wigilię jest o jedno danie mniej.
 
 **Pytanie:**
-> U Was tylko z kapustą i grzybami, czy ruskie też lądują na wigilijnym stole?
+> Na zimno czy na ciepło? U Was trafia na stół prosto z lodówki?
 
-**Pod wodą (pytanie):**
-> Woda zimą? Czy w grudniu wygrywa u Ciebie herbata, a o wodzie przypominasz sobie dopiero wieczorem, kiedy dzień już się kończy?
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta o dzieci: „Każdego domownika dodajesz z jego dietą i alergenami. Dla profilu dziecka plan korzysta ze standardowych porcji przepisów, bez wyliczania indywidualnego celu kalorii.”
+- Pod listą na Wigilię ktoś pyta o konto: „Listę na Wigilię na welife.world otwierasz bez konta. Wybierasz liczbę osób od 2 do 16 i ilości przeliczają się same.”
+
+---
+
+## Czwartek 17.12: sałatka jarzynowa
+
+Twoja rolka o 12:30: „Trening w kalendarzu, nie w głowie” (Na żywo, Fit). O 20:30: placki z cukinii (przepis).
+
+**Gdzie szukać:** Instagram: `sałatka jarzynowa`, `#sałatkajarzynowa` · TikTok: `sałatka jarzynowa przepis` · YouTube Shorts: `sałatka jarzynowa` · trening: Instagram `plan treningowy`, TikTok `trening dla początkujących`
+
+**Pod sałatką (dane):**
+> Na osobę wystarcza ok. 120 g sałatki, więc na 8 osób niecały kilogram. Jajek idzie wtedy tylko 2.
+
+**Pod robieniem na ostatnią chwilę (brakujący przypadek):**
+> Warzywa i jajka można ugotować dzień przed Wigilią, pokroić i wymieszać. W Wigilię sałatka czeka już w lodówce.
+
+**Pytanie:**
+> Jabłko w jarzynowej: tak czy nie?
 
 **Pod Twoją rolką w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta o zegarek albo wagę łazienkową: „Szklanki wody i pomiary wagi dopisujesz sam, także w rozmowie z eNzi. Wagę widzisz potem na wykresie w Postępach.”
+- Ktoś pyta o spalone kalorie: „Treningi planujesz w kalendarzu i odhaczasz sesje. Spalone kalorie są szacowane, nie mierzone.”
+
+---
+
+## Piątek 18.12: zupa grzybowa
+
+Twoja rolka o 12:30: „Co jest w lodówce? Spiżarnia w WE.LIFE pokazuje to w telefonie” (Na żywo, Spiżarnia). O 20:30: „Gotujecie w kilka osób? Jadłospis na tydzień i lista zakupów dla całej grupy” (Na żywo, plan tygodnia).
+
+**Gdzie szukać:** Instagram: `zupa grzybowa`, `grzybowa z łazankami` · TikTok: `zupa grzybowa na wigilię` · YouTube Shorts: `zupa grzybowa przepis` · plan: Instagram `jadłospis na tydzień`, TikTok `obiady na cały tydzień`
+
+**Pod grzybową (dane):**
+> Na osobę liczy się ok. 250 ml zupy i ok. 10 g suszonych grzybów. Na 8 osób to 80 g grzybów.
+
+**Pod gotowaniem z łazankami (brakujący przypadek):**
+> Grzyby namaczasz 2 dni przed Wigilią, zupę gotujesz dzień przed, a łazanki dopiero w Wigilię, osobno.
+
+**Pod jadłospisem na tydzień (pytanie):**
+> Gotujecie na zmianę czy jedna osoba bierze cały tydzień na siebie?
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, skąd Spiżarnia wie, co ma: „Po zakupach klikasz „Zakończ zakupy” i odhaczone produkty trafiają do Spiżarni. Resztę dopisujesz sam, a lista zakupów pomija to, co już masz.”
+- Ktoś pyta o przypomnienia o terminie: „Przypomnień nie ma. W Spiżarni produkty są ułożone według miejsca i terminu.”
+- Pod jadłospisem ktoś pyta o konto: „Tydzień obiadów na welife.world w „Jadłospisach” otwierasz bez konta. Ustawiasz liczbę osób od 1 do 8, a lista się przelicza.”
+
+---
+
+## Sobota 19.12: zakupy przed świętami
+
+Twoja rolka o 12:30: „Chemia też na liście zakupów” (Na żywo, zakupy). O 20:30: leczo z kiełbasą (przepis).
+
+**Gdzie szukać:** Instagram: `zakupy na święta`, `przygotowania do wigilii` · TikTok: `zakupy przed świętami` · YouTube Shorts: `zakupy na wigilię` · obiad: Instagram `leczo`, TikTok `leczo z kiełbasą`
+
+**Pod planowaniem przygotowań (dane):**
+> Najwięcej roboty wypada 2 dni przed Wigilią: grzyby i groch do namoczenia, uszka, pierogi i śledzie. W samą Wigilię zostaje karp i podgrzewanie.
+
+**Pytanie:**
+> Co kupujecie na ostatnią chwilę, a co leży w szafce już od tygodnia?
+
+**Pod leczem (dane z przepisu):**
+> Najpierw sama kiełbasa, 3-4 minuty, aż się zrumieni, dopiero potem cebula. Na koniec 200 g passaty i 10 minut gotowania.
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, czy zamówi chemię w aplikacji: „Nie. Chemię dopisujesz do listy i widzisz oferty w zakładkach, a zamówienie i płatność są w sklepie partnera.”
+
+---
+
+## Niedziela 20.12: kutia i kluski z makiem
+
+Twoja rolka o 12:30: „WE.LIFE na ekranie telefonu: instalacja prosto ze strony” (Na żywo). O 20:30: „Kto dziś idzie do sklepu? „Wyślij listę”” (Na żywo, zakupy).
+
+**Gdzie szukać:** Instagram: `kutia`, `kluski z makiem` · TikTok: `kutia przepis` · YouTube Shorts: `kluski z makiem na wigilię` · zakupy: Instagram `lista zakupów`, TikTok `zakupy dla rodziny`
+
+**Pod kutią (dane):**
+> Na osobę wystarcza ok. 80 g kutii: 25 g pszenicy i 15 g maku. Na 8 osób to 200 g pszenicy i 120 g maku.
+
+**Pod przygotowaniem (brakujący przypadek):**
+> Pszenicę i mak namaczasz 2 dni przed Wigilią, a dzień przed gotujesz, mielisz mak i mieszasz z miodem i bakaliami.
+
+**Pytanie:**
+> Kutia czy kluski z makiem? A może u Was jest jedno i drugie?
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, gdzie to pobrać: „Nie ma jej w Google Play ani App Store. Instalujesz ze strony: na Androidzie w Chrome, na iPhonie w Safari.”
+- Ktoś pyta, czy domownik musi mieć aplikację: „Nie musi. Dostaje listę SMS-em, na czacie albo e-mailem, tylko z tym, co trzeba kupić, i z ilościami.”
 
 ---
 
 ## Dziennik (odhacz, żeby nie komentować tych samych kont)
 
-| Dzień | Konta, pod którymi był komentarz | Odpowiedzi pod Twoją rolką |
+| Dzień | Konta, pod którymi był komentarz | Odpowiedzi pod Twoimi rolkami |
 |---|---|---|
-| 7.12 | | |
-| 8.12 | | |
-| 9.12 | | |
-| 10.12 | | |
-| 11.12 | | |
-| 12.12 | | |
-| 13.12 | | |
+| 14.12 | | |
+| 15.12 | | |
+| 16.12 | | |
+| 17.12 | | |
+| 18.12 | | |
+| 19.12 | | |
+| 20.12 | | |
