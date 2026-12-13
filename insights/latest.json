@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-12T03:33:40.233Z",
+  "collected_at": "2026-12-13T03:35:50.284Z",
   "instagram": {
     "followers": 4,
-    "media_count": 112,
+    "media_count": 114,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-12-2030-p12",
+        "id": "18062224400571687",
+        "permalink": "https://www.instagram.com/reel/Dg3EymYBpsn/",
+        "published_at": "2026-12-12T19:39:52+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P12.mp4",
+        "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-12-1230-lp1",
+        "id": "17961422145281100",
+        "permalink": "https://www.instagram.com/reel/Dg2NwQNBr5r/",
+        "published_at": "2026-12-12T11:38:56+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP1.mp4",
+        "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-11-2030-lg3",
         "id": "18422833687094300",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-06-0730-r1-dzwiek",
-        "id": "17918137989496011",
-        "permalink": "https://www.instagram.com/reel/DfY-jc6jKKb/",
-        "published_at": "2026-11-06T06:36:42+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "07:30",
-        "media": "R1.mp4",
-        "hook": "Trzeci słoik passaty w szafce? Napisz, co u Ciebie najczęściej się dubluje.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-05-2150-r5-dzwiek",
-        "id": "18164092348495727",
-        "permalink": "https://www.instagram.com/reel/DfX8CgejkgU/",
-        "published_at": "2026-11-05T20:55:31+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "21:50",
-        "media": "R5.mp4",
-        "hook": "Co najczęściej zostaje Ci w lodówce? Napisz w komentarzu.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-12-2030-p12",
+        "id": "1497657345663103",
+        "published_at": "2026-12-12T19:40:01+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P12.mp4",
+        "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-12-1230-lp1",
+        "id": "2196312224304357",
+        "published_at": "2026-12-12T11:39:04+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP1.mp4",
+        "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-11-2030-lg3",
         "id": "30109571408634372",
@@ -2704,9 +2736,41 @@
     ]
   },
   "tiktok": {
-    "followers": 3,
+    "followers": 4,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-12-2030-p12",
+        "id": "6b1db7b628be0d9b7118daac",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7718504710256282919?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-12T19:40:12.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P12.mp4",
+        "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
+        "views": 240,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-12-1230-lp1",
+        "id": "6b1d33323df3dcb16b28e394",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7718380749333728551?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-12T11:39:14.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP1.mp4",
+        "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania",
+        "views": 231,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-11-2030-lg3",
         "id": "6b1c6cc824f9d7093c538efb",
@@ -2718,8 +2782,8 @@
         "slot": "20:30",
         "media": "LG3.mp4",
         "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
-        "views": 141,
-        "likes": 0,
+        "views": 248,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       },
@@ -3230,8 +3294,8 @@
         "slot": "12:30",
         "media": "R31.mp4",
         "hook": "Paragon po zakupach: A do kosza czy B do szuflady? Napisz A albo B.",
-        "views": 247,
-        "likes": 0,
+        "views": 248,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       },
@@ -3524,7 +3588,7 @@
         "slot": "18:30",
         "media": "R19.mp4",
         "hook": "Co masz teraz w lodówce? Napisz 3 rzeczy w komentarzu.",
-        "views": 746,
+        "views": 747,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3544,70 +3608,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-10-1230-r9",
-        "id": "6af4d70fa3168a2e7579573c",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706505883240434976?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-10T11:38:33.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R9.mp4",
-        "hook": "Ile różnych diet jest w Twoim domu? Napisz liczbę w komentarzu.",
-        "views": 745,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-09-2100-r18-en",
-        "id": "6af4d70fa3168a2e7579573b",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706267230727703841?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-09T20:12:27.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "21:00",
-        "media": "R18-en.mp4",
-        "hook": "How many dinners do you plan at once: 1 day, 3–4 days or the whole week? Tell us in the comments.",
-        "views": 120,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-09-1830-r18",
-        "id": "6af4d70fa3168a2e7579573a",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706227266417708321?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-09T17:37:21.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R18.mp4",
-        "hook": "Ile obiadów planujesz naraz: 1 dzień, 3–4 dni czy cały tydzień? Napisz w komentarzu.",
-        "views": 766,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-09-1500-r8-en",
-        "id": "6af4d70fa3168a2e75795739",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706174697653783841?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-09T14:13:24.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R8-en.mp4",
-        "hook": "Do you know what you spend on food each week, or guess? Comment KNOW or GUESS.",
-        "views": 548,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3615,6 +3615,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-12-2030-p12",
+        "id": "6b1db9c2968c2621fabba4d9",
+        "permalink": "https://www.youtube.com/watch?v=cUx6n1sSM58",
+        "published_at": "2026-12-12T19:40:54.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P12.mp4",
+        "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
+        "views": 338,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-12-1230-lp1",
+        "id": "6b1d353fe9fa30e9cb916c9a",
+        "permalink": "https://www.youtube.com/watch?v=xPNFjH-MgHg",
+        "published_at": "2026-12-12T11:39:35.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP1.mp4",
+        "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania",
+        "views": 203,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-11-2030-lg3",
         "id": "6b1c6ef126ba67761a25b0f2",
@@ -3626,7 +3658,7 @@
         "slot": "20:30",
         "media": "LG3.mp4",
         "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
-        "views": 95,
+        "views": 90,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3642,7 +3674,7 @@
         "slot": "12:30",
         "media": "LZ2.mp4",
         "hook": "Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich",
-        "views": 50,
+        "views": 55,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3690,7 +3722,7 @@
         "slot": "20:30",
         "media": "LB1.mp4",
         "hook": "Zbilansowane posiłki i bilans kalorii bez kartki i kalkulatora, za darmo w WE.LIFE",
-        "views": 161,
+        "views": 160,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3770,7 +3802,7 @@
         "slot": "12:30",
         "media": "P04.mp4",
         "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
-        "views": 75,
+        "views": 76,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3866,7 +3898,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 196,
+        "views": 197,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4313,8 +4345,8 @@
         "reel": {
           "n": 72,
           "median": 0,
-          "total": 19,
-          "likes": 19,
+          "total": 18,
+          "likes": 18,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4342,8 +4374,8 @@
         "pl": {
           "n": 80,
           "median": 0,
-          "total": 19,
-          "likes": 19,
+          "total": 18,
+          "likes": 18,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4360,7 +4392,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 5,
+          "n": 6,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4369,7 +4401,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 35,
+          "n": 36,
           "median": 0,
           "total": 11,
           "likes": 11,
@@ -4439,24 +4471,6 @@
           "comments": 0,
           "saved": 0,
           "shares": 0
-        },
-        "07:30": {
-          "n": 1,
-          "median": 0,
-          "total": 0,
-          "likes": 0,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "21:50": {
-          "n": 1,
-          "median": 1,
-          "total": 1,
-          "likes": 1,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
         }
       },
       "top": [
@@ -4518,17 +4532,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-06-0730-r1-dzwiek",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "07:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Trzeci słoik passaty w szafce? Napisz, co u Ciebie najczęściej się dubluje."
-        },
-        {
           "key": "2026-11-06-0830-k2",
           "kind": "carousel",
           "lang": "pl",
@@ -4571,15 +4574,26 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Ile słoików passaty masz teraz w szafce? Przyznaj się w komentarzu."
+        },
+        {
+          "key": "2026-11-07-1230-r6",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Jaki jest Twój obiad na gorszy dzień? Napisz w komentarzu."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 45,
+      "posts": 47,
       "by_kind": {
         "reel": {
-          "n": 45,
+          "n": 47,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4590,7 +4604,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 43,
+          "n": 45,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4601,7 +4615,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 5,
+          "n": 6,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4610,7 +4624,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 26,
+          "n": 27,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -4756,13 +4770,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 57,
+      "posts": 55,
       "by_kind": {
         "reel": {
-          "n": 57,
-          "median": 273,
-          "total": 23251,
-          "likes": 40,
+          "n": 55,
+          "median": 271,
+          "total": 21652,
+          "likes": 42,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4771,17 +4785,17 @@
       "by_lang": {
         "pl": {
           "n": 51,
-          "median": 271,
-          "total": 20250,
-          "likes": 39,
+          "median": 268,
+          "total": 19319,
+          "likes": 41,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 4,
-          "median": 394,
-          "total": 1525,
+          "n": 2,
+          "median": 428.5,
+          "total": 857,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4790,28 +4804,28 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 5,
-          "median": 273,
-          "total": 1269,
-          "likes": 3,
+          "n": 6,
+          "median": 260.5,
+          "total": 1616,
+          "likes": 7,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
           "n": 29,
-          "median": 274,
-          "total": 12010,
+          "median": 268,
+          "total": 11497,
           "likes": 22,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 13,
+          "n": 12,
           "median": 271,
-          "total": 5435,
-          "likes": 12,
+          "total": 4670,
+          "likes": 10,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4835,18 +4849,18 @@
           "shares": 0
         },
         "15:00": {
-          "n": 3,
-          "median": 548,
-          "total": 1413,
+          "n": 2,
+          "median": 432.5,
+          "total": 865,
           "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "21:00": {
-          "n": 2,
-          "median": 180,
-          "total": 360,
+          "n": 1,
+          "median": 240,
+          "total": 240,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4917,26 +4931,6 @@
           "hook": "Oszczędzaj czas na zakupach: lista z planu, oferty przy liście i „Optymalizuj” koszyk"
         },
         {
-          "key": "2026-11-09-2100-r18-en",
-          "kind": "reel",
-          "lang": "en",
-          "slot": "21:00",
-          "views": 120,
-          "likes": 0,
-          "shares": 0,
-          "hook": "How many dinners do you plan at once: 1 day, 3–4 days or the whole week? Tell us in the comments."
-        },
-        {
-          "key": "2026-12-11-2030-lg3",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "20:30",
-          "views": 141,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE"
-        },
-        {
           "key": "2026-12-11-1230-lz2",
           "kind": "reel",
           "lang": "pl",
@@ -4955,18 +4949,38 @@
           "likes": 1,
           "shares": 0,
           "hook": "Jeden dzień, jedna aplikacja: plan, zakupy, Spiżarnia, trening i woda w WE.LIFE"
+        },
+        {
+          "key": "2026-12-12-1230-lp1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 231,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania"
+        },
+        {
+          "key": "2026-11-23-1830-r42",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "18:30",
+          "views": 239,
+          "likes": 0,
+          "shares": 0,
+          "hook": "O co zapytałbyś eNzi o 18:00? Napisz w komentarzu."
         }
       ]
     },
     "youtube": {
       "metric": "views",
-      "posts": 43,
+      "posts": 45,
       "by_kind": {
         "reel": {
-          "n": 43,
-          "median": 68,
-          "total": 4593,
-          "likes": 5,
+          "n": 45,
+          "median": 74,
+          "total": 5135,
+          "likes": 10,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4974,10 +4988,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 43,
-          "median": 68,
-          "total": 4593,
-          "likes": 5,
+          "n": 45,
+          "median": 74,
+          "total": 5135,
+          "likes": 10,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4985,19 +4999,19 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 5,
-          "median": 97,
-          "total": 721,
-          "likes": 1,
+          "n": 6,
+          "median": 128.5,
+          "total": 1053,
+          "likes": 5,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 26,
-          "median": 74.5,
-          "total": 3018,
-          "likes": 3,
+          "n": 27,
+          "median": 76,
+          "total": 3228,
+          "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5071,6 +5085,16 @@
           "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B."
         },
         {
+          "key": "2026-12-12-2030-p12",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 338,
+          "likes": 4,
+          "shares": 0,
+          "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
+        },
+        {
           "key": "2026-12-07-2030-le1",
           "kind": "reel",
           "lang": "pl",
@@ -5079,16 +5103,6 @@
           "likes": 1,
           "shares": 0,
           "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi"
-        },
-        {
-          "key": "2026-11-24-1230-p01",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 252,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
         }
       ],
       "bottom": [
