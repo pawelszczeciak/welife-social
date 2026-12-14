@@ -3688,10 +3688,11 @@
     "status": "published",
     "via": "zernio",
     "id": "6b204616e2efbba2c54f60fa",
-    "zernio_status": "publishing",
-    "permalink": null,
+    "zernio_status": "published",
+    "permalink": "https://www.tiktok.com/@welife.world/video/7719246886955273511",
     "published_at": "2026-12-14T19:39:08.164Z",
-    "updated_at": "2026-12-14T19:39:08.164Z"
+    "updated_at": "2026-12-14T19:48:50.916Z",
+    "zernio_entry_status": "published"
   },
   "2026-12-14-2030-le3:youtube": {
     "attempts": 1,
