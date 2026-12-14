@@ -1,0 +1,30 @@
+{
+  "id": "2026-12-28-2030-lk3",
+  "publish_at": "2026-12-28T20:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube",
+    "pinterest"
+  ],
+  "type": "reel",
+  "media": [
+    "media/LK3.mp4"
+  ],
+  "cover": "media/LK3-cover.jpg",
+  "ai_imagery": false,
+  "caption": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE\n\nGdy eNzi napisze Ci w rozmowie przepis, piszesz na przykład „zapisz przepis w książce kucharskiej”. eNzi przygotowuje z rozmowy prywatny szkic w „Mojej Książce”, a Ty go sprawdzasz i potwierdzasz: bez Twojego potwierdzenia nic się nie zapisuje. Do przepisu możesz utworzyć ilustrację dania. Generuje ją AI, jest oznaczona jako AI i widzisz ją tylko Ty. To ilustracja poglądowa, a nie zdjęcie potrawy.\n\nW WE.LIFE optymalizujesz treningi i zakupy, oszczędzasz czas na zakupach, wyłapujesz promocje dnia, gotujesz z przepisów krok po kroku i planujesz zbilansowane posiłki. Część codziennych spraw przejmuje eNzi: proponuje plan, listę i treningi, a Ty zatwierdzasz.\n\nWszystko za darmo: bez abonamentu i bez dodatkowych opłat. Link do WE.LIFE masz w bio @welife.world.\n\nUjęcia w filmie są ilustracyjne, muzyka: Mixkit.\n\n#przepisy #książkakucharska #asystentai #gotowanie #welifeworld",
+  "facebook": {},
+  "pinterest": {
+    "title": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE",
+    "description": "Gdy eNzi napisze Ci w rozmowie przepis, piszesz na przykład „zapisz przepis w książce kucharskiej”. eNzi przygotowuje z rozmowy prywatny szkic w „Mojej Książce”, a Ty go sprawdzasz i potwierdzasz: bez Twojego potwierdzenia nic się nie zapisuje. Do przepisu możesz utworzyć ilustrację dania. Generuje ją AI, jest oznaczona jako AI i widzisz ją tylko Ty. To ilustracja poglądowa, a nie zdjęcie potrawy. Wszystko za darmo: bez abonamentu i bez dodatkowych opłat. Ujęcia w filmie są ilustracyjne, muzyka: Mixkit."
+  },
+  "tiktok": {
+    "tags": [
+      "#przepisdnia",
+      "#domowegotowanie",
+      "#ai"
+    ]
+  }
+}

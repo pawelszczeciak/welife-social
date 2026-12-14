@@ -168,3 +168,12 @@ Właściciel: „chodzi o Połącz posiłek dla rodziny”, „wypuszczamy rolk�
 ## 11.12: LZ7 „Wyślij listę” (20.12, 20:30)
 
 Właściciel 11.12: „przycisk jest, działa”, „tak, zrób rolkę o Wyślij listę”. LZ7 „Kto dziś idzie do sklepu?” pokazuje przycisk „Wyślij listę” w Zakupach: wysyłka SMS-em, na czat albo e-mailem, tylko pozycje do kupienia z ilościami, domownik nie potrzebuje konta, bez udostępniania lista trafia do schowka. Plik `queue/2026-12-20-2030-lz7.json`, muzyka Mixkit 862 „Christmas Gifts”. Okładka `media/LZ7-cover.jpg`.
+
+## 14.12: LK2 „Dodaj przepis ze zdjęcia” (22.12, 20:30) i LK3 eNzi + ilustracja (wstrzymana)
+
+Właściciel 14.12: „Książka kucharska: zdjęcie → przepis → ilustracja potrawy i eNzi — w końcu mamy tą funkcjonalność, zrób rolki o tym”. Fakty z kodu `origin/master` 64b672b40 (welife-app `marketing/instagram/kampania/funkcje/FUNKCJE.md`, R6).
+
+- **LK2-zdjecie**, `queue/2026-12-22-2030-lk2.json`: „Ten przepis chcesz zachować?” → „Wybierasz zdjęcie przepisu” → „Sprawdzasz i poprawiasz szkic” → „W WE.LIFE: Przepis w Twojej książce” („Dodaj przepis ze zdjęcia”, szkic AI do sprawdzenia, zapis prywatny). Ujęcia Mixkit 42910, 43270, 4915, 43357; muzyka Mixkit 1039 „Rebecca” od 71,95 s.
+- **LK3-enzi**, `held/ksiazka-do-potwierdzenia/2026-12-28-2030-lk3.json`: „Przepis od eNzi? Zachowaj go” → „Piszesz: „zapisz w książce”” → „Do tego ilustracja dania” → „W WE.LIFE: Ty zatwierdzasz zapis”. Ujęcia 4857, 4915, 42148, 43925; muzyka Mixkit 529 „Walking in the Park” od 67,8 s. Wstrzymana, bo ilustracja dania w kodzie wymaga flagi, klucza i tabel, które repozytorium ma w `supabase/not-applied/`. Wystarczy zrzut albo nagranie ekranu z produkcji z wygenerowaną ilustracją; proponowany termin 28.12, 20:30.
+
+W opisach nie ma: dodania własnego przepisu do Planu ani na listę zakupów (tego nie ma w kodzie), kalorii własnego przepisu, pisma odręcznego, przycisku aparatu. LK1 (wstrzymana) obiecuje „Zamień posiłek” z książki, czego kod nie ma; LK2 i LK3 ją zastępują.
