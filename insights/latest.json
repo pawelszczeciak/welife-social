@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-13T03:35:50.284Z",
+  "collected_at": "2026-12-14T03:37:45.471Z",
   "instagram": {
     "followers": 4,
-    "media_count": 114,
+    "media_count": 116,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-13-2030-lr2",
+        "id": "17960012271303741",
+        "permalink": "https://www.instagram.com/reel/Dg5ph_6thpP/",
+        "published_at": "2026-12-13T19:39:11+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LR2.mp4",
+        "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-13-1230-la3",
+        "id": "17966279027997049",
+        "permalink": "https://www.instagram.com/reel/Dg4yjkQBz1w/",
+        "published_at": "2026-12-13T11:38:57+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA3.mp4",
+        "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku",
+        "likes": 1,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-12-2030-p12",
         "id": "18062224400571687",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-06-1000-k2-en",
-        "id": "18347195188281622",
-        "permalink": "https://www.instagram.com/p/DfZTR2BAJds/",
-        "published_at": "2026-11-06T09:37:27+0000",
-        "kind": "carousel",
-        "type": "carousel",
-        "lang": "en",
-        "slot": "10:00",
-        "media": "K2-en-01.jpg",
-        "hook": "How many of these 5 do you do before shopping? Count and comment your score.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-06-0830-k2",
-        "id": "18126984500510664",
-        "permalink": "https://www.instagram.com/p/DfZFhFYGm9v/",
-        "published_at": "2026-11-06T07:37:11+0000",
-        "kind": "carousel",
-        "type": "carousel",
-        "lang": "pl",
-        "slot": "08:30",
-        "media": "K2-01.jpg",
-        "hook": "Ile z tych 5 rzeczy robisz przed zakupami? Policz i napisz wynik w komentarzu.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-13-2030-lr2",
+        "id": "1195887549685164",
+        "published_at": "2026-12-13T19:39:20+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LR2.mp4",
+        "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-13-1230-la3",
+        "id": "1513793864005599",
+        "published_at": "2026-12-13T11:39:05+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA3.mp4",
+        "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-12-2030-p12",
         "id": "1497657345663103",
@@ -2740,6 +2772,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-13-2030-lr2",
+        "id": "6b1f223da9601910f1556401",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7718875609950080295?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-13T19:39:31.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LR2.mp4",
+        "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie",
+        "views": 221,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-13-1230-la3",
+        "id": "6b1e9c7f3f2c91457b04d371",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7718751838853467431?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-13T11:39:14.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA3.mp4",
+        "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku",
+        "views": 244,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-12-2030-p12",
         "id": "6b1db7b628be0d9b7118daac",
         "permalink": "https://www.tiktok.com/@welife.world/video/7718504710256282919?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2750,7 +2814,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 240,
+        "views": 242,
         "likes": 3,
         "comments": 0,
         "shares": 0
@@ -2830,7 +2894,7 @@
         "slot": "12:30",
         "media": "LA1.mp4",
         "hook": "5 km zrobione, ale gdzie to zapisać? Trening i jedzenie w jednym miejscu",
-        "views": 348,
+        "views": 349,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -2926,7 +2990,7 @@
         "slot": "12:30",
         "media": "P04.mp4",
         "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
-        "views": 405,
+        "views": 407,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3549,65 +3613,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": null,
-        "id": "6af4d70fa3168a2e75795740",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7707015339799743766?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-11T20:35:48.000Z",
-        "kind": "reel",
-        "views": 748,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-10-2100-r19-en",
-        "id": "6af4d70fa3168a2e7579573f",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706638911136615713?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-10T20:14:45.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "21:00",
-        "media": "R19-en.mp4",
-        "hook": "What's in your fridge right now? Comment 3 things.",
-        "views": 240,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-10-1830-r19",
-        "id": "6af4d70fa3168a2e7579573e",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706598932666699041?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-10T17:39:35.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R19.mp4",
-        "hook": "Co masz teraz w lodówce? Napisz 3 rzeczy w komentarzu.",
-        "views": 747,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-10-1500-r9-en",
-        "id": "6af4d70fa3168a2e7579573d",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7706545461158628640?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-10T14:12:08.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R9-en.mp4",
-        "hook": "How many different diets are there in your home? Comment the number.",
-        "views": 617,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3615,6 +3620,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-13-2030-lr2",
+        "id": "6b1f21baa14b92c207bc3519",
+        "permalink": "https://www.youtube.com/watch?v=T2CRgENsk8E",
+        "published_at": "2026-12-13T19:39:58.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LR2.mp4",
+        "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie",
+        "views": 165,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-13-1230-la3",
+        "id": "6b1e9c02501499fc9dbff507",
+        "permalink": "https://www.youtube.com/watch?v=lgvlCZ5GnFE",
+        "published_at": "2026-12-13T11:39:37.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA3.mp4",
+        "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku",
+        "views": 161,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-12-2030-p12",
         "id": "6b1db9c2968c2621fabba4d9",
@@ -3626,7 +3663,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 338,
+        "views": 326,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -3642,7 +3679,7 @@
         "slot": "12:30",
         "media": "LP1.mp4",
         "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania",
-        "views": 203,
+        "views": 204,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3690,7 +3727,7 @@
         "slot": "20:30",
         "media": "LO2.mp4",
         "hook": "Optymalizuj treningi i zakupy: kalendarz treningów i „Optymalizuj” koszyk w jednym miejscu",
-        "views": 45,
+        "views": 47,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3818,7 +3855,7 @@
         "slot": "12:30",
         "media": "P08.mp4",
         "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
-        "views": 80,
+        "views": 81,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4343,19 +4380,19 @@
       "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 72,
+          "n": 74,
           "median": 0,
-          "total": 18,
-          "likes": 18,
+          "total": 19,
+          "likes": 19,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "carousel": {
-          "n": 13,
+          "n": 11,
           "median": 1,
-          "total": 10,
-          "likes": 10,
+          "total": 9,
+          "likes": 9,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4372,19 +4409,19 @@
       },
       "by_lang": {
         "pl": {
-          "n": 80,
+          "n": 81,
           "median": 0,
-          "total": 18,
-          "likes": 18,
+          "total": 19,
+          "likes": 19,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 15,
+          "n": 14,
           "median": 1,
-          "total": 9,
-          "likes": 9,
+          "total": 8,
+          "likes": 8,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4392,7 +4429,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 6,
+          "n": 7,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4401,10 +4438,10 @@
           "shares": 0
         },
         "12:30": {
-          "n": 36,
+          "n": 37,
           "median": 0,
-          "total": 11,
-          "likes": 11,
+          "total": 12,
+          "likes": 12,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4419,7 +4456,7 @@
           "shares": 0
         },
         "08:30": {
-          "n": 16,
+          "n": 15,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4464,10 +4501,10 @@
           "shares": 0
         },
         "10:00": {
-          "n": 5,
+          "n": 4,
           "median": 1,
-          "total": 4,
-          "likes": 4,
+          "total": 3,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4519,7 +4556,7 @@
           "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu."
         },
         {
-          "key": "2026-11-30-1230-cz2",
+          "key": "2026-12-13-1230-la3",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
@@ -4527,21 +4564,10 @@
           "saved": null,
           "shares": null,
           "avg_watch_s": null,
-          "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku."
+          "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku"
         }
       ],
       "bottom": [
-        {
-          "key": "2026-11-06-0830-k2",
-          "kind": "carousel",
-          "lang": "pl",
-          "slot": "08:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Ile z tych 5 rzeczy robisz przed zakupami? Policz i napisz wynik w komentarzu."
-        },
         {
           "key": "2026-11-06-1230-r2",
           "kind": "reel",
@@ -4585,15 +4611,26 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Jaki jest Twój obiad na gorszy dzień? Napisz w komentarzu."
+        },
+        {
+          "key": "2026-11-07-1500-r6-en",
+          "kind": "reel",
+          "lang": "en",
+          "slot": "15:00",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "What's your dinner on a bad day? Tell us in the comments."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 47,
+      "posts": 49,
       "by_kind": {
         "reel": {
-          "n": 47,
+          "n": 49,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4604,7 +4641,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 45,
+          "n": 47,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4615,7 +4652,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 6,
+          "n": 7,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4624,7 +4661,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 27,
+          "n": 28,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -4770,13 +4807,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 55,
+      "posts": 53,
       "by_kind": {
         "reel": {
-          "n": 55,
-          "median": 271,
-          "total": 21652,
-          "likes": 42,
+          "n": 53,
+          "median": 268,
+          "total": 19770,
+          "likes": 41,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4784,19 +4821,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 51,
+          "n": 52,
           "median": 268,
-          "total": 19319,
+          "total": 19042,
           "likes": 41,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "en": {
-          "n": 2,
-          "median": 428.5,
-          "total": 857,
-          "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4804,28 +4832,28 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 6,
-          "median": 260.5,
-          "total": 1616,
-          "likes": 7,
+          "n": 7,
+          "median": 248,
+          "total": 1839,
+          "likes": 8,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 29,
+          "n": 30,
           "median": 268,
-          "total": 11497,
+          "total": 11744,
           "likes": 22,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 12,
+          "n": 11,
           "median": 271,
-          "total": 4670,
-          "likes": 10,
+          "total": 3923,
+          "likes": 9,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4849,18 +4877,9 @@
           "shares": 0
         },
         "15:00": {
-          "n": 2,
-          "median": 432.5,
-          "total": 865,
-          "likes": 0,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "21:00": {
           "n": 1,
-          "median": 240,
-          "total": 240,
+          "median": 248,
+          "total": 248,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -4951,6 +4970,16 @@
           "hook": "Jeden dzień, jedna aplikacja: plan, zakupy, Spiżarnia, trening i woda w WE.LIFE"
         },
         {
+          "key": "2026-12-13-2030-lr2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 221,
+          "likes": 1,
+          "shares": 0,
+          "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie"
+        },
+        {
           "key": "2026-12-12-1230-lp1",
           "kind": "reel",
           "lang": "pl",
@@ -4959,27 +4988,17 @@
           "likes": 0,
           "shares": 0,
           "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania"
-        },
-        {
-          "key": "2026-11-23-1830-r42",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 239,
-          "likes": 0,
-          "shares": 0,
-          "hook": "O co zapytałbyś eNzi o 18:00? Napisz w komentarzu."
         }
       ]
     },
     "youtube": {
       "metric": "views",
-      "posts": 45,
+      "posts": 47,
       "by_kind": {
         "reel": {
-          "n": 45,
-          "median": 74,
-          "total": 5135,
+          "n": 47,
+          "median": 76,
+          "total": 5453,
           "likes": 10,
           "comments": 0,
           "saved": 0,
@@ -4988,9 +5007,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 45,
-          "median": 74,
-          "total": 5135,
+          "n": 47,
+          "median": 76,
+          "total": 5453,
           "likes": 10,
           "comments": 0,
           "saved": 0,
@@ -4999,18 +5018,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 6,
-          "median": 128.5,
-          "total": 1053,
+          "n": 7,
+          "median": 160,
+          "total": 1208,
           "likes": 5,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 27,
-          "median": 76,
-          "total": 3228,
+          "n": 28,
+          "median": 76.5,
+          "total": 3391,
           "likes": 4,
           "comments": 0,
           "saved": 0,
@@ -5089,7 +5108,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 338,
+          "views": 326,
           "likes": 4,
           "shares": 0,
           "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
