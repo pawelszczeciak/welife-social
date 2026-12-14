@@ -12,3 +12,5 @@ Właściciel 14.12 potwierdził „Moją Książkę” i przepis ze zdjęcia. Ko
 
 `2026-12-28-2030-lk3.json` (eNzi zapisuje przepis z rozmowy, ilustracja dania): film `media/LK3.mp4`, okładka `media/LK3-cover.jpg`. Czeka na potwierdzenie, że ilustracja dania generuje się na produkcji (zrzut albo nagranie ekranu od właściciela). Po potwierdzeniu: przenieś plik do `queue/` (28.12, 20:30 jest wolne).
 
+
+14.12, później: właściciel „tak, ilustracja działa, puść LK3 28.12”. LK3 przeniesiona do `queue/2026-12-28-2030-lk3.json`. Tu zostaje tylko LK1 (nie wraca do kolejki).

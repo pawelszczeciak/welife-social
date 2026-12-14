@@ -177,3 +177,5 @@ Właściciel 14.12: „Książka kucharska: zdjęcie → przepis → ilustracja 
 - **LK3-enzi**, `held/ksiazka-do-potwierdzenia/2026-12-28-2030-lk3.json`: „Przepis od eNzi? Zachowaj go” → „Piszesz: „zapisz w książce”” → „Do tego ilustracja dania” → „W WE.LIFE: Ty zatwierdzasz zapis”. Ujęcia 4857, 4915, 42148, 43925; muzyka Mixkit 529 „Walking in the Park” od 67,8 s. Wstrzymana, bo ilustracja dania w kodzie wymaga flagi, klucza i tabel, które repozytorium ma w `supabase/not-applied/`. Wystarczy zrzut albo nagranie ekranu z produkcji z wygenerowaną ilustracją; proponowany termin 28.12, 20:30.
 
 W opisach nie ma: dodania własnego przepisu do Planu ani na listę zakupów (tego nie ma w kodzie), kalorii własnego przepisu, pisma odręcznego, przycisku aparatu. LK1 (wstrzymana) obiecuje „Zamień posiłek” z książki, czego kod nie ma; LK2 i LK3 ją zastępują.
+
+14.12, później: właściciel potwierdził ilustrację dania na produkcji („tak, ilustracja działa, puść LK3 28.12”). LK3 jest w `queue/2026-12-28-2030-lk3.json` (28.12, 20:30).
