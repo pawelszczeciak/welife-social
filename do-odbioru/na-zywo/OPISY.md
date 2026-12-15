@@ -197,3 +197,20 @@ Właściciel 15.12: „Przygotuj rolki styczeń”. Pierwszy tydzień stycznia, 
 Strony przepisów P16–P18 sprawdzone 15.12: `/preview/<uuid>` przekierowuje na `/przepisy/<slug>-<id>`, odpowiedź 200.
 
 Podmiana przed publikacją: klip 43357 od ok. 6,0 s pokazuje śniadaniówkę z postaciami lalek L.O.L. Surprise (cudza marka). `media/LR1.mp4` (16.12, 12:30) dostał w kadrze 4 ujęcie 40176, `media/LK2.mp4` (22.12) zaczyna kadr 4 od 1,5 s. Ten sam fragment był w kadrze 4 LE3, opublikowanej 14.12.
+
+## 15.12: rolki na 8–14 stycznia (7 × Na żywo o 12:30, przepisy P19–P21 o 20:30)
+
+Właściciel 15.12: „Zrób drugi tydzień”. Fakty z welife-app `marketing/instagram/kampania/funkcje/FUNKCJE.md` i z żywych stron `welife.world/jadlospisy` oraz `welife.world/kalkulator-kalorii` (sprawdzone 15.12, odpowiedź 200).
+
+- **LO3-promo**, `queue/2027-01-08-1230-lo3.json`: wcześniejsza najniższa cena przy obniżce, „Max promo”, „Oferty dnia” (Z10–Z12); bez kwot i nazw sklepów.
+- **LR4-alergeny**, `queue/2027-01-09-1230-lr4.json`: alergeny z 14 kategorii UE, propozycje tylko z potwierdzonym brakiem alergenu, domownicy (R3, D9); „Etykiety kupowanych produktów i tak warto sprawdzać.”
+- **P19**, `queue/2027-01-09-2030-p19.json`: tortilla z kurczakiem i warzywami (20 minut, 5 składników, bez liczb odżywczych).
+- **LJ1-jadlospisy**, `queue/2027-01-10-1230-lj1.json`: trzy gotowe tygodnie bez konta, „Liczba osób” 1–8, „Wyślij listę” (J1).
+- **LC1-kalkulator**, `queue/2027-01-11-1230-lc1.json`: kalkulator kalorii bez konta, wzór Mifflina-St Jeora, liczenie w przeglądarce, „Załóż konto z tym wynikiem” (J3); „szacunek ze wzoru, a nie zalecenie lekarza ani dietetyka”.
+- **P20**, `queue/2027-01-11-2030-p20.json`: curry z ciecierzycy z ryżem (25 minut, 5 składników, bez liczb odżywczych).
+- **LA4-woda**, `queue/2027-01-12-1230-la4.json`: szklanki wody na dziś, także w rozmowie z eNzi; bilans dnia i tygodnia (F8, F10).
+- **LZ9-produkt**, `queue/2027-01-13-1230-lz9.json`: produkt partnera przy składniku, dopisanie do listy, przejście do oferty (Z6–Z8); bez cen.
+- **P21**, `queue/2027-01-13-2030-p21.json`: pierś z indyka z ziemniakami i surówką (35 minut, 40 g białka, potwierdzone kontrolą makro).
+- **LA5-sprzet**, `queue/2027-01-14-1230-la5.json`: tryb „Fit i forma”, zakładka „Sprzęt sportowy”, karta Allegro, zamówienie i płatność na Allegro; „wydatek energii to szacunek, nie pomiar” (Z14, Z15, F3, F5).
+
+Strony przepisów P19–P21 sprawdzone 15.12: `/preview/<uuid>` przekierowuje na `/przepisy/<slug>-<id>`, odpowiedź 200.
