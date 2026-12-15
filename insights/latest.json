@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-14T03:37:45.471Z",
+  "collected_at": "2026-12-15T03:35:04.173Z",
   "instagram": {
     "followers": 4,
-    "media_count": 116,
+    "media_count": 118,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-14-2030-le3",
+        "id": "18108611144563281",
+        "permalink": "https://www.instagram.com/reel/Dg8OXxKAqc9/",
+        "published_at": "2026-12-14T19:39:48+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE3.mp4",
+        "hook": "Część codziennych obowiązków oddajesz eNzi: plan, zakupy i treningi w jednym miejscu",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-14-1230-la2",
+        "id": "18151365733584223",
+        "permalink": "https://www.instagram.com/reel/Dg7Wi0ZKC6-/",
+        "published_at": "2026-12-14T11:31:57+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA2.mp4",
+        "hook": "Trening w domu? Sprzęt z Allegro i plan treningów w jednym miejscu",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-13-2030-lr2",
         "id": "17960012271303741",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-06-1500-r2-en",
-        "id": "18629153548001761",
-        "permalink": "https://www.instagram.com/reel/DfZyvdEmBcm/",
-        "published_at": "2026-11-06T14:12:43+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R2-en.mp4",
-        "hook": "How many times a week do you decide what's for dinner? Tell us in the comments.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-06-1230-r2",
-        "id": "17964670014220515",
-        "permalink": "https://www.instagram.com/reel/DfZhGLQjQnm/",
-        "published_at": "2026-11-06T11:38:34+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R2.mp4",
-        "hook": "Ile razy w tygodniu decydujesz, co na obiad? Napisz w komentarzu.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-14-2030-le3",
+        "id": "2946655582383575",
+        "published_at": "2026-12-14T19:40:00+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE3.mp4",
+        "hook": "Część codziennych obowiązków oddajesz eNzi: plan, zakupy i treningi w jednym miejscu",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-14-1230-la2",
+        "id": "1188352103531002",
+        "published_at": "2026-12-14T11:32:05+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA2.mp4",
+        "hook": "Trening w domu? Sprzęt z Allegro i plan treningów w jednym miejscu",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-13-2030-lr2",
         "id": "1195887549685164",
@@ -2772,6 +2804,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-14-2030-le3",
+        "id": "6b2078897ae08d3f7541a804",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7719246886955273511?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-14T19:40:10.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE3.mp4",
+        "hook": "Część codziennych obowiązków oddajesz eNzi: plan, zakupy i treningi w jednym miejscu",
+        "views": 145,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-14-1230-la2",
+        "id": "6b1ff293a187dbec689eab8f",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7719121103343324455?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-14T11:32:15.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA2.mp4",
+        "hook": "Trening w domu? Sprzęt z Allegro i plan treningów w jednym miejscu",
+        "views": 246,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-13-2030-lr2",
         "id": "6b1f223da9601910f1556401",
         "permalink": "https://www.tiktok.com/@welife.world/video/7718875609950080295?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2782,7 +2846,7 @@
         "slot": "20:30",
         "media": "LR2.mp4",
         "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie",
-        "views": 221,
+        "views": 226,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -2798,7 +2862,7 @@
         "slot": "12:30",
         "media": "LA3.mp4",
         "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku",
-        "views": 244,
+        "views": 245,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -2990,7 +3054,7 @@
         "slot": "12:30",
         "media": "P04.mp4",
         "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
-        "views": 407,
+        "views": 409,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3006,7 +3070,7 @@
         "slot": "12:30",
         "media": "P08.mp4",
         "hook": "Curry z czerwonej soczewicy: 30 minut, 5 składników",
-        "views": 286,
+        "views": 287,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3038,7 +3102,7 @@
         "slot": "12:30",
         "media": "CZ3.mp4",
         "hook": "Ile pierogów na 10 osób? Babcia mówi 200. Planer mówi 60.",
-        "views": 393,
+        "views": 394,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3086,7 +3150,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 722,
+        "views": 723,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3118,7 +3182,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 1085,
+        "views": 1086,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -3134,7 +3198,7 @@
         "slot": "12:30",
         "media": "W2.mp4",
         "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15.",
-        "views": 275,
+        "views": 276,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3182,7 +3246,7 @@
         "slot": "18:30",
         "media": "R42.mp4",
         "hook": "O co zapytałbyś eNzi o 18:00? Napisz w komentarzu.",
-        "views": 239,
+        "views": 240,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3294,7 +3358,7 @@
         "slot": "12:30",
         "media": "R35.mp4",
         "hook": "Co najczęściej wygrywa z Twoim planem obiadu? Napisz w komentarzu.",
-        "views": 260,
+        "views": 261,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3438,7 +3502,7 @@
         "slot": "18:30",
         "media": "R24.mp4",
         "hook": "Co u Ciebie najczęściej ląduje w koszu? Napisz w komentarzu.",
-        "views": 271,
+        "views": 272,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3554,65 +3618,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-13-1230-r11",
-        "id": "6af71952201b6ece6b9c1aa7",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7707619077342203169?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-13T11:38:19.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R11.mp4",
-        "hook": "Ile wizyt w sklepie w tym tygodniu? Napisz liczbę w komentarzu.",
-        "views": 784,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-12-1830-r20",
-        "id": "6af627a5b4dda67a892a4b96",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7707340856340024608?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-12T17:38:38.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R20.mp4",
-        "hook": "Który posiłek najczęściej pomijasz: śniadanie, obiad czy kolację? Napisz w komentarzu.",
-        "views": 786,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-12-1230-r10",
-        "id": "6af5c5972e43b3147cd33a26",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7707248253653372193?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-12T11:39:21.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R10.mp4",
-        "hook": "O której zwykle decydujesz, co na obiad? Napisz godzinę w komentarzu.",
-        "views": 785,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": null,
-        "id": "6af59485b45bfe9b20b87d13",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7707020571619462422?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-12T09:00:00.000Z",
-        "kind": "reel",
-        "views": 728,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3620,6 +3625,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-14-2030-le3",
+        "id": "6b2077cf4c6bcff3ff67aba7",
+        "permalink": "https://www.youtube.com/watch?v=BdcjdghvEGI",
+        "published_at": "2026-12-14T19:40:37.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LE3.mp4",
+        "hook": "Część codziennych obowiązków oddajesz eNzi: plan, zakupy i treningi w jednym miejscu",
+        "views": 140,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-14-1230-la2",
+        "id": "6b1ff1f951523cf6a35a1952",
+        "permalink": "https://www.youtube.com/watch?v=6OR0ID2ICVA",
+        "published_at": "2026-12-14T11:32:41.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LA2.mp4",
+        "hook": "Trening w domu? Sprzęt z Allegro i plan treningów w jednym miejscu",
+        "views": 81,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-13-2030-lr2",
         "id": "6b1f21baa14b92c207bc3519",
@@ -3631,7 +3668,7 @@
         "slot": "20:30",
         "media": "LR2.mp4",
         "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie",
-        "views": 165,
+        "views": 160,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3647,7 +3684,7 @@
         "slot": "12:30",
         "media": "LA3.mp4",
         "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku",
-        "views": 161,
+        "views": 164,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3663,7 +3700,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 326,
+        "views": 329,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -3679,7 +3716,7 @@
         "slot": "12:30",
         "media": "LP1.mp4",
         "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania",
-        "views": 204,
+        "views": 207,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3695,7 +3732,7 @@
         "slot": "20:30",
         "media": "LG3.mp4",
         "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
-        "views": 90,
+        "views": 89,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3935,7 +3972,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 197,
+        "views": 198,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4382,8 +4419,8 @@
         "reel": {
           "n": 74,
           "median": 0,
-          "total": 19,
-          "likes": 19,
+          "total": 18,
+          "likes": 18,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4409,7 +4446,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 81,
+          "n": 82,
           "median": 0,
           "total": 19,
           "likes": 19,
@@ -4418,10 +4455,10 @@
           "shares": 0
         },
         "en": {
-          "n": 14,
+          "n": 13,
           "median": 1,
-          "total": 8,
-          "likes": 8,
+          "total": 7,
+          "likes": 7,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4429,7 +4466,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 7,
+          "n": 8,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -4483,10 +4520,10 @@
           "shares": 0
         },
         "15:00": {
-          "n": 7,
+          "n": 6,
           "median": 1,
-          "total": 5,
-          "likes": 5,
+          "total": 4,
+          "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4569,17 +4606,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-06-1230-r2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Ile razy w tygodniu decydujesz, co na obiad? Napisz w komentarzu."
-        },
-        {
           "key": "2026-11-06-1830-r14",
           "kind": "reel",
           "lang": "pl",
@@ -4622,15 +4648,26 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "What's your dinner on a bad day? Tell us in the comments."
+        },
+        {
+          "key": "2026-11-07-2100-r15-en",
+          "kind": "reel",
+          "lang": "en",
+          "slot": "21:00",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Which sign is you: 1, 2 or 3? Comment the number."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 49,
+      "posts": 51,
       "by_kind": {
         "reel": {
-          "n": 49,
+          "n": 51,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4641,7 +4678,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 47,
+          "n": 49,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4652,7 +4689,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 7,
+          "n": 8,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4661,7 +4698,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 28,
+          "n": 29,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -4807,13 +4844,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 53,
+      "posts": 51,
       "by_kind": {
         "reel": {
-          "n": 53,
-          "median": 268,
-          "total": 19770,
-          "likes": 41,
+          "n": 51,
+          "median": 264,
+          "total": 17094,
+          "likes": 40,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4821,10 +4858,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 52,
-          "median": 268,
-          "total": 19042,
-          "likes": 41,
+          "n": 51,
+          "median": 264,
+          "total": 17094,
+          "likes": 40,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4832,28 +4869,28 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 7,
-          "median": 248,
-          "total": 1839,
-          "likes": 8,
+          "n": 8,
+          "median": 245,
+          "total": 1989,
+          "likes": 9,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 30,
-          "median": 268,
-          "total": 11744,
-          "likes": 22,
+          "n": 29,
+          "median": 266,
+          "total": 10430,
+          "likes": 21,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 11,
-          "median": 271,
-          "total": 3923,
-          "likes": 9,
+          "n": 10,
+          "median": 269.5,
+          "total": 3139,
+          "likes": 8,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4892,40 +4929,10 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 1085,
+          "views": 1086,
           "likes": 4,
           "shares": 0,
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
-        },
-        {
-          "key": "2026-11-12-1830-r20",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 786,
-          "likes": 1,
-          "shares": 0,
-          "hook": "Który posiłek najczęściej pomijasz: śniadanie, obiad czy kolację? Napisz w komentarzu."
-        },
-        {
-          "key": "2026-11-12-1230-r10",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 785,
-          "likes": 0,
-          "shares": 0,
-          "hook": "O której zwykle decydujesz, co na obiad? Napisz godzinę w komentarzu."
-        },
-        {
-          "key": "2026-11-13-1230-r11",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 784,
-          "likes": 2,
-          "shares": 0,
-          "hook": "Ile wizyt w sklepie w tym tygodniu? Napisz liczbę w komentarzu."
         },
         {
           "key": "2026-11-13-1830-r21",
@@ -4936,6 +4943,36 @@
           "likes": 1,
           "shares": 0,
           "hook": "Czego nie znosisz w przepisach? Napisz w komentarzu."
+        },
+        {
+          "key": "2026-11-13-2000-r28",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:00",
+          "views": 767,
+          "likes": 1,
+          "shares": 0,
+          "hook": "O której u Ciebie pada „co na obiad”? Napisz godzinę."
+        },
+        {
+          "key": "2026-11-30-1230-cz2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 750,
+          "likes": 1,
+          "shares": 0,
+          "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku."
+        },
+        {
+          "key": "2026-11-29-1230-p05",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 723,
+          "likes": 2,
+          "shares": 0,
+          "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
         }
       ],
       "bottom": [
@@ -4948,6 +4985,16 @@
           "likes": 0,
           "shares": 0,
           "hook": "Oszczędzaj czas na zakupach: lista z planu, oferty przy liście i „Optymalizuj” koszyk"
+        },
+        {
+          "key": "2026-12-14-2030-le3",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 145,
+          "likes": 1,
+          "shares": 0,
+          "hook": "Część codziennych obowiązków oddajesz eNzi: plan, zakupy i treningi w jednym miejscu"
         },
         {
           "key": "2026-12-11-1230-lz2",
@@ -4974,31 +5021,21 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 221,
+          "views": 226,
           "likes": 1,
           "shares": 0,
           "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie"
-        },
-        {
-          "key": "2026-12-12-1230-lp1",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 231,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania"
         }
       ]
     },
     "youtube": {
       "metric": "views",
-      "posts": 47,
+      "posts": 49,
       "by_kind": {
         "reel": {
-          "n": 47,
-          "median": 76,
-          "total": 5453,
+          "n": 49,
+          "median": 77,
+          "total": 5678,
           "likes": 10,
           "comments": 0,
           "saved": 0,
@@ -5007,9 +5044,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 47,
-          "median": 76,
-          "total": 5453,
+          "n": 49,
+          "median": 77,
+          "total": 5678,
           "likes": 10,
           "comments": 0,
           "saved": 0,
@@ -5018,18 +5055,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 7,
-          "median": 160,
-          "total": 1208,
+          "n": 8,
+          "median": 150,
+          "total": 1345,
           "likes": 5,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 28,
-          "median": 76.5,
-          "total": 3391,
+          "n": 29,
+          "median": 77,
+          "total": 3479,
           "likes": 4,
           "comments": 0,
           "saved": 0,
@@ -5108,7 +5145,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 326,
+          "views": 329,
           "likes": 4,
           "shares": 0,
           "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
