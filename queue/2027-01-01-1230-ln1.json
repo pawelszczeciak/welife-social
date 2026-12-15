@@ -1,0 +1,32 @@
+{
+  "id": "2027-01-01-1230-ln1",
+  "publish_at": "2027-01-01T12:30:00+01:00",
+  "platforms": [
+    "instagram",
+    "facebook",
+    "tiktok",
+    "youtube",
+    "pinterest"
+  ],
+  "type": "reel",
+  "media": [
+    "media/LN1.mp4"
+  ],
+  "cover": "media/LN1-cover.jpg",
+  "ai_imagery": false,
+  "caption": "Nowy rok, obiady z głowy: plan posiłków na cały tydzień w WE.LIFE\n\nW WE.LIFE dostajesz plan posiłków na dzień i tydzień z przepisami krok po kroku. Gdy posiłek Ci nie pasuje, podmieniasz go przyciskiem „Zamień” i nie układasz planu od nowa. Lista zakupów układa się z planu sama i pomija to, co masz już w Spiżarni.\n\nW WE.LIFE optymalizujesz treningi i zakupy, oszczędzasz czas na zakupach, wyłapujesz promocje dnia, gotujesz z przepisów krok po kroku i planujesz zbilansowane posiłki. Część codziennych spraw przejmuje eNzi: proponuje plan, listę i treningi, a Ty zatwierdzasz.\n\nWszystko za darmo: bez abonamentu i bez dodatkowych opłat. Link do WE.LIFE masz w bio @welife.world.\n\nUjęcia w filmie są ilustracyjne, muzyka: Mixkit.\n\n#nowyrok #planposiłków #obiad #gotowanie #welifeworld",
+  "facebook": {
+    "message": "Nowy rok, obiady z głowy: plan posiłków na cały tydzień w WE.LIFE\n\nW WE.LIFE dostajesz plan posiłków na dzień i tydzień z przepisami krok po kroku. Gdy posiłek Ci nie pasuje, podmieniasz go przyciskiem „Zamień” i nie układasz planu od nowa. Lista zakupów układa się z planu sama i pomija to, co masz już w Spiżarni.\n\nW WE.LIFE optymalizujesz treningi i zakupy, oszczędzasz czas na zakupach, wyłapujesz promocje dnia, gotujesz z przepisów krok po kroku i planujesz zbilansowane posiłki. Część codziennych spraw przejmuje eNzi: proponuje plan, listę i treningi, a Ty zatwierdzasz.\n\nWszystko za darmo: bez abonamentu i bez dodatkowych opłat.\n\nZałóż bezpłatne konto: https://welife.world/?utm_source=facebook&utm_medium=social&utm_campaign=2027-01-01-1230-ln1\n\nUjęcia w filmie są ilustracyjne, muzyka: Mixkit.\n\n#nowyrok #planposiłków #obiad #gotowanie #welifeworld"
+  },
+  "pinterest": {
+    "title": "Nowy rok, obiady z głowy: plan posiłków na cały tydzień w WE.LIFE",
+    "description": "W WE.LIFE dostajesz plan posiłków na dzień i tydzień z przepisami krok po kroku. Gdy posiłek Ci nie pasuje, podmieniasz go przyciskiem „Zamień” i nie układasz planu od nowa. Lista zakupów układa się z planu sama i pomija to, co masz już w Spiżarni. Za darmo, bez abonamentu i bez dodatkowych opłat."
+  },
+  "tiktok": {
+    "tags": [
+      "#postanowienia",
+      "#pomysłnaobiad",
+      "#organizacja"
+    ]
+  }
+}

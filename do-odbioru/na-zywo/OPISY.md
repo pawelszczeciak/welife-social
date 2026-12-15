@@ -179,3 +179,21 @@ Właściciel 14.12: „Książka kucharska: zdjęcie → przepis → ilustracja 
 W opisach nie ma: dodania własnego przepisu do Planu ani na listę zakupów (tego nie ma w kodzie), kalorii własnego przepisu, pisma odręcznego, przycisku aparatu. LK1 (wstrzymana) obiecuje „Zamień posiłek” z książki, czego kod nie ma; LK2 i LK3 ją zastępują.
 
 14.12, później: właściciel potwierdził ilustrację dania na produkcji („tak, ilustracja działa, puść LK3 28.12”). LK3 jest w `queue/2026-12-28-2030-lk3.json` (28.12, 20:30).
+
+## 15.12: rolki na 1–7 stycznia (6 × Na żywo o 12:30, 3 przepisy o 20:30)
+
+Właściciel 15.12: „Przygotuj rolki styczeń”. Pierwszy tydzień stycznia, każda rolka z innego obszaru aplikacji; 2.01 o 12:30 zajmuje LT2. Fakty z welife-app `marketing/instagram/kampania/funkcje/FUNKCJE.md`.
+
+- **LN1-nowy-rok**, `queue/2027-01-01-1230-ln1.json`: „Nowy rok. Obiady z głowy” → plan na tydzień → „Zamień” → lista zakupów z planu (P1, P3, Z1).
+- **LZ8-budzet**, `queue/2027-01-03-1230-lz8.json`: limit budżetu i „Optymalizuj” (Z13): szacunek tylko z ofert partnerów z ostatnich 7 dni, „podpowiedź, a nie gwarancja”; bez kwot i nazw sklepów; „Oferty dnia” (Z10).
+- **P16**, `queue/2027-01-03-2030-p16.json`: schab w sosie śmietanowo-pieprzowym (25 minut, 42 g białka, potwierdzone kontrolą makro).
+- **LP3-lunch**, `queue/2027-01-04-1230-lp3.json`: eNzi „Zaproponuj obiad i dodaj go do planu.”, Ty zatwierdzasz, eNzi może się pomylić; zjedzone / pomiń (P2, P4).
+- **LS2-zapasy**, `queue/2027-01-05-1230-ls2.json`: Spiżarnia po Świętach, „Do zużycia szybko”, „Co zjeść z tego, co mam?” (D1–D4, Z4); bez przypomnień o terminach.
+- **P17**, `queue/2027-01-05-2030-p17.json`: krem z brokułów (25 minut, 4 składniki, bez liczb odżywczych).
+- **LR3-swieto**, `queue/2027-01-06-1230-lr3.json`: Trzech Króli, domownicy z dietą, alergenami, liczbą posiłków i wiekiem; jedne zakupy dla całego domu (D9). Bez „Udostępnij plan” (D12 nie ma na produkcji).
+- **LF2-forma**, `queue/2027-01-07-1230-lf2.json`: kalendarz treningów, kalorie i białko na dziś, waga na wykresie, „szacowany” wydatek energii; „wartości z przepisów to szacunki” (F2, F3, F5, F9).
+- **P18**, `queue/2027-01-07-2030-p18.json`: łosoś pieczony z masłem i szpinakiem (25 minut, 40 g białka, potwierdzone).
+
+Strony przepisów P16–P18 sprawdzone 15.12: `/preview/<uuid>` przekierowuje na `/przepisy/<slug>-<id>`, odpowiedź 200.
+
+Podmiana przed publikacją: klip 43357 od ok. 6,0 s pokazuje śniadaniówkę z postaciami lalek L.O.L. Surprise (cudza marka). `media/LR1.mp4` (16.12, 12:30) dostał w kadrze 4 ujęcie 40176, `media/LK2.mp4` (22.12) zaczyna kadr 4 od 1,5 s. Ten sam fragment był w kadrze 4 LE3, opublikowanej 14.12.
