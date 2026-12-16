@@ -3811,10 +3811,11 @@
     "status": "published",
     "via": "zernio",
     "id": "6b227858e1a10f42a263fe75",
-    "zernio_status": "publishing",
-    "permalink": null,
+    "zernio_status": "published",
+    "permalink": "https://www.tiktok.com/@welife.world/video/7719865091633450273",
     "published_at": "2026-12-16T11:37:34.097Z",
-    "updated_at": "2026-12-16T11:37:34.097Z"
+    "updated_at": "2026-12-16T11:46:36.572Z",
+    "zernio_entry_status": "published"
   },
   "2026-12-16-1230-lr1:youtube": {
     "attempts": 1,
