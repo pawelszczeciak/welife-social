@@ -214,3 +214,16 @@ Właściciel 15.12: „Zrób drugi tydzień”. Fakty z welife-app `marketing/in
 - **LA5-sprzet**, `queue/2027-01-14-1230-la5.json`: tryb „Fit i forma”, zakładka „Sprzęt sportowy”, karta Allegro, zamówienie i płatność na Allegro; „wydatek energii to szacunek, nie pomiar” (Z14, Z15, F3, F5).
 
 Strony przepisów P19–P21 sprawdzone 15.12: `/preview/<uuid>` przekierowuje na `/przepisy/<slug>-<id>`, odpowiedź 200.
+
+## 16.12: przepisy z szacowanym składem na wolne wieczory 1–10 stycznia (P22–P27, 20:30)
+
+Właściciel 16.12: „Więcej przepisów”, „oraz z przepisami na nowy rok”, kalorie potrawy i szacowany skład (białko, tłuszcz, węglowodany) plus informacja, że w aplikacji za darmo śledzisz dzienny bilans, „bez kosztów”, „także trening”, „skupmy się na funkcjonalnościach”. Nowy format rolki-przepisu (welife-app `marketing/instagram/rolki/przepisy/README.md`, sekcja „Rolki z szacowanym składem”): plansza „Szacunkowo na 1 porcję” z kaloriami, białkiem, tłuszczem i węglowodanami, a na końcu „W WE.LIFE za darmo: bilans dnia i treningi” (kalorie i makro na dziś, zjedzone odhaczasz w planie, treningi z szacowanym wydatkiem kcal; F2, F3, F5, P2). Bez kosztów porcji. Liczby to wartości zapisane przy przepisie w aplikacji, pokazane tylko dlatego, że wszystkie cztery zgadzają się z przeliczeniem ze składników (kontrola-makro.cjs).
+
+- **P22**, `queue/2027-01-01-2030-p22.json`: serek wiejski z rzodkiewką (5 minut, ok. 160 kcal; B 16 g, T 6 g, W 8 g).
+- **P23**, `queue/2027-01-02-2030-p23.json`: kurczak w sosie z mascarpone i pieczarkami (30 minut, ok. 560 kcal; B 44 g, T 40 g, W 6 g).
+- **P24**, `queue/2027-01-04-2030-p24.json`: sałatka grecka z kurczakiem (15 minut, ok. 420 kcal; B 36 g, T 22 g, W 16 g).
+- **P25**, `queue/2027-01-06-2030-p25.json`: pieczone udka z kurczaka z sałatką (50 minut, ok. 580 kcal; B 46 g, T 41 g, W 5 g).
+- **P26**, `queue/2027-01-08-2030-p26.json`: makaron z brokułami i czosnkiem (20 minut, ok. 460 kcal; B 16 g, T 14 g, W 68 g).
+- **P27**, `queue/2027-01-10-2030-p27.json`: jajecznica z pomidorami i szczypiorkiem (10 minut, ok. 320 kcal; B 20 g, T 22 g, W 8 g).
+
+Strony przepisów sprawdzone 16.12: `/preview/<uuid>` przekierowuje na `/przepisy/<slug>-<id>`, odpowiedź 200. Podkłady Mixkit (Stock Music Free License, pobrane pojedynczo z `assets.mixkit.co`): 927 „This Our Year! (Happy New Year!)”, 983 „Cherry on Top”, 34 „Raising Me Higher”, 824 „Bob”, 1141 „Funky Triplets”, 823 „Be Happy 2”. Przepisów wigilijnych w katalogu WE.LIFE nie ma (strona `/lista-zakupow-na-wigilie` ma listę zakupów i plan trzech dni, ale bez przepisów), więc rolek-przepisów na Wigilię nie zrobiono.
