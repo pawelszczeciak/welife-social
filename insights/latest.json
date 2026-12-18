@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-17T03:26:40.092Z",
+  "collected_at": "2026-12-18T03:28:25.803Z",
   "instagram": {
     "followers": 4,
-    "media_count": 123,
+    "media_count": 125,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-17-2030-p11",
+        "id": "18114383096261492",
+        "permalink": "https://www.instagram.com/reel/DhD8fzbtQG_/",
+        "published_at": "2026-12-17T19:37:31+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P11.mp4",
+        "hook": "Placki z cukinii: 25 minut, 4 składniki",
+        "likes": 1,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-17-1230-lt1",
+        "id": "18115918691204447",
+        "permalink": "https://www.instagram.com/reel/DhDFhrsBjbo/",
+        "published_at": "2026-12-17T11:37:37+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LT1.mp4",
+        "hook": "Trening w kalendarzu, nie w głowie: plan treningów i bilans tygodnia w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-16-2030-lw3",
         "id": "18136067053690084",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-07-1500-r6-en",
-        "id": "18182168638443004",
-        "permalink": "https://www.instagram.com/reel/DfcXORaDnQz/",
-        "published_at": "2026-11-07T14:10:02+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R6-en.mp4",
-        "hook": "What's your dinner on a bad day? Tell us in the comments.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-07-1230-r6",
-        "id": "18120250843991752",
-        "permalink": "https://www.instagram.com/reel/DfcFwvpjTcP/",
-        "published_at": "2026-11-07T11:37:25+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R6.mp4",
-        "hook": "Jaki jest Twój obiad na gorszy dzień? Napisz w komentarzu.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-17-2030-p11",
+        "id": "1180677707682221",
+        "published_at": "2026-12-17T19:37:40+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P11.mp4",
+        "hook": "Placki z cukinii: 25 minut, 4 składniki",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-17-1230-lt1",
+        "id": "1554651193156370",
+        "published_at": "2026-12-17T11:37:47+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LT1.mp4",
+        "hook": "Trening w kalendarzu, nie w głowie: plan treningów i bilans tygodnia w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-16-2030-lw3",
         "id": "1718249069911303",
@@ -2868,6 +2900,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-17-2030-p11",
+        "id": "6b2461c97e908057446eb039",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7720359542361443623?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-17T19:37:50.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P11.mp4",
+        "hook": "Placki z cukinii: 25 minut, 4 składniki",
+        "views": 219,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-17-1230-lt1",
+        "id": "6b23f9d76da358a7137ef69b",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7720235842135952673?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-17T11:37:57.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LT1.mp4",
+        "hook": "Trening w kalendarzu, nie w głowie: plan treningów i bilans tygodnia w WE.LIFE",
+        "views": 245,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-16-2030-lw3",
         "id": "6b2303463794655230959480",
         "permalink": "https://www.tiktok.com/@welife.world/video/7719988591346158887?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2894,7 +2958,7 @@
         "slot": "12:30",
         "media": "LR1.mp4",
         "hook": "Cały dom na jednej liście: domownicy z własnymi preferencjami w WE.LIFE",
-        "views": 249,
+        "views": 250,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -2910,7 +2974,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 251,
+        "views": 252,
         "likes": 6,
         "comments": 0,
         "shares": 3
@@ -2926,7 +2990,7 @@
         "slot": "12:30",
         "media": "LO1.mp4",
         "hook": "Obniżki bez przeglądania gazetek: „Oferty dnia” i „Max promo” w WE.LIFE",
-        "views": 250,
+        "views": 251,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3634,38 +3698,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-15-1700-r29",
-        "id": "6af9f3680257ad8ffecfa354",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7708431640313220384?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-15T16:11:27.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "17:00",
-        "media": "R29.mp4",
-        "hook": "Wiesz, ile kosztuje Twój obiad, czy zgadujesz? Napisz WIEM albo ZGADUJĘ.",
-        "views": 260,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-15-1500-r28",
-        "id": "6af9c01f49d1581f68da534b",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7708400311441919265?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-15T14:09:53.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "15:00",
-        "media": "R28.mp4",
-        "hook": "O której u Ciebie pada „co na obiad”? Napisz godzinę.",
-        "views": 248,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3673,6 +3705,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-17-2030-p11",
+        "id": "6b243d4126850875c7fb0fd3",
+        "permalink": "https://www.youtube.com/watch?v=BShXlAkbxSQ",
+        "published_at": "2026-12-17T19:38:12.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P11.mp4",
+        "hook": "Placki z cukinii: 25 minut, 4 składniki",
+        "views": 259,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-17-1230-lt1",
+        "id": "6b23d7054b84f415d69484f3",
+        "permalink": "https://www.youtube.com/watch?v=hDv8XGnadIE",
+        "published_at": "2026-12-17T11:38:21.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LT1.mp4",
+        "hook": "Trening w kalendarzu, nie w głowie: plan treningów i bilans tygodnia w WE.LIFE",
+        "views": 87,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-16-2030-lw3",
         "id": "6b230233bbfa0b6a484806d9",
@@ -3684,7 +3748,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 158,
+        "views": 168,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3716,7 +3780,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 215,
+        "views": 216,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3844,7 +3908,7 @@
         "slot": "20:30",
         "media": "LG3.mp4",
         "hook": "Jeden obiad dla całej rodziny? „Połącz posiłek dla rodziny” w WE.LIFE",
-        "views": 89,
+        "views": 90,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3972,7 +4036,7 @@
         "slot": "20:30",
         "media": "LE1.mp4",
         "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi",
-        "views": 323,
+        "views": 324,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4440,38 +4504,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-15-1700-r29",
-        "id": "6af9f6cb0257ad8ffed061d2",
-        "permalink": "https://www.youtube.com/watch?v=1C1QIqnwdtk",
-        "published_at": "2026-11-15T16:12:01.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "17:00",
-        "media": "R29.mp4",
-        "hook": "Wiesz, ile kosztuje Twój obiad, czy zgadujesz? Napisz WIEM albo ZGADUJĘ.",
-        "views": 47,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-15-1500-r28",
-        "id": "6af9c10e9343947f3e7a565c",
-        "permalink": "https://www.youtube.com/watch?v=jFawhbaWfjE",
-        "published_at": "2026-11-15T14:10:21.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "15:00",
-        "media": "R28.mp4",
-        "hook": "O której u Ciebie pada „co na obiad”? Napisz godzinę.",
-        "views": 55,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4483,8 +4515,8 @@
         "reel": {
           "n": 76,
           "median": 0,
-          "total": 17,
-          "likes": 17,
+          "total": 18,
+          "likes": 18,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4510,17 +4542,17 @@
       },
       "by_lang": {
         "pl": {
-          "n": 84,
+          "n": 85,
           "median": 0,
-          "total": 19,
-          "likes": 19,
+          "total": 20,
+          "likes": 20,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 11,
-          "median": 0,
+          "n": 10,
+          "median": 0.5,
           "total": 5,
           "likes": 5,
           "comments": 0,
@@ -4530,10 +4562,10 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 10,
+          "n": 11,
           "median": 0,
-          "total": 0,
-          "likes": 0,
+          "total": 1,
+          "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4584,7 +4616,7 @@
           "shares": 0
         },
         "15:00": {
-          "n": 6,
+          "n": 5,
           "median": 1,
           "total": 4,
           "likes": 4,
@@ -4657,40 +4689,18 @@
           "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu."
         },
         {
-          "key": "2026-12-13-1230-la3",
+          "key": "2026-12-17-2030-p11",
           "kind": "reel",
           "lang": "pl",
-          "slot": "12:30",
+          "slot": "20:30",
           "likes": 1,
           "saved": null,
           "shares": null,
           "avg_watch_s": null,
-          "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku"
+          "hook": "Placki z cukinii: 25 minut, 4 składniki"
         }
       ],
       "bottom": [
-        {
-          "key": "2026-11-07-1230-r6",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Jaki jest Twój obiad na gorszy dzień? Napisz w komentarzu."
-        },
-        {
-          "key": "2026-11-07-1500-r6-en",
-          "kind": "reel",
-          "lang": "en",
-          "slot": "15:00",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "What's your dinner on a bad day? Tell us in the comments."
-        },
         {
           "key": "2026-11-07-2100-r15-en",
           "kind": "reel",
@@ -4723,15 +4733,37 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Co najczęściej wyrzucasz z lodówki? Napisz w komentarzu."
+        },
+        {
+          "key": "2026-11-08-2100-r16-en",
+          "kind": "reel",
+          "lang": "en",
+          "slot": "21:00",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "What do you throw away most from your fridge? Tell us in the comments."
+        },
+        {
+          "key": "2026-11-09-0830-c3",
+          "kind": "image",
+          "lang": "pl",
+          "slot": "08:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Co ostatnio udało się uratować przed koszem? Napisz w komentarzu."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 55,
+      "posts": 57,
       "by_kind": {
         "reel": {
-          "n": 55,
+          "n": 57,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4742,7 +4774,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 53,
+          "n": 55,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4753,7 +4785,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 10,
+          "n": 11,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4762,7 +4794,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 31,
+          "n": 32,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -4912,8 +4944,8 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 260.5,
-          "total": 15887,
+          "median": 259.5,
+          "total": 15846,
           "likes": 44,
           "comments": 0,
           "saved": 0,
@@ -4923,8 +4955,8 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 260.5,
-          "total": 15887,
+          "median": 259.5,
+          "total": 15846,
           "likes": 44,
           "comments": 0,
           "saved": 0,
@@ -4933,18 +4965,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 10,
-          "median": 250.5,
-          "total": 2601,
+          "n": 11,
+          "median": 250,
+          "total": 2821,
           "likes": 17,
           "comments": 0,
           "saved": 0,
           "shares": 3
         },
         "12:30": {
-          "n": 29,
-          "median": 266,
-          "total": 10424,
+          "n": 30,
+          "median": 263.5,
+          "total": 10671,
           "likes": 21,
           "comments": 0,
           "saved": 0,
@@ -4964,24 +4996,6 @@
           "median": 261,
           "total": 261,
           "likes": 1,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "17:00": {
-          "n": 1,
-          "median": 260,
-          "total": 260,
-          "likes": 0,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "15:00": {
-          "n": 1,
-          "median": 248,
-          "total": 248,
-          "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5071,6 +5085,16 @@
           "hook": "Jeden dzień, jedna aplikacja: plan, zakupy, Spiżarnia, trening i woda w WE.LIFE"
         },
         {
+          "key": "2026-12-17-2030-p11",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 219,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Placki z cukinii: 25 minut, 4 składniki"
+        },
+        {
           "key": "2026-12-13-2030-lr2",
           "kind": "reel",
           "lang": "pl",
@@ -5079,16 +5103,6 @@
           "likes": 1,
           "shares": 0,
           "hook": "Plany żywieniowe i ruch dla całej rodziny: każdy domownik ze swoją dietą w jednym planie"
-        },
-        {
-          "key": "2026-12-12-1230-lp1",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 231,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania"
         }
       ]
     },
@@ -5098,8 +5112,8 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 77,
-          "total": 5566,
+          "median": 81.5,
+          "total": 5823,
           "likes": 10,
           "comments": 0,
           "saved": 0,
@@ -5109,8 +5123,8 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 77,
-          "total": 5566,
+          "median": 81.5,
+          "total": 5823,
           "likes": 10,
           "comments": 0,
           "saved": 0,
@@ -5119,18 +5133,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 10,
-          "median": 158.5,
-          "total": 1735,
+          "n": 11,
+          "median": 160,
+          "total": 2007,
           "likes": 6,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 29,
+          "n": 30,
           "median": 77,
-          "total": 3030,
+          "total": 3117,
           "likes": 3,
           "comments": 0,
           "saved": 0,
@@ -5149,24 +5163,6 @@
           "n": 1,
           "median": 0,
           "total": 0,
-          "likes": 0,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "17:00": {
-          "n": 1,
-          "median": 47,
-          "total": 47,
-          "likes": 0,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "15:00": {
-          "n": 1,
-          "median": 55,
-          "total": 55,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -5209,20 +5205,20 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 323,
+          "views": 324,
           "likes": 1,
           "shares": 0,
           "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi"
         },
         {
-          "key": "2026-11-24-1230-p01",
+          "key": "2026-12-17-2030-p11",
           "kind": "reel",
           "lang": "pl",
-          "slot": "12:30",
-          "views": 252,
+          "slot": "20:30",
+          "views": 259,
           "likes": 0,
           "shares": 0,
-          "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka"
+          "hook": "Placki z cukinii: 25 minut, 4 składniki"
         }
       ],
       "bottom": [
