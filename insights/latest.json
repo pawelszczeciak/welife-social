@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-19T03:27:24.320Z",
+  "collected_at": "2026-12-20T03:29:00.100Z",
   "instagram": {
     "followers": 4,
-    "media_count": 127,
+    "media_count": 129,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-19-2030-p09",
+        "id": "17980939452169222",
+        "permalink": "https://www.instagram.com/reel/DhJF78RtnIR/",
+        "published_at": "2026-12-19T19:36:16+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P09.mp4",
+        "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-19-1230-lz3",
+        "id": "18479133985190669",
+        "permalink": "https://www.instagram.com/reel/DhIO_8eBcBX/",
+        "published_at": "2026-12-19T11:36:22+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ3.mp4",
+        "hook": "Chemia też na liście zakupów: spożywcze, chemia i dom na jednej liście w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-18-2030-lg2",
         "id": "18044655653895381",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-08-1000-k3-en",
-        "id": "18156150487546714",
-        "permalink": "https://www.instagram.com/p/DfeZ1bPn_AX/",
-        "published_at": "2026-11-08T09:10:57+0000",
-        "kind": "carousel",
-        "type": "carousel",
-        "lang": "en",
-        "slot": "10:00",
-        "media": "K3-en-01.jpg",
-        "hook": "This or that? Comment your 4 letters, for example ABBA.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-08-0830-k3",
-        "id": "18126765022715448",
-        "permalink": "https://www.instagram.com/p/DfeQC42Gf3t/",
-        "published_at": "2026-11-08T07:45:25+0000",
-        "kind": "carousel",
-        "type": "carousel",
-        "lang": "pl",
-        "slot": "08:30",
-        "media": "K3-01.jpg",
-        "hook": "Ty czy Ty? Wpisz w komentarzu swoje 4 litery, na przykład ABBA.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-19-2030-p09",
+        "id": "1649912499602332",
+        "published_at": "2026-12-19T19:36:26+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P09.mp4",
+        "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-19-1230-lz3",
+        "id": "998414596402755",
+        "published_at": "2026-12-19T11:36:31+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ3.mp4",
+        "hook": "Chemia też na liście zakupów: spożywcze, chemia i dom na jednej liście w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-18-2030-lg2",
         "id": "1921432798862353",
@@ -2932,6 +2964,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-19-2030-p09",
+        "id": "6b270be5acbc6606c6f2e7f3",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7721101390063422759?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-19T19:36:34.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P09.mp4",
+        "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
+        "views": 258,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-19-1230-lz3",
+        "id": "6b269e3345a5a1ab6a46640c",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7720977691247152423?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-19T11:36:41.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ3.mp4",
+        "hook": "Chemia też na liście zakupów: spożywcze, chemia i dom na jednej liście w WE.LIFE",
+        "views": 269,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-18-2030-lg2",
         "id": "6b25a7ea75142f240934370a",
         "permalink": "https://www.tiktok.com/@welife.world/video/7720730588830862631?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3006,7 +3070,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 252,
+        "views": 253,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3470,7 +3534,7 @@
         "slot": "12:30",
         "media": "P02.mp4",
         "hook": "Spaghetti z sosem pomidorowym i bazylią: 20 minut, 14 g białka",
-        "views": 268,
+        "views": 269,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3534,7 +3598,7 @@
         "slot": "18:30",
         "media": "R40.mp4",
         "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B.",
-        "views": 271,
+        "views": 273,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3662,7 +3726,7 @@
         "slot": "18:30",
         "media": "R32.mp4",
         "hook": "Liczby na ekranie czy jedzenie bez liczenia? Napisz A albo B.",
-        "views": 264,
+        "views": 265,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3698,38 +3762,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-16-1830-r26",
-        "id": "6afb70c5eec2c0a014621531",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7708826384482700576?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-16T17:43:15.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R26.mp4",
-        "hook": "Zapisujesz, co jesz? Napisz TAK albo NIE.",
-        "views": 246,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-16-1230-r25",
-        "id": "6afb3a3418a277ac71de73db",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7708734066077601056?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-16T11:45:00.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R25.mp4",
-        "hook": "U Ciebie jecie razem czy każdy osobno? Napisz w komentarzu.",
-        "views": 258,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3737,6 +3769,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-19-2030-p09",
+        "id": "6b270036acbc6606c6f264b3",
+        "permalink": "https://www.youtube.com/watch?v=lIOOW6V40wA",
+        "published_at": "2026-12-19T19:37:07.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P09.mp4",
+        "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
+        "views": 174,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-19-1230-lz3",
+        "id": "6b269224556663ea97ac36a0",
+        "permalink": "https://www.youtube.com/watch?v=OAUMOgPfkMI",
+        "published_at": "2026-12-19T11:37:10.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ3.mp4",
+        "hook": "Chemia też na liście zakupów: spożywcze, chemia i dom na jednej liście w WE.LIFE",
+        "views": 58,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-18-2030-lg2",
         "id": "6b25b7c7262a7e64bd576605",
@@ -3748,7 +3812,7 @@
         "slot": "20:30",
         "media": "LG2.mp4",
         "hook": "Gotujecie w kilka osób? Jadłospis na tydzień i lista zakupów dla całej grupy",
-        "views": 44,
+        "views": 39,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3780,7 +3844,7 @@
         "slot": "20:30",
         "media": "P11.mp4",
         "hook": "Placki z cukinii: 25 minut, 4 składniki",
-        "views": 261,
+        "views": 263,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3812,7 +3876,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 186,
+        "views": 193,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3844,7 +3908,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 216,
+        "views": 219,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3940,7 +4004,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 335,
+        "views": 345,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -3988,7 +4052,7 @@
         "slot": "12:30",
         "media": "LZ2.mp4",
         "hook": "Ile wyjdą zakupy z listy? „Optymalizuj” wycenia koszyk z ofert sklepów partnerskich",
-        "views": 55,
+        "views": 56,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4504,38 +4568,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-16-1830-r26",
-        "id": "6afb5e6336d4aa2bec7dda8c",
-        "permalink": "https://www.youtube.com/watch?v=7t12x95acUs",
-        "published_at": "2026-11-16T17:43:57.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R26.mp4",
-        "hook": "Zapisujesz, co jesz? Napisz TAK albo NIE.",
-        "views": 62,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-16-1230-r25",
-        "id": "6afb1ac90540d47fd349aff4",
-        "permalink": "https://www.youtube.com/watch?v=FlezK_-3c6E",
-        "published_at": "2026-11-16T11:45:39.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R25.mp4",
-        "hook": "U Ciebie jecie razem czy każdy osobno? Napisz w komentarzu.",
-        "views": 111,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4545,7 +4577,7 @@
       "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 76,
+          "n": 78,
           "median": 0,
           "total": 20,
           "likes": 20,
@@ -4554,10 +4586,10 @@
           "shares": 0
         },
         "carousel": {
-          "n": 11,
+          "n": 9,
           "median": 1,
-          "total": 9,
-          "likes": 9,
+          "total": 8,
+          "likes": 8,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4574,7 +4606,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 86,
+          "n": 87,
           "median": 0,
           "total": 22,
           "likes": 22,
@@ -4583,10 +4615,10 @@
           "shares": 0
         },
         "en": {
-          "n": 9,
-          "median": 1,
-          "total": 5,
-          "likes": 5,
+          "n": 8,
+          "median": 0.5,
+          "total": 4,
+          "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4594,7 +4626,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 12,
+          "n": 13,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4603,7 +4635,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 40,
+          "n": 41,
           "median": 0,
           "total": 13,
           "likes": 13,
@@ -4621,7 +4653,7 @@
           "shares": 0
         },
         "08:30": {
-          "n": 14,
+          "n": 13,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4666,10 +4698,10 @@
           "shares": 0
         },
         "10:00": {
-          "n": 3,
-          "median": 1,
-          "total": 2,
-          "likes": 2,
+          "n": 2,
+          "median": 0.5,
+          "total": 1,
+          "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4734,17 +4766,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-08-0830-k3",
-          "kind": "carousel",
-          "lang": "pl",
-          "slot": "08:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Ty czy Ty? Wpisz w komentarzu swoje 4 litery, na przykład ABBA."
-        },
-        {
           "key": "2026-11-08-1830-r16",
           "kind": "reel",
           "lang": "pl",
@@ -4787,15 +4808,26 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "What did you last save from the bin? Tell us in the comments."
+        },
+        {
+          "key": "2026-11-09-1230-r8",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Wiesz, ile wydajesz tygodniowo na jedzenie, czy zgadujesz? Napisz WIEM albo ZGADUJĘ."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 59,
+      "posts": 61,
       "by_kind": {
         "reel": {
-          "n": 59,
+          "n": 61,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4806,7 +4838,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 57,
+          "n": 59,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4817,7 +4849,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 12,
+          "n": 13,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4826,7 +4858,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 33,
+          "n": 34,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -4976,9 +5008,9 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 258.5,
-          "total": 15843,
-          "likes": 44,
+          "median": 260,
+          "total": 15871,
+          "likes": 45,
           "comments": 0,
           "saved": 0,
           "shares": 4
@@ -4987,9 +5019,9 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 258.5,
-          "total": 15843,
-          "likes": 44,
+          "median": 260,
+          "total": 15871,
+          "likes": 45,
           "comments": 0,
           "saved": 0,
           "shares": 4
@@ -4997,28 +5029,28 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 12,
+          "n": 13,
           "median": 252,
-          "total": 3090,
-          "likes": 18,
+          "total": 3349,
+          "likes": 20,
           "comments": 0,
           "saved": 0,
           "shares": 4
         },
         "12:30": {
           "n": 31,
-          "median": 261,
-          "total": 10932,
+          "median": 266,
+          "total": 10944,
           "likes": 22,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 7,
-          "median": 264,
-          "total": 1821,
-          "likes": 4,
+          "n": 6,
+          "median": 266.5,
+          "total": 1578,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5136,7 +5168,7 @@
         "reel": {
           "n": 50,
           "median": 82,
-          "total": 5958,
+          "total": 6035,
           "likes": 11,
           "comments": 0,
           "saved": 0,
@@ -5147,7 +5179,7 @@
         "pl": {
           "n": 50,
           "median": 82,
-          "total": 5958,
+          "total": 6035,
           "likes": 11,
           "comments": 0,
           "saved": 0,
@@ -5156,9 +5188,9 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 12,
-          "median": 159.5,
-          "total": 2074,
+          "n": 13,
+          "median": 160,
+          "total": 2265,
           "likes": 6,
           "comments": 0,
           "saved": 0,
@@ -5166,17 +5198,17 @@
         },
         "12:30": {
           "n": 31,
-          "median": 77,
-          "total": 3185,
+          "median": 74,
+          "total": 3133,
           "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 7,
-          "median": 62,
-          "total": 699,
+          "n": 6,
+          "median": 63,
+          "total": 637,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -5209,7 +5241,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 335,
+          "views": 345,
           "likes": 4,
           "shares": 0,
           "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
@@ -5229,7 +5261,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 261,
+          "views": 263,
           "likes": 0,
           "shares": 0,
           "hook": "Placki z cukinii: 25 minut, 4 składniki"
