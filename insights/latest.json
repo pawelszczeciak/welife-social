@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-20T03:29:00.100Z",
+  "collected_at": "2026-12-21T03:31:50.201Z",
   "instagram": {
     "followers": 4,
-    "media_count": 129,
+    "media_count": 131,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-20-2030-lz7",
+        "id": "18173986234483476",
+        "permalink": "https://www.instagram.com/reel/DhLq30jKozq/",
+        "published_at": "2026-12-20T19:37:43+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LZ7.mp4",
+        "hook": "Kto dziś idzie do sklepu? „Wyślij listę” w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-20-1230-li1",
+        "id": "18134731981850001",
+        "permalink": "https://www.instagram.com/reel/DhKzyRzHCdC/",
+        "published_at": "2026-12-20T11:36:13+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LI1.mp4",
+        "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-19-2030-p09",
         "id": "17980939452169222",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-08-1500-r7-en",
-        "id": "18099102293435854",
-        "permalink": "https://www.instagram.com/reel/Dfe8DRcD04u/",
-        "published_at": "2026-11-08T14:10:16+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R7-en.mp4",
-        "hook": "Do you keep receipts or bin them straight away? Tell us in the comments.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-08-1230-r7",
-        "id": "18471081226139796",
-        "permalink": "https://www.instagram.com/reel/DfeqjoDHGKw/",
-        "published_at": "2026-11-08T11:37:27+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R7.mp4",
-        "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu.",
-        "likes": 2,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-20-2030-lz7",
+        "id": "1494374212841173",
+        "published_at": "2026-12-20T19:37:51+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LZ7.mp4",
+        "hook": "Kto dziś idzie do sklepu? „Wyślij listę” w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-20-1230-li1",
+        "id": "1035863085609631",
+        "published_at": "2026-12-20T11:36:24+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LI1.mp4",
+        "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-19-2030-p09",
         "id": "1649912499602332",
@@ -2964,6 +2996,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-20-2030-lz7",
+        "id": "6b28520e9eb9f70d18a779fb",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7721472818378001703?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-20T19:38:01.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LZ7.mp4",
+        "hook": "Kto dziś idzie do sklepu? „Wyślij listę” w WE.LIFE",
+        "views": 537,
+        "likes": 0,
+        "comments": 0,
+        "shares": 1
+      },
+      {
+        "key": "2026-12-20-1230-li1",
+        "id": "6b27e669bab1b5290b5e9e41",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7721348764413332769?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-20T11:36:35.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LI1.mp4",
+        "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami",
+        "views": 752,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-19-2030-p09",
         "id": "6b270be5acbc6606c6f2e7f3",
         "permalink": "https://www.tiktok.com/@welife.world/video/7721101390063422759?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -2974,7 +3038,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 258,
+        "views": 259,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3438,7 +3502,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 695,
+        "views": 696,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3486,7 +3550,7 @@
         "slot": "12:30",
         "media": "CZ1.mp4",
         "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
-        "views": 707,
+        "views": 708,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3730,38 +3794,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-18-1230-r31",
-        "id": "6afdb98eaaac7ca4d57294db",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7709474947835399456?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-18T11:40:06.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R31.mp4",
-        "hook": "Paragon po zakupach: A do kosza czy B do szuflady? Napisz A albo B.",
-        "views": 248,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-17-1230-r27",
-        "id": "6afc65226c5696949acacb18",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7709101735821724960?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-17T11:31:47.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R27.mp4",
-        "hook": "W jakim języku gotujecie w domu? Napisz w komentarzu.",
-        "views": 243,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3769,6 +3801,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-20-2030-lz7",
+        "id": "6b285e2ca2cc8a0902fb4437",
+        "permalink": "https://www.youtube.com/watch?v=L-h3H09fo94",
+        "published_at": "2026-12-20T19:38:19.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LZ7.mp4",
+        "hook": "Kto dziś idzie do sklepu? „Wyślij listę” w WE.LIFE",
+        "views": 56,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-20-1230-li1",
+        "id": "6b27f20c7cd2d7104d13aacd",
+        "permalink": "https://www.youtube.com/watch?v=OS-IqS9CZVs",
+        "published_at": "2026-12-20T11:37:04.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LI1.mp4",
+        "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami",
+        "views": 55,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-19-2030-p09",
         "id": "6b270036acbc6606c6f264b3",
@@ -3780,7 +3844,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 174,
+        "views": 184,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3860,7 +3924,7 @@
         "slot": "12:30",
         "media": "LT1.mp4",
         "hook": "Trening w kalendarzu, nie w głowie: plan treningów i bilans tygodnia w WE.LIFE",
-        "views": 85,
+        "views": 87,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3876,7 +3940,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 193,
+        "views": 199,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3908,7 +3972,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 219,
+        "views": 218,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4004,7 +4068,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 345,
+        "views": 349,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -4020,7 +4084,7 @@
         "slot": "12:30",
         "media": "LP1.mp4",
         "hook": "Co dziś na obiad? Plan posiłków na cały tydzień zamiast codziennego pytania",
-        "views": 209,
+        "views": 210,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4536,38 +4600,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-18-1230-r31",
-        "id": "6afdb98c70c079517271e9b5",
-        "permalink": "https://www.youtube.com/watch?v=9JtoLSgciek",
-        "published_at": "2026-11-18T11:41:02.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R31.mp4",
-        "hook": "Paragon po zakupach: A do kosza czy B do szuflady? Napisz A albo B.",
-        "views": 2,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-17-1230-r27",
-        "id": "6afc5d47aa8b758b92c8d65e",
-        "permalink": "https://www.youtube.com/watch?v=m7lBEQKceTE",
-        "published_at": "2026-11-17T11:32:22.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R27.mp4",
-        "hook": "W jakim języku gotujecie w domu? Napisz w komentarzu.",
-        "views": 67,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4579,8 +4611,8 @@
         "reel": {
           "n": 78,
           "median": 0,
-          "total": 20,
-          "likes": 20,
+          "total": 17,
+          "likes": 17,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4606,19 +4638,19 @@
       },
       "by_lang": {
         "pl": {
-          "n": 87,
+          "n": 88,
           "median": 0,
-          "total": 22,
-          "likes": 22,
+          "total": 20,
+          "likes": 20,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 8,
-          "median": 0.5,
-          "total": 4,
-          "likes": 4,
+          "n": 7,
+          "median": 0,
+          "total": 3,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4626,7 +4658,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 13,
+          "n": 14,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4637,8 +4669,8 @@
         "12:30": {
           "n": 41,
           "median": 0,
-          "total": 13,
-          "likes": 13,
+          "total": 11,
+          "likes": 11,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4680,10 +4712,10 @@
           "shares": 0
         },
         "15:00": {
-          "n": 5,
+          "n": 4,
           "median": 1,
-          "total": 4,
-          "likes": 4,
+          "total": 3,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4753,15 +4785,15 @@
           "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
         },
         {
-          "key": "2026-11-08-1230-r7",
+          "key": "2026-12-13-1230-la3",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "likes": 2,
+          "likes": 1,
           "saved": null,
           "shares": null,
           "avg_watch_s": null,
-          "hook": "Trzymasz paragony czy wyrzucasz je od razu? Napisz w komentarzu."
+          "hook": "Ile dziś wypiłeś wody? Woda, waga i cały dzień w jednym widoku"
         }
       ],
       "bottom": [
@@ -4824,10 +4856,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 61,
+      "posts": 63,
       "by_kind": {
         "reel": {
-          "n": 61,
+          "n": 63,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4838,7 +4870,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 59,
+          "n": 61,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4849,7 +4881,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 13,
+          "n": 14,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4858,7 +4890,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 34,
+          "n": 35,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -5008,40 +5040,40 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 260,
-          "total": 15871,
-          "likes": 45,
+          "median": 265,
+          "total": 16672,
+          "likes": 44,
           "comments": 0,
           "saved": 0,
-          "shares": 4
+          "shares": 5
         }
       },
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 260,
-          "total": 15871,
-          "likes": 45,
+          "median": 265,
+          "total": 16672,
+          "likes": 44,
           "comments": 0,
           "saved": 0,
-          "shares": 4
+          "shares": 5
         }
       },
       "by_slot": {
         "20:30": {
-          "n": 13,
-          "median": 252,
-          "total": 3349,
+          "n": 14,
+          "median": 252.5,
+          "total": 3887,
           "likes": 20,
           "comments": 0,
           "saved": 0,
-          "shares": 4
+          "shares": 5
         },
         "12:30": {
-          "n": 31,
-          "median": 266,
-          "total": 10944,
-          "likes": 22,
+          "n": 30,
+          "median": 269,
+          "total": 11207,
+          "likes": 21,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5068,6 +5100,16 @@
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
         },
         {
+          "key": "2026-12-20-1230-li1",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 752,
+          "likes": 1,
+          "shares": 0,
+          "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami"
+        },
+        {
           "key": "2026-11-30-1230-cz2",
           "kind": "reel",
           "lang": "pl",
@@ -5092,20 +5134,10 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 707,
+          "views": 708,
           "likes": 0,
           "shares": 0,
           "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie."
-        },
-        {
-          "key": "2026-12-02-1230-p06",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 695,
-          "likes": 1,
-          "shares": 0,
-          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
         }
       ],
       "bottom": [
@@ -5168,7 +5200,7 @@
         "reel": {
           "n": 50,
           "median": 82,
-          "total": 6035,
+          "total": 6099,
           "likes": 11,
           "comments": 0,
           "saved": 0,
@@ -5179,7 +5211,7 @@
         "pl": {
           "n": 50,
           "median": 82,
-          "total": 6035,
+          "total": 6099,
           "likes": 11,
           "comments": 0,
           "saved": 0,
@@ -5188,18 +5220,18 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 13,
-          "median": 160,
-          "total": 2265,
+          "n": 14,
+          "median": 159.5,
+          "total": 2340,
           "likes": 6,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 31,
-          "median": 74,
-          "total": 3133,
+          "n": 30,
+          "median": 75.5,
+          "total": 3122,
           "likes": 4,
           "comments": 0,
           "saved": 0,
@@ -5241,7 +5273,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 345,
+          "views": 349,
           "likes": 4,
           "shares": 0,
           "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
@@ -5279,16 +5311,6 @@
           "hook": "Cały dom na jednej liście: domownicy z własnymi preferencjami w WE.LIFE"
         },
         {
-          "key": "2026-11-18-1230-r31",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 2,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Paragon po zakupach: A do kosza czy B do szuflady? Napisz A albo B."
-        },
-        {
           "key": "2026-11-21-1830-r37",
           "kind": "reel",
           "lang": "pl",
@@ -5317,6 +5339,16 @@
           "likes": 0,
           "shares": 0,
           "hook": "Liczby na ekranie czy jedzenie bez liczenia? Napisz A albo B."
+        },
+        {
+          "key": "2026-11-26-1230-w2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 37,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15."
         }
       ]
     }
