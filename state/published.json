@@ -4221,10 +4221,11 @@
     "status": "published",
     "via": "zernio",
     "id": "6b290fb8a9cf040faeace72c",
-    "zernio_status": "publishing",
-    "permalink": null,
+    "zernio_status": "published",
+    "permalink": "https://www.tiktok.com/@welife.world/video/7721720383140793633",
     "published_at": "2026-12-21T11:37:34.524Z",
-    "updated_at": "2026-12-21T11:37:34.524Z"
+    "updated_at": "2026-12-21T11:46:51.301Z",
+    "zernio_entry_status": "published"
   },
   "2026-12-21-1230-lf1:youtube": {
     "attempts": 1,
