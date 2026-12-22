@@ -229,3 +229,19 @@ Właściciel 16.12: „Więcej przepisów”, „oraz z przepisami na nowy rok�
 Właściciel 16.12: „to między świętami odpalaj”. Sześć rolek wychodzi 27–31.12: wieczorem o 20:30, a 28.12 (wieczór zajęty przez LK3) i 29.12 dodatkowo o 17:30. Przepisy, które stały w tych wieczorach, przeszły na styczeń: P15 (zapiekanka makaronowa) z 27.12 na `queue/2027-01-01-2030-p15.json`, P14 (owsianka) z 30.12 na `queue/2027-01-02-2030-p14.json`. 25 i 26.12 zostają bez publikacji. P22 ma podkład „This Our Year! (Happy New Year!)”, więc stoi w Sylwestra.
 
 Strony przepisów sprawdzone 16.12: `/preview/<uuid>` przekierowuje na `/przepisy/<slug>-<id>`, odpowiedź 200. Podkłady Mixkit (Stock Music Free License, pobrane pojedynczo z `assets.mixkit.co`): 927 „This Our Year! (Happy New Year!)”, 983 „Cherry on Top”, 34 „Raising Me Higher”, 824 „Bob”, 1141 „Funky Triplets”, 823 „Be Happy 2”. Przepisów wigilijnych w katalogu WE.LIFE nie ma (strona `/lista-zakupow-na-wigilie` ma listę zakupów i plan trzech dni, ale bez przepisów), więc rolek-przepisów na Wigilię nie zrobiono.
+
+## 22.12: przepisy z szacowanym składem po korekcie kalorii (P28–P33, 4–14.01 o 20:30)
+
+Właściciel 21.12: „Rób rolki z kaloriami”. Sześć rolek w formacie P22–P27 wypełnia wolne wieczory stycznia. Liczby są
+te, które od 21.12 pokazuje aplikacja (korekta welife-app#1019); strony wszystkich przepisów sprawdzone na żywo 22.12.
+
+- **P32**, `queue/2027-01-04-2030-p32.json`: omlet ze szpinakiem i serem (12 minut, ok. 371 kcal; B 27,9 g, T 27,6 g, W 1,9 g).
+- **P28**, `queue/2027-01-06-2030-p28.json`: krewetki w maśle czosnkowym z cukinią (15 minut, ok. 402 kcal; B 40,2 g, T 23,7 g, W 8,8 g).
+- **P31**, `queue/2027-01-08-2030-p31.json`: spaghetti bolognese light (30 minut, ok. 686 kcal; B 46,7 g, T 18,5 g, W 80,9 g).
+- **P30**, `queue/2027-01-10-2030-p30.json`: frittata z boczkiem i brokułem (25 minut, ok. 694 kcal; B 37,7 g, T 56,7 g, W 9,7 g).
+- **P33**, `queue/2027-01-12-2030-p33.json`: stek z masłem czosnkowym (20 minut, ok. 763 kcal; B 43 g, T 64,4 g, W 3,8 g).
+- **P29**, `queue/2027-01-14-2030-p29.json`: łosoś pieczony z brokułami (25 minut, ok. 461 kcal; B 35,6 g, T 29,5 g, W 14 g).
+
+Podkłady Mixkit: P28 Midnight Funk (1147), P29 Gimme that Groove! (872), P30 Happy Home (801), P31 One More Dance (288),
+P32 Summer's Here (91), P33 What About Action? (474). Przy okazji poprawione rolki w kolejce, które podawały liczby sprzed
+korekty: P07 (23.12) 442 kcal zamiast 430 (nowy film), P16 40 g białka zamiast 42, P18 37,4 g zamiast 40.
