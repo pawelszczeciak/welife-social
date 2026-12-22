@@ -186,13 +186,13 @@ Właściciel 15.12: „Przygotuj rolki styczeń”. Pierwszy tydzień stycznia, 
 
 - **LN1-nowy-rok**, `queue/2027-01-01-1230-ln1.json`: „Nowy rok. Obiady z głowy” → plan na tydzień → „Zamień” → lista zakupów z planu (P1, P3, Z1).
 - **LZ8-budzet**, `queue/2027-01-03-1230-lz8.json`: limit budżetu i „Optymalizuj” (Z13): szacunek tylko z ofert partnerów z ostatnich 7 dni, „podpowiedź, a nie gwarancja”; bez kwot i nazw sklepów; „Oferty dnia” (Z10).
-- **P16**, `queue/2027-01-03-2030-p16.json`: schab w sosie śmietanowo-pieprzowym (25 minut, 42 g białka, potwierdzone kontrolą makro).
+- **P16**, `queue/2027-01-03-2030-p16.json`: schab w sosie śmietanowo-pieprzowym (25 minut, 40 g białka po korekcie z 21.12; wcześniej 42 g).
 - **LP3-lunch**, `queue/2027-01-04-1230-lp3.json`: eNzi „Zaproponuj obiad i dodaj go do planu.”, Ty zatwierdzasz, eNzi może się pomylić; zjedzone / pomiń (P2, P4).
 - **LS2-zapasy**, `queue/2027-01-05-1230-ls2.json`: Spiżarnia po Świętach, „Do zużycia szybko”, „Co zjeść z tego, co mam?” (D1–D4, Z4); bez przypomnień o terminach.
 - **P17**, `queue/2027-01-05-2030-p17.json`: krem z brokułów (25 minut, 4 składniki, bez liczb odżywczych).
 - **LR3-swieto**, `queue/2027-01-06-1230-lr3.json`: Trzech Króli, domownicy z dietą, alergenami, liczbą posiłków i wiekiem; jedne zakupy dla całego domu (D9). Bez „Udostępnij plan” (D12 nie ma na produkcji).
 - **LF2-forma**, `queue/2027-01-07-1230-lf2.json`: kalendarz treningów, kalorie i białko na dziś, waga na wykresie, „szacowany” wydatek energii; „wartości z przepisów to szacunki” (F2, F3, F5, F9).
-- **P18**, `queue/2027-01-07-2030-p18.json`: łosoś pieczony z masłem i szpinakiem (25 minut, 40 g białka, potwierdzone).
+- **P18**, `queue/2027-01-07-2030-p18.json`: łosoś pieczony z masłem i szpinakiem (25 minut, 37,4 g białka po korekcie z 21.12; wcześniej 40 g).
 
 Strony przepisów P16–P18 sprawdzone 15.12: `/preview/<uuid>` przekierowuje na `/przepisy/<slug>-<id>`, odpowiedź 200.
 
