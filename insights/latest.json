@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-22T03:29:04.326Z",
+  "collected_at": "2026-12-23T03:30:05.195Z",
   "instagram": {
     "followers": 4,
-    "media_count": 133,
+    "media_count": 135,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-22-2030-lk2",
+        "id": "18660726904061657",
+        "permalink": "https://www.instagram.com/reel/DhQ0goclhco/",
+        "published_at": "2026-12-22T19:37:45+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK2.mp4",
+        "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-22-1230-le2",
+        "id": "18140640764501469",
+        "permalink": "https://www.instagram.com/reel/DhP9jKaBFp4/",
+        "published_at": "2026-12-22T11:37:45+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LE2.mp4",
+        "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza",
+        "likes": 1,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-21-2030-p10",
         "id": "18041780153893956",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-09-1000-c3-en",
-        "id": "18229502233330719",
-        "permalink": "https://www.instagram.com/p/Dfg_MVQmCfq/",
-        "published_at": "2026-11-09T09:15:58+0000",
-        "kind": "image",
-        "type": "image",
-        "lang": "en",
-        "slot": "10:00",
-        "media": "C3-en.jpg",
-        "hook": "What did you last save from the bin? Tell us in the comments.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-09-0830-c3",
-        "id": "18398308738164299",
-        "permalink": "https://www.instagram.com/p/Dfg0BycjpYt/",
-        "published_at": "2026-11-09T07:38:19+0000",
-        "kind": "image",
-        "type": "image",
-        "lang": "pl",
-        "slot": "08:30",
-        "media": "C3.jpg",
-        "hook": "Co ostatnio udało się uratować przed koszem? Napisz w komentarzu.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-22-2030-lk2",
+        "id": "1246447197847287",
+        "published_at": "2026-12-22T19:37:54+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK2.mp4",
+        "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-22-1230-le2",
+        "id": "1142032562203254",
+        "published_at": "2026-12-22T11:37:54+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LE2.mp4",
+        "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-21-2030-p10",
         "id": "3724601344371191",
@@ -3028,6 +3060,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-22-2030-lk2",
+        "id": "6b2b084c4d52551fc163aac6",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7722214990559710503?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-22T19:38:03.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK2.mp4",
+        "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
+        "views": 473,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-22-1230-le2",
+        "id": "6b2a9717b600e83998f90c92",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7722091285942766887?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-22T11:38:07.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LE2.mp4",
+        "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza",
+        "views": 738,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-21-2030-p10",
         "id": "6b299da1b308ed25f33364df",
         "permalink": "https://www.tiktok.com/@welife.world/video/7721843806949231911?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3038,7 +3102,7 @@
         "slot": "20:30",
         "media": "P10.mp4",
         "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki",
-        "views": 734,
+        "views": 738,
         "likes": 5,
         "comments": 0,
         "shares": 0
@@ -3230,7 +3294,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 252,
+        "views": 253,
         "likes": 6,
         "comments": 0,
         "shares": 3
@@ -3794,38 +3858,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-20-1230-r35",
-        "id": "6b005ef0ffd2581d18c17c88",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7710216929021037857?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-20T11:39:16.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R35.mp4",
-        "hook": "Co najczęściej wygrywa z Twoim planem obiadu? Napisz w komentarzu.",
-        "views": 261,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-19-1830-r33",
-        "id": "6aff633770d75b9dda3eec67",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7709939063909928224?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-19T17:40:59.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R33.mp4",
-        "hook": "Jesz przed treningiem czy po? Napisz PRZED albo PO.",
-        "views": 244,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3833,6 +3865,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-22-2030-lk2",
+        "id": "6b2af9fcac7cd4ea2716ca04",
+        "permalink": "https://www.youtube.com/watch?v=0CthaotGemI",
+        "published_at": "2026-12-22T19:38:32.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK2.mp4",
+        "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
+        "views": 106,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-22-1230-le2",
+        "id": "6b2a88b20640e70a279003fa",
+        "permalink": "https://www.youtube.com/watch?v=tvxzsp9bLZY",
+        "published_at": "2026-12-22T11:38:35.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LE2.mp4",
+        "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza",
+        "views": 77,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-21-2030-p10",
         "id": "6b29a967c8ef10bc5a48e79b",
@@ -3844,7 +3908,7 @@
         "slot": "20:30",
         "media": "P10.mp4",
         "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki",
-        "views": 426,
+        "views": 595,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3908,7 +3972,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 184,
+        "views": 183,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3940,7 +4004,7 @@
         "slot": "20:30",
         "media": "LG2.mp4",
         "hook": "Gotujecie w kilka osób? Jadłospis na tydzień i lista zakupów dla całej grupy",
-        "views": 39,
+        "views": 40,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3972,7 +4036,7 @@
         "slot": "20:30",
         "media": "P11.mp4",
         "hook": "Placki z cukinii: 25 minut, 4 składniki",
-        "views": 263,
+        "views": 264,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4004,7 +4068,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 201,
+        "views": 211,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4036,7 +4100,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 220,
+        "views": 221,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4132,7 +4196,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 356,
+        "views": 360,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -4404,7 +4468,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 205,
+        "views": 207,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4420,7 +4484,7 @@
         "slot": "12:30",
         "media": "CZ1.mp4",
         "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie.",
-        "views": 520,
+        "views": 521,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4600,38 +4664,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-20-1230-r35",
-        "id": "6b005eeafdc8ce3a9b38a772",
-        "permalink": "https://www.youtube.com/watch?v=OKWfewi2mN0",
-        "published_at": "2026-11-20T11:39:52.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R35.mp4",
-        "hook": "Co najczęściej wygrywa z Twoim planem obiadu? Napisz w komentarzu.",
-        "views": 66,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-19-1830-r33",
-        "id": "6aff631d295b44271bb7a6c3",
-        "permalink": "https://www.youtube.com/watch?v=M6Kfl8LvP5s",
-        "published_at": "2026-11-19T17:41:30.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R33.mp4",
-        "hook": "Jesz przed treningiem czy po? Napisz PRZED albo PO.",
-        "views": 97,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4641,10 +4673,10 @@
       "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 78,
+          "n": 80,
           "median": 0,
-          "total": 18,
-          "likes": 18,
+          "total": 19,
+          "likes": 19,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4659,7 +4691,7 @@
           "shares": 0
         },
         "image": {
-          "n": 13,
+          "n": 11,
           "median": 0,
           "total": 1,
           "likes": 1,
@@ -4670,17 +4702,17 @@
       },
       "by_lang": {
         "pl": {
-          "n": 89,
+          "n": 90,
           "median": 0,
-          "total": 21,
-          "likes": 21,
+          "total": 22,
+          "likes": 22,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 6,
-          "median": 0.5,
+          "n": 5,
+          "median": 1,
           "total": 3,
           "likes": 3,
           "comments": 0,
@@ -4690,7 +4722,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 15,
+          "n": 16,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4699,10 +4731,10 @@
           "shares": 0
         },
         "12:30": {
-          "n": 42,
+          "n": 43,
           "median": 0,
-          "total": 12,
-          "likes": 12,
+          "total": 13,
+          "likes": 13,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4717,7 +4749,7 @@
           "shares": 0
         },
         "08:30": {
-          "n": 13,
+          "n": 12,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4762,8 +4794,8 @@
           "shares": 0
         },
         "10:00": {
-          "n": 2,
-          "median": 0.5,
+          "n": 1,
+          "median": 1,
           "total": 1,
           "likes": 1,
           "comments": 0,
@@ -4817,7 +4849,7 @@
           "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
         },
         {
-          "key": "2026-12-21-1230-lf1",
+          "key": "2026-12-22-1230-le2",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
@@ -4825,32 +4857,10 @@
           "saved": null,
           "shares": null,
           "avg_watch_s": null,
-          "hook": "Nie musisz liczyć kalorii: w WE.LIFE wybierasz, ile liczb widzisz"
+          "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza"
         }
       ],
       "bottom": [
-        {
-          "key": "2026-11-09-0830-c3",
-          "kind": "image",
-          "lang": "pl",
-          "slot": "08:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Co ostatnio udało się uratować przed koszem? Napisz w komentarzu."
-        },
-        {
-          "key": "2026-11-09-1000-c3-en",
-          "kind": "image",
-          "lang": "en",
-          "slot": "10:00",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "What did you last save from the bin? Tell us in the comments."
-        },
         {
           "key": "2026-11-09-1230-r8",
           "kind": "reel",
@@ -4883,15 +4893,37 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Ile różnych diet jest w Twoim domu? Napisz liczbę w komentarzu."
+        },
+        {
+          "key": "2026-11-10-1830-r19",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "18:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Co masz teraz w lodówce? Napisz 3 rzeczy w komentarzu."
+        },
+        {
+          "key": "2026-11-10-2100-r19-en",
+          "kind": "reel",
+          "lang": "en",
+          "slot": "21:00",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "What's in your fridge right now? Comment 3 things."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 65,
+      "posts": 67,
       "by_kind": {
         "reel": {
-          "n": 65,
+          "n": 67,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4902,7 +4934,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 63,
+          "n": 65,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4913,7 +4945,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 15,
+          "n": 16,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4922,7 +4954,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 36,
+          "n": 37,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -5072,9 +5104,9 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 267,
-          "total": 17771,
-          "likes": 51,
+          "median": 269,
+          "total": 18482,
+          "likes": 52,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5083,9 +5115,9 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 267,
-          "total": 17771,
-          "likes": 51,
+          "median": 269,
+          "total": 18482,
+          "likes": 52,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5093,9 +5125,9 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 15,
-          "median": 253,
-          "total": 4769,
+          "n": 16,
+          "median": 256,
+          "total": 5247,
           "likes": 26,
           "comments": 0,
           "saved": 0,
@@ -5103,18 +5135,18 @@
         },
         "12:30": {
           "n": 30,
-          "median": 269,
-          "total": 11689,
-          "likes": 23,
+          "median": 271.5,
+          "total": 12166,
+          "likes": 25,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 5,
-          "median": 268,
-          "total": 1313,
-          "likes": 2,
+          "n": 4,
+          "median": 270.5,
+          "total": 1069,
+          "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5152,24 +5184,24 @@
           "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku."
         },
         {
+          "key": "2026-12-22-1230-le2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 738,
+          "likes": 2,
+          "shares": 0,
+          "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza"
+        },
+        {
           "key": "2026-12-21-2030-p10",
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 734,
+          "views": 738,
           "likes": 5,
           "shares": 0,
           "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki"
-        },
-        {
-          "key": "2026-11-29-1230-p05",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 723,
-          "likes": 2,
-          "shares": 0,
-          "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
         }
       ],
       "bottom": [
@@ -5232,7 +5264,7 @@
         "reel": {
           "n": 50,
           "median": 84.5,
-          "total": 6500,
+          "total": 6708,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5243,7 +5275,7 @@
         "pl": {
           "n": 50,
           "median": 84.5,
-          "total": 6500,
+          "total": 6708,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5252,9 +5284,9 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 15,
-          "median": 160,
-          "total": 2772,
+          "n": 16,
+          "median": 159.5,
+          "total": 3063,
           "likes": 7,
           "comments": 0,
           "saved": 0,
@@ -5262,17 +5294,17 @@
         },
         "12:30": {
           "n": 30,
-          "median": 75.5,
-          "total": 3126,
+          "median": 77,
+          "total": 3140,
           "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 5,
-          "median": 77,
-          "total": 602,
+          "n": 4,
+          "median": 63,
+          "total": 505,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -5281,24 +5313,34 @@
       },
       "top": [
         {
+          "key": "2026-12-21-2030-p10",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 595,
+          "likes": 1,
+          "shares": 0,
+          "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki"
+        },
+        {
           "key": "2026-11-28-1230-cz1",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 520,
+          "views": 521,
           "likes": 0,
           "shares": 0,
           "hook": "Kto robi barszcz? W każdej rodzinnej grupie to pytanie pada 3 razy i dalej nikt nie wie."
         },
         {
-          "key": "2026-12-21-2030-p10",
+          "key": "2026-12-12-2030-p12",
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 426,
-          "likes": 1,
+          "views": 360,
+          "likes": 4,
           "shares": 0,
-          "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki"
+          "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
         },
         {
           "key": "2026-11-22-1830-r40",
@@ -5309,16 +5351,6 @@
           "likes": 1,
           "shares": 0,
           "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B."
-        },
-        {
-          "key": "2026-12-12-2030-p12",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "20:30",
-          "views": 356,
-          "likes": 4,
-          "shares": 0,
-          "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
         },
         {
           "key": "2026-12-07-2030-le1",
@@ -5377,7 +5409,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 39,
+          "views": 40,
           "likes": 0,
           "shares": 0,
           "hook": "Gotujecie w kilka osób? Jadłospis na tydzień i lista zakupów dla całej grupy"
