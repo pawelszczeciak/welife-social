@@ -4385,6 +4385,11 @@
     "published_at": "2026-12-23T11:38:48.687Z",
     "updated_at": "2026-12-23T11:37:08.977Z"
   },
+  "2026-12-23-1230-lz4:pinterest": {
+    "attempts": 0,
+    "status": "skipped_stale",
+    "updated_at": "2026-12-24T11:36:22.580Z"
+  },
   "2026-12-23-1230-lz4:tiktok": {
     "attempts": 1,
     "status": "published",
@@ -4441,5 +4446,40 @@
     "permalink": "https://www.youtube.com/watch?v=ETXJ4t9jfXo",
     "published_at": "2026-12-23T19:37:40.987Z",
     "updated_at": "2026-12-23T19:37:40.987Z"
+  },
+  "2026-12-24-1230-lw1:facebook": {
+    "attempts": 1,
+    "status": "published",
+    "id": "2845579399292119",
+    "published_at": "2026-12-24T11:37:12.031Z",
+    "updated_at": "2026-12-24T11:36:22.580Z"
+  },
+  "2026-12-24-1230-lw1:instagram": {
+    "attempts": 1,
+    "status": "published",
+    "id": "18139856902796685",
+    "permalink": "https://www.instagram.com/reel/DhVHEb2zmW2/",
+    "published_at": "2026-12-24T11:37:06.019Z",
+    "updated_at": "2026-12-24T11:36:22.580Z"
+  },
+  "2026-12-24-1230-lw1:tiktok": {
+    "attempts": 1,
+    "status": "published",
+    "via": "zernio",
+    "id": "6b2d03e8c61c1bf23bc83107",
+    "zernio_status": "publishing",
+    "permalink": null,
+    "published_at": "2026-12-24T11:36:22.580Z",
+    "updated_at": "2026-12-24T11:36:22.580Z"
+  },
+  "2026-12-24-1230-lw1:youtube": {
+    "attempts": 1,
+    "status": "published",
+    "via": "zernio",
+    "id": "6b2d03ed6db7725be095cb9b",
+    "zernio_status": "published",
+    "permalink": "https://www.youtube.com/watch?v=OXqW6Ocnkrg",
+    "published_at": "2026-12-24T11:36:22.580Z",
+    "updated_at": "2026-12-24T11:36:22.580Z"
   }
 }
