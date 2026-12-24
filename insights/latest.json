@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-23T03:30:05.195Z",
+  "collected_at": "2026-12-24T03:29:11.028Z",
   "instagram": {
     "followers": 4,
-    "media_count": 135,
+    "media_count": 137,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-23-2030-p07",
+        "id": "18125803057985377",
+        "permalink": "https://www.instagram.com/reel/DhTZW0TBpPM/",
+        "published_at": "2026-12-23T19:38:36+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P07.mp4",
+        "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-23-1230-lz4",
+        "id": "18459452386127522",
+        "permalink": "https://www.instagram.com/reel/DhSiW_HAzm3/",
+        "published_at": "2026-12-23T11:38:40+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ4.mp4",
+        "hook": "Ostatnie zakupy przed Świętami: lista z planu i limit budżetu w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-22-2030-lk2",
         "id": "18660726904061657",
@@ -1941,46 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-09-1500-r8-en",
-        "id": "18101002256642438",
-        "permalink": "https://www.instagram.com/reel/DfhhKKcHD-a/",
-        "published_at": "2026-11-09T14:13:02+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R8-en.mp4",
-        "hook": "Do you know what you spend on food each week, or guess? Comment KNOW or GUESS.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-09-1230-r8",
-        "id": "18078323513571293",
-        "permalink": "https://www.instagram.com/reel/DfhPjTACLuM/",
-        "published_at": "2026-11-09T11:39:04+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R8.mp4",
-        "hook": "Wiesz, ile wydajesz tygodniowo na jedzenie, czy zgadujesz? Napisz WIEM albo ZGADUJĘ.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-23-2030-p07",
+        "id": "2623377071474753",
+        "published_at": "2026-12-23T19:38:46+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P07.mp4",
+        "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-23-1230-lz4",
+        "id": "1835624894358483",
+        "published_at": "2026-12-23T11:38:49+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ4.mp4",
+        "hook": "Ostatnie zakupy przed Świętami: lista z planu i limit budżetu w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-22-2030-lk2",
         "id": "1246447197847287",
@@ -3060,6 +3092,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-23-2030-p07",
+        "id": "6b2c437bafb193cd08ebab27",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7722586322065427745?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-23T19:38:55.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P07.mp4",
+        "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
+        "views": 255,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-23-1230-lz4",
+        "id": "6b2bd2cc862f35be78db3116",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7722462724554247463?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-23T11:38:59.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ4.mp4",
+        "hook": "Ostatnie zakupy przed Świętami: lista z planu i limit budżetu w WE.LIFE",
+        "views": 251,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-22-2030-lk2",
         "id": "6b2b084c4d52551fc163aac6",
         "permalink": "https://www.tiktok.com/@welife.world/video/7722214990559710503?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3070,8 +3134,8 @@
         "slot": "20:30",
         "media": "LK2.mp4",
         "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
-        "views": 473,
-        "likes": 0,
+        "views": 751,
+        "likes": 1,
         "comments": 0,
         "shares": 0
       },
@@ -3086,7 +3150,7 @@
         "slot": "12:30",
         "media": "LE2.mp4",
         "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza",
-        "views": 738,
+        "views": 740,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3342,7 +3406,7 @@
         "slot": "12:30",
         "media": "LA2.mp4",
         "hook": "Trening w domu? Sprzęt z Allegro i plan treningów w jednym miejscu",
-        "views": 249,
+        "views": 250,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3826,38 +3890,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-21-1230-r38",
-        "id": "6b01a1b0b455b44c25c2880b",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7710587903117774113?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-21T11:38:49.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R38.mp4",
-        "hook": "Na którym kroku przepisu zwykle się gubisz? Napisz w komentarzu.",
-        "views": 280,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-20-1830-r34",
-        "id": "6b0094854db2cb2aa3372f1f",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7710309569192299809?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-20T17:38:37.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R34.mp4",
-        "hook": "Która to dziś Twoja szklanka wody? Napisz numer w komentarzu.",
-        "views": 268,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3865,6 +3897,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-23-2030-p07",
+        "id": "6b2c4b0245d03ce091cac056",
+        "permalink": "https://www.youtube.com/watch?v=ETXJ4t9jfXo",
+        "published_at": "2026-12-23T19:39:25.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P07.mp4",
+        "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
+        "views": 174,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-23-1230-lz4",
+        "id": "6b2bdafd9c5a3c703e8960bc",
+        "permalink": "https://www.youtube.com/watch?v=HgkeH4XS4io",
+        "published_at": "2026-12-23T11:39:23.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LZ4.mp4",
+        "hook": "Ostatnie zakupy przed Świętami: lista z planu i limit budżetu w WE.LIFE",
+        "views": 46,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-22-2030-lk2",
         "id": "6b2af9fcac7cd4ea2716ca04",
@@ -3876,7 +3940,7 @@
         "slot": "20:30",
         "media": "LK2.mp4",
         "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
-        "views": 106,
+        "views": 102,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3908,7 +3972,7 @@
         "slot": "20:30",
         "media": "P10.mp4",
         "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki",
-        "views": 595,
+        "views": 662,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3972,7 +4036,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 183,
+        "views": 187,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4068,7 +4132,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 211,
+        "views": 213,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4100,7 +4164,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 221,
+        "views": 222,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4500,7 +4564,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 206,
+        "views": 207,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4632,38 +4696,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-21-1230-r38",
-        "id": "6b01a19574664e9d9a6ff42a",
-        "permalink": "https://www.youtube.com/watch?v=lT0QlWQZXDI",
-        "published_at": "2026-11-21T11:39:22.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R38.mp4",
-        "hook": "Na którym kroku przepisu zwykle się gubisz? Napisz w komentarzu.",
-        "views": 102,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-20-1830-r34",
-        "id": "6b00947cf4f2fcb25e5b7d45",
-        "permalink": "https://www.youtube.com/watch?v=LFuRphzk3VA",
-        "published_at": "2026-11-20T17:39:23.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R34.mp4",
-        "hook": "Która to dziś Twoja szklanka wody? Napisz numer w komentarzu.",
-        "views": 49,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4675,8 +4707,8 @@
         "reel": {
           "n": 80,
           "median": 0,
-          "total": 19,
-          "likes": 19,
+          "total": 18,
+          "likes": 18,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4702,7 +4734,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 90,
+          "n": 91,
           "median": 0,
           "total": 22,
           "likes": 22,
@@ -4711,10 +4743,10 @@
           "shares": 0
         },
         "en": {
-          "n": 5,
-          "median": 1,
-          "total": 3,
-          "likes": 3,
+          "n": 4,
+          "median": 0.5,
+          "total": 2,
+          "likes": 2,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4722,7 +4754,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 16,
+          "n": 17,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -4776,10 +4808,10 @@
           "shares": 0
         },
         "15:00": {
-          "n": 4,
+          "n": 3,
           "median": 1,
-          "total": 3,
-          "likes": 3,
+          "total": 2,
+          "likes": 2,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4862,17 +4894,6 @@
       ],
       "bottom": [
         {
-          "key": "2026-11-09-1230-r8",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Wiesz, ile wydajesz tygodniowo na jedzenie, czy zgadujesz? Napisz WIEM albo ZGADUJĘ."
-        },
-        {
           "key": "2026-11-09-2100-r18-en",
           "kind": "reel",
           "lang": "en",
@@ -4915,15 +4936,23 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "What's in your fridge right now? Comment 3 things."
+        },
+        {
+          "key": null,
+          "kind": "reel",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 67,
+      "posts": 69,
       "by_kind": {
         "reel": {
-          "n": 67,
+          "n": 69,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4934,7 +4963,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 65,
+          "n": 67,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4945,7 +4974,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 16,
+          "n": 17,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -4954,7 +4983,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 37,
+          "n": 38,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -5104,9 +5133,9 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 269,
-          "total": 18482,
-          "likes": 52,
+          "median": 267.5,
+          "total": 18721,
+          "likes": 53,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5115,9 +5144,9 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 269,
-          "total": 18482,
-          "likes": 52,
+          "median": 267.5,
+          "total": 18721,
+          "likes": 53,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5125,28 +5154,28 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 16,
-          "median": 256,
-          "total": 5247,
-          "likes": 26,
+          "n": 17,
+          "median": 255,
+          "total": 5780,
+          "likes": 28,
           "comments": 0,
           "saved": 0,
           "shares": 5
         },
         "12:30": {
           "n": 30,
-          "median": 271.5,
-          "total": 12166,
+          "median": 269,
+          "total": 12140,
           "likes": 25,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 4,
-          "median": 270.5,
-          "total": 1069,
-          "likes": 1,
+          "n": 3,
+          "median": 273,
+          "total": 801,
+          "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5174,6 +5203,16 @@
           "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami"
         },
         {
+          "key": "2026-12-22-2030-lk2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 751,
+          "likes": 1,
+          "shares": 0,
+          "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE"
+        },
+        {
           "key": "2026-11-30-1230-cz2",
           "kind": "reel",
           "lang": "pl",
@@ -5188,20 +5227,10 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 738,
+          "views": 740,
           "likes": 2,
           "shares": 0,
           "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza"
-        },
-        {
-          "key": "2026-12-21-2030-p10",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "20:30",
-          "views": 738,
-          "likes": 5,
-          "shares": 0,
-          "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki"
         }
       ],
       "bottom": [
@@ -5264,7 +5293,7 @@
         "reel": {
           "n": 50,
           "median": 84.5,
-          "total": 6708,
+          "total": 6848,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5275,7 +5304,7 @@
         "pl": {
           "n": 50,
           "median": 84.5,
-          "total": 6708,
+          "total": 6848,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5284,9 +5313,9 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 16,
-          "median": 159.5,
-          "total": 3063,
+          "n": 17,
+          "median": 160,
+          "total": 3307,
           "likes": 7,
           "comments": 0,
           "saved": 0,
@@ -5294,17 +5323,17 @@
         },
         "12:30": {
           "n": 30,
-          "median": 77,
-          "total": 3140,
+          "median": 75.5,
+          "total": 3085,
           "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "18:30": {
-          "n": 4,
-          "median": 63,
-          "total": 505,
+          "n": 3,
+          "median": 77,
+          "total": 456,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -5317,7 +5346,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 595,
+          "views": 662,
           "likes": 1,
           "shares": 0,
           "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki"
