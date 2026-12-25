@@ -1,12 +1,32 @@
 {
-  "collected_at": "2026-12-24T03:29:11.028Z",
+  "collected_at": "2026-12-25T03:30:06.855Z",
   "instagram": {
     "followers": 4,
-    "media_count": 137,
+    "media_count": 138,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-24-1230-lw1",
+        "id": "18139856902796685",
+        "permalink": "https://www.instagram.com/reel/DhVHEb2zmW2/",
+        "published_at": "2026-12-24T11:36:57+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW1.mp4",
+        "hook": "Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-23-2030-p07",
         "id": "18125803057985377",
@@ -218,7 +238,7 @@
         "slot": "20:30",
         "media": "LG2.mp4",
         "hook": "Gotujecie w kilka osób? Jadłospis na tydzień i lista zakupów dla całej grupy",
-        "likes": 0,
+        "likes": 1,
         "comments": 0,
         "reach": null,
         "views": null,
@@ -1961,26 +1981,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-09-1830-r18",
-        "id": "18127482784686885",
-        "permalink": "https://www.instagram.com/reel/Dfh4fkDEWKZ/",
-        "published_at": "2026-11-09T17:36:57+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R18.mp4",
-        "hook": "Ile obiadów planujesz naraz: 1 dzień, 3–4 dni czy cały tydzień? Napisz w komentarzu.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1991,22 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-24-1230-lw1",
+        "id": "2845579399292119",
+        "published_at": "2026-12-24T11:37:06+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW1.mp4",
+        "hook": "Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-23-2030-p07",
         "id": "2623377071474753",
@@ -3088,9 +3104,25 @@
     ]
   },
   "tiktok": {
-    "followers": 5,
+    "followers": 6,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-24-1230-lw1",
+        "id": "6b2d06e80bf79377256454d7",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7722833292197743911?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-24T11:37:16.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW1.mp4",
+        "hook": "Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE",
+        "views": 248,
+        "likes": 2,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-23-2030-p07",
         "id": "6b2c437bafb193cd08ebab27",
@@ -3102,7 +3134,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 255,
+        "views": 256,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3134,8 +3166,8 @@
         "slot": "20:30",
         "media": "LK2.mp4",
         "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
-        "views": 751,
-        "likes": 1,
+        "views": 753,
+        "likes": 2,
         "comments": 0,
         "shares": 0
       },
@@ -3182,8 +3214,8 @@
         "slot": "12:30",
         "media": "LF1.mp4",
         "hook": "Nie musisz liczyć kalorii: w WE.LIFE wybierasz, ile liczb widzisz",
-        "views": 720,
-        "likes": 3,
+        "views": 721,
+        "likes": 4,
         "comments": 0,
         "shares": 0
       },
@@ -3198,7 +3230,7 @@
         "slot": "20:30",
         "media": "LZ7.mp4",
         "hook": "Kto dziś idzie do sklepu? „Wyślij listę” w WE.LIFE",
-        "views": 684,
+        "views": 685,
         "likes": 1,
         "comments": 0,
         "shares": 1
@@ -3326,7 +3358,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 253,
+        "views": 254,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3874,22 +3906,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-21-1830-r37",
-        "id": "6b01d7eee63e11f54d4e4c3a",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7710680462720519457?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-21T17:37:57.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R37.mp4",
-        "hook": "Ile aplikacji masz do jedzenia i zakupów? Napisz liczbę w komentarzu.",
-        "views": 288,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3897,6 +3913,22 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-24-1230-lw1",
+        "id": "6b2d2b92d326e2ff0d7d9a6a",
+        "permalink": "https://www.youtube.com/watch?v=OXqW6Ocnkrg",
+        "published_at": "2026-12-24T11:37:42.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW1.mp4",
+        "hook": "Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE",
+        "views": 70,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-23-2030-p07",
         "id": "6b2c4b0245d03ce091cac056",
@@ -3908,7 +3940,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 174,
+        "views": 201,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3972,7 +4004,7 @@
         "slot": "20:30",
         "media": "P10.mp4",
         "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki",
-        "views": 662,
+        "views": 663,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4084,7 +4116,7 @@
         "slot": "12:30",
         "media": "LS1.mp4",
         "hook": "Co jest w lodówce? Spiżarnia w WE.LIFE pokazuje to w telefonie",
-        "views": 65,
+        "views": 67,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4132,7 +4164,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 213,
+        "views": 217,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4164,7 +4196,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 222,
+        "views": 224,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4260,7 +4292,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 360,
+        "views": 362,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -4532,7 +4564,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 207,
+        "views": 208,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4612,7 +4644,7 @@
         "slot": "12:30",
         "media": "P01.mp4",
         "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 253,
+        "views": 254,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4680,22 +4712,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-21-1830-r37",
-        "id": "6b01d7d8dd235f40a1f05d37",
-        "permalink": "https://www.youtube.com/watch?v=80mS4XgpX6I",
-        "published_at": "2026-11-21T17:38:28.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R37.mp4",
-        "hook": "Ile aplikacji masz do jedzenia i zakupów? Napisz liczbę w komentarzu.",
-        "views": 20,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4753,17 +4769,8 @@
         }
       },
       "by_slot": {
-        "20:30": {
-          "n": 17,
-          "median": 0,
-          "total": 3,
-          "likes": 3,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
         "12:30": {
-          "n": 43,
+          "n": 44,
           "median": 0,
           "total": 13,
           "likes": 13,
@@ -4771,11 +4778,20 @@
           "saved": 0,
           "shares": 0
         },
-        "18:30": {
-          "n": 14,
+        "20:30": {
+          "n": 17,
           "median": 0,
-          "total": 2,
-          "likes": 2,
+          "total": 4,
+          "likes": 4,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
+        "18:30": {
+          "n": 13,
+          "median": 0,
+          "total": 1,
+          "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4949,10 +4965,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 69,
+      "posts": 70,
       "by_kind": {
         "reel": {
-          "n": 69,
+          "n": 70,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4963,7 +4979,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 67,
+          "n": 68,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4973,19 +4989,19 @@
         }
       },
       "by_slot": {
-        "20:30": {
-          "n": 17,
+        "12:30": {
+          "n": 39,
           "median": 0,
-          "total": 1,
+          "total": 2,
           "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
-        "12:30": {
-          "n": 38,
+        "20:30": {
+          "n": 17,
           "median": 0,
-          "total": 2,
+          "total": 1,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -5133,9 +5149,9 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 267.5,
-          "total": 18721,
-          "likes": 53,
+          "median": 266,
+          "total": 18687,
+          "likes": 57,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5144,37 +5160,37 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 267.5,
-          "total": 18721,
-          "likes": 53,
+          "median": 266,
+          "total": 18687,
+          "likes": 57,
           "comments": 0,
           "saved": 0,
           "shares": 5
         }
       },
       "by_slot": {
-        "20:30": {
-          "n": 17,
-          "median": 255,
-          "total": 5780,
-          "likes": 28,
-          "comments": 0,
-          "saved": 0,
-          "shares": 5
-        },
         "12:30": {
-          "n": 30,
+          "n": 31,
           "median": 269,
-          "total": 12140,
-          "likes": 25,
+          "total": 12389,
+          "likes": 28,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
+        "20:30": {
+          "n": 17,
+          "median": 256,
+          "total": 5785,
+          "likes": 29,
+          "comments": 0,
+          "saved": 0,
+          "shares": 5
+        },
         "18:30": {
-          "n": 3,
-          "median": 273,
-          "total": 801,
+          "n": 2,
+          "median": 256.5,
+          "total": 513,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -5207,8 +5223,8 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 751,
-          "likes": 1,
+          "views": 753,
+          "likes": 2,
           "shares": 0,
           "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE"
         },
@@ -5293,7 +5309,7 @@
         "reel": {
           "n": 50,
           "median": 84.5,
-          "total": 6848,
+          "total": 6938,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5304,7 +5320,7 @@
         "pl": {
           "n": 50,
           "median": 84.5,
-          "total": 6848,
+          "total": 6938,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5312,28 +5328,28 @@
         }
       },
       "by_slot": {
-        "20:30": {
-          "n": 17,
-          "median": 160,
-          "total": 3307,
-          "likes": 7,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
         "12:30": {
-          "n": 30,
-          "median": 75.5,
-          "total": 3085,
+          "n": 31,
+          "median": 74,
+          "total": 3159,
           "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
+        "20:30": {
+          "n": 17,
+          "median": 160,
+          "total": 3343,
+          "likes": 7,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "18:30": {
-          "n": 3,
-          "median": 77,
-          "total": 456,
+          "n": 2,
+          "median": 218,
+          "total": 436,
           "likes": 1,
           "comments": 0,
           "saved": 0,
@@ -5346,7 +5362,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 662,
+          "views": 663,
           "likes": 1,
           "shares": 0,
           "hook": "Jajecznica na maśle z pieczywem: 8 minut, 3 składniki"
@@ -5366,7 +5382,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 360,
+          "views": 362,
           "likes": 4,
           "shares": 0,
           "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
@@ -5404,16 +5420,6 @@
           "hook": "Cały dom na jednej liście: domownicy z własnymi preferencjami w WE.LIFE"
         },
         {
-          "key": "2026-11-21-1830-r37",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 20,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Ile aplikacji masz do jedzenia i zakupów? Napisz liczbę w komentarzu."
-        },
-        {
           "key": "2026-12-15-1230-lo1",
           "kind": "reel",
           "lang": "pl",
@@ -5442,6 +5448,16 @@
           "likes": 0,
           "shares": 0,
           "hook": "Gotujecie w kilka osób? Jadłospis na tydzień i lista zakupów dla całej grupy"
+        },
+        {
+          "key": "2026-12-02-1230-p06",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 42,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
         }
       ]
     }
