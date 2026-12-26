@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-25T03:30:06.855Z",
+  "collected_at": "2026-12-26T03:28:34.746Z",
   "instagram": {
     "followers": 4,
     "media_count": 138,
@@ -3134,7 +3134,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 256,
+        "views": 257,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3262,7 +3262,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 259,
+        "views": 260,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3374,7 +3374,7 @@
         "slot": "12:30",
         "media": "LR1.mp4",
         "hook": "Cały dom na jednej liście: domownicy z własnymi preferencjami w WE.LIFE",
-        "views": 250,
+        "views": 251,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3940,7 +3940,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 201,
+        "views": 213,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4196,7 +4196,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 224,
+        "views": 225,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -5150,7 +5150,7 @@
         "reel": {
           "n": 50,
           "median": 266,
-          "total": 18687,
+          "total": 18690,
           "likes": 57,
           "comments": 0,
           "saved": 0,
@@ -5161,7 +5161,7 @@
         "pl": {
           "n": 50,
           "median": 266,
-          "total": 18687,
+          "total": 18690,
           "likes": 57,
           "comments": 0,
           "saved": 0,
@@ -5172,7 +5172,7 @@
         "12:30": {
           "n": 31,
           "median": 269,
-          "total": 12389,
+          "total": 12390,
           "likes": 28,
           "comments": 0,
           "saved": 0,
@@ -5180,8 +5180,8 @@
         },
         "20:30": {
           "n": 17,
-          "median": 256,
-          "total": 5785,
+          "median": 257,
+          "total": 5787,
           "likes": 29,
           "comments": 0,
           "saved": 0,
@@ -5309,7 +5309,7 @@
         "reel": {
           "n": 50,
           "median": 84.5,
-          "total": 6938,
+          "total": 6951,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5320,7 +5320,7 @@
         "pl": {
           "n": 50,
           "median": 84.5,
-          "total": 6938,
+          "total": 6951,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5340,7 +5340,7 @@
         "20:30": {
           "n": 17,
           "median": 160,
-          "total": 3343,
+          "total": 3356,
           "likes": 7,
           "comments": 0,
           "saved": 0,
