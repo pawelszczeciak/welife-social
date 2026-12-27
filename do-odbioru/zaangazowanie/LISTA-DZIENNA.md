@@ -1,4 +1,4 @@
-# Dzienna lista: gdzie komentować i co napisać (21–27.12.2026)
+# Dzienna lista: gdzie komentować i co napisać (28.12.2026–3.01.2027)
 
 Kwadrans dziennie z Twojego konta @welife.world, ręcznie. Nic tu nie publikuje się samo.
 
@@ -16,102 +16,151 @@ Liczby w komentarzach pochodzą z przepisów WE.LIFE, więc da się ich bronić.
 
 ---
 
-## Poniedziałek 21.12: jajecznica
+## Poniedziałek 28.12: resztki po świętach
 
-Twoja rolka o 12:30: „Nie musisz liczyć kalorii: w WE.LIFE wybierasz, ile liczb widzisz” (Na żywo, tryby). O 20:30: jajecznica na maśle z pieczywem (przepis).
+Twoje rolki: o 12:30 „Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE” (Na żywo, Spiżarnia), o 17:30 makaron z brokułami i czosnkiem (przepis z szacowanym składem), o 20:30 „Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE” (Na żywo, eNzi).
 
-**Gdzie szukać:** Instagram: `jajecznica`, `#śniadanie` · TikTok: `jajecznica na maśle` · YouTube Shorts: `jajecznica przepis` · sezon: Instagram `śniadanie przed świętami`, TikTok `szybkie śniadanie`
+**Gdzie szukać:** Instagram: `resztki po świętach`, `#zerowaste` · TikTok: `co zrobić z resztek po świętach` · YouTube Shorts: `makaron z brokułami` · gotowanie: Instagram `szybki obiad`, TikTok `obiad w 20 minut`
 
-**Pod jajecznicą (dane):**
-> Na jedną porcję wystarczą 3 jajka i 10 g masła. Mieszane na średnim ogniu ścinają się w 3–4 minuty i zostają kremowe.
+**Pod makaronem z brokułami (dane):**
+> Na jedną porcję wystarczy 80 g makaronu, 150 g brokułu, 2 ząbki czosnku i 10 ml oliwy. Brokuł wrzucasz do garnka po 4 minutach gotowania makaronu, więc całość jest gotowa w 20 minut.
 
-**Pod szybkim śniadaniem (brakujący przypadek):**
-> Pieczywo warto wrzucić do opiekania od razu po wlaniu jajek na patelnię. Wtedy oba kończą się w tej samej chwili i nic nie stygnie.
-
-**Pytanie:**
-> Zdejmujecie z ognia, kiedy jeszcze lekko płynna, czy dopiero kiedy całkiem ścięta?
-
-**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta, czy musi liczyć kalorie: „Nie musisz. W trybie „Na co dzień” widzisz prosty plan dnia i bilans dnia, a kalorie, makro i trening pokazuje tryb „Fit i forma”. Tryb wybierasz sam.”
-- Ktoś pyta o cenę: „Wszystko za darmo, bez abonamentu i bez dodatkowych opłat.”
-
----
-
-## Wtorek 22.12: bieganie zimą
-
-Twoja rolka o 12:30: „Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza (Na żywo, eNzi, trening). O 20:30: „Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE” (Na żywo, Moja Książka).
-
-**Gdzie szukać:** Instagram: `bieganie zimą`, `#bieganie` · TikTok: `trening przed świętami` · YouTube Shorts: `bieganie w zimie` · przepisy rodzinne: Instagram `przepis babci`, TikTok `przepis z zeszytu`
-
-**Pod bieganiem zimą (brakujący przypadek):**
-> Zimą najtrudniejsze jest wyjście z domu, nie sam bieg. Pomaga, kiedy dzień wcześniej trening jest już wpisany w kalendarz z konkretną godziną.
-
-**Pod przepisem z zeszytu (brakujący przypadek):**
-> Takie przepisy warto przepisać albo choć sfotografować, póki kartka jest czytelna. Najczęściej giną właśnie te, które wszyscy znają „na pamięć”.
+**Pod resztkami po świętach (brakujący przypadek):**
+> Z resztek najłatwiej coś ugotować, kiedy od razu spiszesz, co zostało i gdzie stoi. Inaczej połowa przypomina się dopiero przy sprzątaniu lodówki.
 
 **Pytanie:**
-> Biegacie w święta, czy to jedyne dni przerwy w roku?
+> Co u Was zostaje po świętach najdłużej: ciasto, sałatki czy pieczywo?
 
 **Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta, czy eNzi sam zmienia plan: „Nie. eNzi proponuje, a Ty zatwierdzasz każdą zmianę. To asystent AI i może się mylić, dlatego nic nie dzieje się bez Twojej zgody.”
-- Ktoś pyta, czy można mówić do eNzi: „Do eNzi piszesz, obsługi głosem nie ma.”
-- Ktoś pyta o przepis ze zdjęcia: „AI przygotowuje szkic ze składnikami i krokami. Sprawdzasz go i poprawiasz przed zapisem, a przepis widzisz tylko Ty, dopóki sam go nie udostępnisz.”
+- Ktoś pyta, czy Spiżarnia sama wie, co jest w domu: „Nie, produkty dodajesz sam albo trafiają tam z listy po „Zakończ zakupy”. Potem Spiżarnia pokazuje najpierw to, co trzeba zużyć.”
+- Ktoś pyta, czy eNzi sam zapisuje przepisy: „Nie. eNzi przygotowuje szkic w „Mojej Książce”, a zapisuje się dopiero po Twoim potwierdzeniu.”
+- Ktoś pyta, czy ilustracja to zdjęcie dania: „Nie, to ilustracja wygenerowana przez AI i tak jest oznaczona. Widzisz ją tylko Ty.”
 
 ---
 
-## Środa 23.12: ostatnie zakupy przed świętami
+## Wtorek 29.12: ruch od stycznia
 
-Twoja rolka o 12:30: „Ostatnie zakupy przed Świętami: lista z planu i limit budżetu w WE.LIFE” (Na żywo, zakupy). O 20:30: dorsz z masłem czosnkowym (przepis).
+Twoje rolki: o 12:30 „Od stycznia więcej ruchu? Treningi w kalendarzu WE.LIFE” (Na żywo, trening), o 17:30 jajecznica z pomidorami i szczypiorkiem, o 20:30 udka z kurczaka pieczone z sałatką (obie z szacowanym składem).
 
-**Gdzie szukać:** Instagram: `zakupy na święta`, `#listazakupów` · TikTok: `ostatnie zakupy przed świętami` · YouTube Shorts: `dorsz przepis` · ryba: Instagram `dorsz`, TikTok `ryba na obiad`
+**Gdzie szukać:** Instagram: `postanowienia noworoczne`, `#treningwdomu` · TikTok: `trening od stycznia` · YouTube Shorts: `pieczone udka z kurczaka` · śniadanie: Instagram `jajecznica`, TikTok `szybkie śniadanie`
 
-**Pod dorszem (dane):**
-> Na porcję wystarczy 200 g fileta: około 3 minut smażenia z każdej strony, a pod koniec 20 g masła z ząbkiem czosnku do polewania.
+**Pod pieczonymi udkami (dane):**
+> 250 g udek natartych łyżką oliwy i papryką, 40 minut w 200°C, aż skórka będzie chrupiąca. Do tego sałata, ogórek i pomidorki koktajlowe skropione resztą oliwy.
 
-**Pod zakupami przed świętami (brakujący przypadek):**
-> Przed samymi świętami najwięcej czasu zjada stanie przy półce i przypominanie sobie, czego brakuje. Lista spisana w domu przy otwartej lodówce skraca to bardziej niż szybszy sklep.
+**Pod postanowieniami o ruchu (brakujący przypadek):**
+> Przy noworocznym planie treningów najczęściej brakuje drugiego tygodnia. Łatwiej, kiedy sesje są wpisane w kalendarz na konkretne dni, a nie tylko „trzy razy w tygodniu”.
+
+**Pytanie (pod jajecznicą):**
+> Do jajecznicy z pomidorem dodajecie pomidora na początku, żeby zmiękł, czy na końcu?
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, czy aplikacja liczy spalone kalorie: „Przy treningu widzisz szacowany wydatek energii. To szacunek, nie pomiar.”
+- Ktoś pyta o gotowe treningi: „Są szablony, z których układasz sesje w kalendarzu, a wykonane odhaczasz.”
+
+---
+
+## Środa 30.12: zakupy na Sylwestra
+
+Twoje rolki: o 12:30 „Sylwester u Was? Jedna lista zakupów na imprezę w WE.LIFE” (Na żywo, zakupy), o 20:30 kurczak w sosie z mascarpone i pieczarkami (przepis z szacowanym składem).
+
+**Gdzie szukać:** Instagram: `sylwester w domu`, `#listazakupów` · TikTok: `zakupy na sylwestra` · YouTube Shorts: `kurczak w sosie z pieczarkami`
+
+**Pod kurczakiem z mascarpone (dane):**
+> Na porcję: 180 g fileta, 100 g pieczarek, 60 g mascarpone i 50 ml bulionu. Mascarpone daje gęsty sos bez zagęszczania mąką, całość zajmuje około 30 minut.
+
+**Pod zakupami na Sylwestra (brakujący przypadek):**
+> Przy imprezie w domu najwięcej kłopotu robią rzeczy spoza jedzenia: lód, serwetki, jednorazowe kubki. Warto dopisać je do tej samej listy, zanim ktoś wyjdzie do sklepu.
 
 **Pytanie:**
-> Ostatnie zakupy robicie 23. czy zostawiacie coś na Wigilię rano?
+> Robicie na Sylwestra ciepłe danie czy tylko przekąski na zimno?
 
 **Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta, czy w WE.LIFE się kupuje: „Nie. Z listy przechodzisz do oferty sklepu partnera, a zamówienie i płatność są w sklepie.”
-- Ktoś pyta o limit budżetu: „Wpisujesz limit, a „Optymalizuj” wycenia koszyk z listy na podstawie ofert sklepów partnerskich. To szacunek dla pozycji, które mają ofertę.”
+- Ktoś pyta, czy na liście da się dopisać rzeczy spoza przepisów: „Tak, obok składników z planu dopisujesz wszystko, czego potrzebujesz.”
+- Ktoś pyta, co się dzieje po zakupach: „Odhaczasz kupione produkty, a po „Zakończ zakupy” trafiają do Spiżarni.”
 
 ---
 
-## Czwartek 24.12: Wigilia
+## Czwartek 31.12: ostatni dzień roku
 
-Twoja rolka o 12:30: „Dziś stół, nie lista. Spokojnych Świąt od WE.LIFE” (życzenia).
+Twoje rolki: o 12:30 „Nowy rok, jedna aplikacja: zakupy, dom, treningi i eNzi w WE.LIFE” (Na żywo, przegląd), o 20:30 serek wiejski z rzodkiewką (przepis z szacowanym składem).
 
-Dziś bez rundy komentarzy u innych. Jeśli ktoś złoży życzenia pod rolką, odpowiedz krótko: „Dziękujemy i nawzajem, spokojnych Świąt!”
+**Gdzie szukać:** Instagram: `lekka kolacja`, `#serekwiejski` · TikTok: `kolacja w 5 minut` · YouTube Shorts: `serek wiejski z rzodkiewką`
 
----
+**Pod serkiem wiejskim (dane):**
+> 150 g serka wiejskiego, 50 g rzodkiewki i 5 g szczypiorku, gotowe w 5 minut. Wychodzi szacunkowo ok. 160 kcal i 16 g białka na porcję.
 
-## Piątek 25.12 i sobota 26.12: przerwa
-
-Nie ma rolek i nie ma rundy komentarzy. Najwyżej odpowiedzi pod komentarzami, jeśli się pojawią.
-
----
-
-## Niedziela 27.12: po świętach
-
-Twoja rolka o 12:30: „Nie masz ochoty na to danie? „Zamień” w planie WE.LIFE” (Na żywo, plan). O 20:30: sałatka grecka z kurczakiem (przepis z szacowanym składem).
-
-**Gdzie szukać:** Instagram: `po świętach`, `#lekkiobiad` · TikTok: `co zjeść po świętach` · YouTube Shorts: `sałatka grecka z kurczakiem` · plan: Instagram `jadłospis na tydzień`, TikTok `plan posiłków`
-
-**Pod sałatką grecką (dane):**
-> Na jedną porcję: 120 g fileta z kurczaka gotowanego 15 minut, ogórek, pomidor, 40 g fety i 20 g oliwek. Wychodzi szacunkowo ok. 420 kcal.
-
-**Pod jedzeniem po świętach (brakujący przypadek):**
-> Po świętach najtrudniej wrócić do planu, bo w lodówce są resztki. Łatwiej, kiedy w planie na pierwsze dni jest po jednym prostym daniu, a nie cały tydzień od razu.
+**Pod lekką kolacją (brakujący przypadek):**
+> Przed sylwestrową nocą lekka kolacja bez gotowania ma sens: rzodkiewkę i szczypiorek można pokroić rano i trzymać w lodówce.
 
 **Pytanie:**
-> Wracacie po świętach od razu do zwykłego jedzenia, czy najpierw dojadacie wszystko z lodówki?
+> Rzodkiewka do serka w kostkę czy w plasterki?
 
 **Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
-- Ktoś pyta, czy trzeba układać plan od nowa: „Nie. „Zamień” podmienia jeden posiłek na inny, a reszta planu zostaje.”
-- Ktoś pyta, skąd kalorie w sałatce: „To szacunek na porcję z wartości składników. Zależy od produktów, których użyjesz.”
+- Ktoś pyta, czy to wszystko jest płatne: „Wszystko jest za darmo, bez abonamentu i bez dodatkowych opłat.”
+- Ktoś pyta, co robi eNzi: „eNzi zmienia plan, listę i treningi w rozmowie, ale każdą zmianę zatwierdzasz Ty. Piszesz, nie mówisz.”
+
+---
+
+## Piątek 1.01: plan na nowy rok
+
+Twoje rolki: o 12:30 „Nowy rok, obiady z głowy: plan posiłków na cały tydzień w WE.LIFE” (Na żywo, plan), o 20:30 zapiekanka makaronowa z warzywami (przepis).
+
+**Gdzie szukać:** Instagram: `plan posiłków`, `#jadłospis` · TikTok: `jadłospis na tydzień` · YouTube Shorts: `zapiekanka makaronowa`
+
+**Pod zapiekanką (dane):**
+> 80 g makaronu, cebula i cukinia duszone 8–10 minut w 200 g passaty, na wierzch 40 g sera. Pięć składników i 35 minut.
+
+**Pod planem posiłków (brakujący przypadek):**
+> Plan na tydzień rozsypuje się zwykle w środę, kiedy jedno danie nie pasuje. Łatwiej, kiedy da się podmienić jeden posiłek, a reszta tygodnia zostaje.
+
+**Pytanie:**
+> Planujecie obiady na cały tydzień, czy decydujecie codziennie rano?
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, czy lista zakupów robi się sama: „Tak, układa się z planu i pomija to, co masz już w Spiżarni.”
+- Ktoś pyta, co jeśli danie nie pasuje: „Podmieniasz je przyciskiem „Zamień” i nie układasz planu od nowa.”
+
+---
+
+## Sobota 2.01: ruch po świętach
+
+Twoje rolki: o 12:30 „Po Świętach czas na ruch: treningi, woda i bilans dnia w WE.LIFE” (Na żywo, Fit), o 20:30 owsianka na mleku z jabłkiem i cynamonem (przepis).
+
+**Gdzie szukać:** Instagram: `owsianka`, `#zdrowesniadanie` · TikTok: `owsianka z jabłkiem` · YouTube Shorts: `owsianka na mleku` · ruch: Instagram `trening w domu`, TikTok `bieganie zimą`
+
+**Pod owsianką (dane):**
+> 60 g płatków na 250 ml mleka, 5–7 minut na małym ogniu, a jabłko z cynamonem na koniec. Cztery składniki i 8 minut.
+
+**Pod treningiem po przerwie (brakujący przypadek):**
+> Po świętach łatwiej wrócić krótszą sesją niż tą sprzed przerwy. Pierwszy tydzień to raczej odbudowa nawyku niż wynik.
+
+**Pytanie:**
+> Wracacie do treningów od razu 2 stycznia, czy dopiero po Trzech Królach?
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, czy aplikacja mierzy spalone kalorie: „Nie mierzy. Przy treningu pokazuje szacowany wydatek energii.”
+- Ktoś pyta o wodę: „Szklanki wody dopisujesz na bieżąco, także w rozmowie z eNzi.”
+
+---
+
+## Niedziela 3.01: zakupy z limitem
+
+Twoje rolki: o 12:30 „Styczeń z limitem: budżet na zakupy sprawdzasz w WE.LIFE, zanim wyjdziesz do sklepu” (Na żywo, zakupy), o 20:30 schab w sosie śmietanowo-pieprzowym (przepis).
+
+**Gdzie szukać:** Instagram: `budżet domowy`, `#oszczędzanie` · TikTok: `zakupy z listą` · YouTube Shorts: `schab w sosie śmietanowym`
+
+**Pod schabem (dane):**
+> 180 g schabu w plastrach na 15 g masła klarowanego, potem 80 ml śmietany 30% z łyżeczką zgniecionego pieprzu. Całość zajmuje 25 minut, w porcji 40 g białka.
+
+**Pod budżetem na zakupy (brakujący przypadek):**
+> Limit na zakupy działa najlepiej, kiedy sprawdzasz go przed wyjściem z domu, a nie przy kasie. Przy kasie da się już tylko odłożyć coś z koszyka.
+
+**Pytanie:**
+> Ustalacie z góry limit na tygodniowe zakupy, czy patrzycie dopiero na paragon?
+
+**Pod Twoimi rolkami w pierwszej godzinie (odpowiedzi):**
+- Ktoś pyta, czy „Optymalizuj” wycenia całą listę: „Szacuje pozycje, które mają aktualną ofertę sklepu partnerskiego, więc to podpowiedź przed zakupami, a nie gwarancja.”
+- Ktoś pyta, gdzie się płaci: „Zamawiasz i płacisz w sklepie partnera. Z listy przechodzisz do jego oferty.”
 
 ---
 
@@ -119,10 +168,10 @@ Twoja rolka o 12:30: „Nie masz ochoty na to danie? „Zamień” w planie WE.L
 
 | Dzień | Konta, pod którymi był komentarz | Odpowiedzi pod Twoimi rolkami |
 |---|---|---|
-| 21.12 | | |
-| 22.12 | | |
-| 23.12 | | |
-| 24.12 | | |
-| 25.12 | | |
-| 26.12 | | |
-| 27.12 | | |
+| 28.12 | | |
+| 29.12 | | |
+| 30.12 | | |
+| 31.12 | | |
+| 1.01 | | |
+| 2.01 | | |
+| 3.01 | | |
