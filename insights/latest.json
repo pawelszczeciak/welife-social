@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-26T03:28:34.746Z",
+  "collected_at": "2026-12-27T03:30:33.399Z",
   "instagram": {
     "followers": 4,
     "media_count": 138,
@@ -3134,7 +3134,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 257,
+        "views": 258,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3940,7 +3940,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 213,
+        "views": 216,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4068,7 +4068,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 187,
+        "views": 188,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4164,7 +4164,7 @@
         "slot": "20:30",
         "media": "LW3.mp4",
         "hook": "Wigilia na 12 osób? Lista zakupów na 7 potraw przelicza się sama",
-        "views": 217,
+        "views": 220,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4596,7 +4596,7 @@
         "slot": "12:30",
         "media": "P03.mp4",
         "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka",
-        "views": 207,
+        "views": 208,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -5150,7 +5150,7 @@
         "reel": {
           "n": 50,
           "median": 266,
-          "total": 18690,
+          "total": 18691,
           "likes": 57,
           "comments": 0,
           "saved": 0,
@@ -5161,7 +5161,7 @@
         "pl": {
           "n": 50,
           "median": 266,
-          "total": 18690,
+          "total": 18691,
           "likes": 57,
           "comments": 0,
           "saved": 0,
@@ -5180,8 +5180,8 @@
         },
         "20:30": {
           "n": 17,
-          "median": 257,
-          "total": 5787,
+          "median": 258,
+          "total": 5788,
           "likes": 29,
           "comments": 0,
           "saved": 0,
@@ -5309,7 +5309,7 @@
         "reel": {
           "n": 50,
           "median": 84.5,
-          "total": 6951,
+          "total": 6959,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5320,7 +5320,7 @@
         "pl": {
           "n": 50,
           "median": 84.5,
-          "total": 6951,
+          "total": 6959,
           "likes": 12,
           "comments": 0,
           "saved": 0,
@@ -5331,7 +5331,7 @@
         "12:30": {
           "n": 31,
           "median": 74,
-          "total": 3159,
+          "total": 3160,
           "likes": 4,
           "comments": 0,
           "saved": 0,
@@ -5340,7 +5340,7 @@
         "20:30": {
           "n": 17,
           "median": 160,
-          "total": 3356,
+          "total": 3363,
           "likes": 7,
           "comments": 0,
           "saved": 0,
