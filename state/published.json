@@ -4513,10 +4513,11 @@
     "status": "published",
     "via": "zernio",
     "id": "6b30f870b7d5654df344f5c5",
-    "zernio_status": "publishing",
-    "permalink": null,
+    "zernio_status": "published",
+    "permalink": "https://www.tiktok.com/@welife.world/video/7723946562686143783",
     "published_at": "2026-12-27T11:36:13.889Z",
-    "updated_at": "2026-12-27T11:36:13.889Z"
+    "updated_at": "2026-12-27T11:44:55.426Z",
+    "zernio_entry_status": "published"
   },
   "2026-12-27-1230-lp2:youtube": {
     "attempts": 1,
