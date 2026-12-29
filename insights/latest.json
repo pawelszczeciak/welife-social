@@ -1,12 +1,112 @@
 {
-  "collected_at": "2026-12-27T03:30:33.399Z",
+  "collected_at": "2026-12-29T11:21:28.523Z",
   "instagram": {
     "followers": 4,
-    "media_count": 138,
+    "media_count": 143,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-28-2030-lk3",
+        "id": "18097721789211983",
+        "permalink": "https://www.instagram.com/reel/DhgRLKVRJ4y/",
+        "published_at": "2026-12-28T19:37:03+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK3.mp4",
+        "hook": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE",
+        "likes": 1,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-28-1730-p26",
+        "id": "18086594246446355",
+        "permalink": "https://www.instagram.com/reel/Dhf8o3yBms7/",
+        "published_at": "2026-12-28T16:37:33+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "17:30",
+        "media": "P26.mp4",
+        "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-28-1230-lw2",
+        "id": "18136329757816999",
+        "permalink": "https://www.instagram.com/reel/DhfaahiSNLg/",
+        "published_at": "2026-12-28T11:38:44+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW2.mp4",
+        "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-27-2030-p24",
+        "id": "18022879589986237",
+        "permalink": "https://www.instagram.com/reel/DheBm52BNJc/",
+        "published_at": "2026-12-27T22:43:16+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P24.mp4",
+        "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-27-1230-lp2",
+        "id": "18008670789008755",
+        "permalink": "https://www.instagram.com/reel/Dhc1b-bhTlZ/",
+        "published_at": "2026-12-27T11:37:07+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP2.mp4",
+        "hook": "Nie masz ochoty na to danie? „Zamień” w planie WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-24-1230-lw1",
         "id": "18139856902796685",
@@ -1886,101 +1986,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": null,
-        "id": "18145478602526111",
-        "permalink": "https://www.instagram.com/p/DfkQSaIl_5B/",
-        "published_at": "2026-11-10T15:43:02+0000",
-        "kind": "carousel",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-10-1500-r9-en",
-        "id": "18108919061230555",
-        "permalink": "https://www.instagram.com/reel/DfkFz77ipEy/",
-        "published_at": "2026-11-10T14:11:50+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "15:00",
-        "media": "R9-en.mp4",
-        "hook": "How many different diets are there in your home? Comment the number.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-10-1230-r9",
-        "id": "17998324560019233",
-        "permalink": "https://www.instagram.com/reel/Dfj0PEkEhQs/",
-        "published_at": "2026-11-10T11:38:12+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R9.mp4",
-        "hook": "Ile różnych diet jest w Twoim domu? Napisz liczbę w komentarzu.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-10-1000-k4-en",
-        "id": "17954535237334135",
-        "permalink": "https://www.instagram.com/p/DfjkACFHedz/",
-        "published_at": "2026-11-10T09:15:59+0000",
-        "kind": "carousel",
-        "type": "carousel",
-        "lang": "en",
-        "slot": "10:00",
-        "media": "K4-en-01.jpg",
-        "hook": "Save this post for Sunday.",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-09-2100-r18-en",
-        "id": "17980604514155380",
-        "permalink": "https://www.instagram.com/reel/DfiKOOagloc/",
-        "published_at": "2026-11-09T20:11:57+0000",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "en",
-        "slot": "21:00",
-        "media": "R18-en.mp4",
-        "hook": "How many dinners do you plan at once: 1 day, 3–4 days or the whole week? Tell us in the comments.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1991,6 +1996,86 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-28-2030-lk3",
+        "id": "1501500671315414",
+        "published_at": "2026-12-28T19:37:11+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK3.mp4",
+        "hook": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-28-1730-p26",
+        "id": "1615459323938808",
+        "published_at": "2026-12-28T16:37:42+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "17:30",
+        "media": "P26.mp4",
+        "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-28-1230-lw2",
+        "id": "1729432648901893",
+        "published_at": "2026-12-28T11:38:53+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW2.mp4",
+        "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-27-2030-p24",
+        "id": "1512114737553366",
+        "published_at": "2026-12-27T22:43:26+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P24.mp4",
+        "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-27-1230-lp2",
+        "id": "1217308794312762",
+        "published_at": "2026-12-27T11:37:16+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP2.mp4",
+        "hook": "Nie masz ochoty na to danie? „Zamień” w planie WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-24-1230-lw1",
         "id": "2845579399292119",
@@ -3104,9 +3189,89 @@
     ]
   },
   "tiktok": {
-    "followers": 6,
+    "followers": 7,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-28-2030-lk3",
+        "id": "6b32bc1b3f1d8a7d3af9b13b",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7724441442453572897?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-28T19:37:20.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK3.mp4",
+        "hook": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE",
+        "views": 745,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-28-1730-p26",
+        "id": "6b32bc1b3f1d8a7d3af9b13a",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7724395128458202407?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-28T16:37:51.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "17:30",
+        "media": "P26.mp4",
+        "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal",
+        "views": 759,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-28-1230-lw2",
+        "id": "6b324b862c3817ea5de46706",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7724318083342503207?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-28T11:39:03.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW2.mp4",
+        "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE",
+        "views": 771,
+        "likes": 5,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-27-2030-p24",
+        "id": "6b319cb6fea0e4b3ff55d44d",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7724118278687182113?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-27T22:43:38.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P24.mp4",
+        "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal",
+        "views": 785,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-27-1230-lp2",
+        "id": "6b30f9c635105bf44755844c",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7723946562686143783?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-27T11:37:23.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP2.mp4",
+        "hook": "Nie masz ochoty na to danie? „Zamień” w planie WE.LIFE",
+        "views": 772,
+        "likes": 4,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-24-1230-lw1",
         "id": "6b2d06e80bf79377256454d7",
@@ -3166,7 +3331,7 @@
         "slot": "20:30",
         "media": "LK2.mp4",
         "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
-        "views": 753,
+        "views": 754,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3230,7 +3395,7 @@
         "slot": "20:30",
         "media": "LZ7.mp4",
         "hook": "Kto dziś idzie do sklepu? „Wyślij listę” w WE.LIFE",
-        "views": 685,
+        "views": 686,
         "likes": 1,
         "comments": 0,
         "shares": 1
@@ -3390,7 +3555,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 253,
+        "views": 254,
         "likes": 6,
         "comments": 0,
         "shares": 3
@@ -3826,86 +3991,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-24-1230-p01",
-        "id": "6b058726c2665e716e61a151",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7711701193801698599?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-24T11:39:03.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "P01.mp4",
-        "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 248,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-23-1830-r42",
-        "id": "6b04842e16b77b0c6ac5fd04",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7711422424423599393?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-23T17:37:13.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R42.mp4",
-        "hook": "O co zapytałbyś eNzi o 18:00? Napisz w komentarzu.",
-        "views": 240,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-23-1230-r41",
-        "id": "6b044d35c128393374a14126",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7711330219994418465?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-23T11:39:25.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R41.mp4",
-        "hook": "Który krok po zakupach zwykle pomijasz: 1, 2 czy 3? Napisz numer.",
-        "views": 247,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-22-1830-r40",
-        "id": "6b033b7ca6fd62358a4ea2c0",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7711051426155203872?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-22T17:37:30.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R40.mp4",
-        "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B.",
-        "views": 273,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-22-1230-r39",
-        "id": "6b030484819862283b32bce4",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7710958566479301920?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-22T11:37:16.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R39.mp4",
-        "hook": "Planujesz obiady w niedzielę czy w biegu? Napisz NIEDZIELA albo BIEG.",
-        "views": 274,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3913,6 +3998,86 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-28-2030-lk3",
+        "id": "6b33630b9a960fd812a9c536",
+        "permalink": "https://www.youtube.com/watch?v=bo9pvWIGp58",
+        "published_at": "2026-12-28T19:37:52.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "LK3.mp4",
+        "hook": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE",
+        "views": 81,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-28-1730-p26",
+        "id": "6b33630b9a960fd812a9c537",
+        "permalink": "https://www.youtube.com/watch?v=WCLDwXNwd78",
+        "published_at": "2026-12-28T16:38:22.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "17:30",
+        "media": "P26.mp4",
+        "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal",
+        "views": 97,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-28-1230-lw2",
+        "id": "6b32643ca71cad213215aa18",
+        "permalink": "https://www.youtube.com/watch?v=tBBDnxAVndY",
+        "published_at": "2026-12-28T11:39:33.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LW2.mp4",
+        "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE",
+        "views": 103,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-27-2030-p24",
+        "id": "6b31b760fa20b9c1f47d9a63",
+        "permalink": "https://www.youtube.com/watch?v=f18ycOtSi8A",
+        "published_at": "2026-12-27T22:44:15.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P24.mp4",
+        "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal",
+        "views": 147,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-27-1230-lp2",
+        "id": "6b312e0cf6e32859a605fa83",
+        "permalink": "https://www.youtube.com/watch?v=S1OoxJJCi-c",
+        "published_at": "2026-12-27T11:37:52.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LP2.mp4",
+        "hook": "Nie masz ochoty na to danie? „Zamień” w planie WE.LIFE",
+        "views": 60,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-24-1230-lw1",
         "id": "6b2d2b92d326e2ff0d7d9a6a",
@@ -3940,7 +4105,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 216,
+        "views": 220,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -3988,7 +4153,7 @@
         "slot": "12:30",
         "media": "LE2.mp4",
         "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza",
-        "views": 77,
+        "views": 78,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4068,7 +4233,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 188,
+        "views": 192,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4196,7 +4361,7 @@
         "slot": "20:30",
         "media": "P13.mp4",
         "hook": "Makaron z tuńczykiem i kukurydzą: 15 minut, 4 składniki",
-        "views": 225,
+        "views": 231,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4292,7 +4457,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 362,
+        "views": 367,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -4468,7 +4633,7 @@
         "slot": "12:30",
         "media": "P04.mp4",
         "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
-        "views": 78,
+        "views": 81,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4532,7 +4697,7 @@
         "slot": "12:30",
         "media": "P06.mp4",
         "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki",
-        "views": 42,
+        "views": 43,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4564,7 +4729,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 208,
+        "views": 209,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4632,86 +4797,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-24-1230-p01",
-        "id": "6b0598d84605c85f9d3c318c",
-        "permalink": "https://www.youtube.com/watch?v=TS1XS56T0TU",
-        "published_at": "2026-11-24T11:39:39.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "P01.mp4",
-        "hook": "Kurczak w sosie śmietanowym z pieczarkami: 25 minut, 44 g białka",
-        "views": 254,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-23-1830-r42",
-        "id": "6b048700097dec85299e6492",
-        "permalink": "https://www.youtube.com/watch?v=Qa6hRfxiP0w",
-        "published_at": "2026-11-23T17:37:56.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R42.mp4",
-        "hook": "O co zapytałbyś eNzi o 18:00? Napisz w komentarzu.",
-        "views": 77,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-23-1230-r41",
-        "id": "6b044d969cb4920cf9a132e4",
-        "permalink": "https://www.youtube.com/watch?v=WOr4J1whxcY",
-        "published_at": "2026-11-23T11:40:04.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R41.mp4",
-        "hook": "Który krok po zakupach zwykle pomijasz: 1, 2 czy 3? Napisz numer.",
-        "views": 65,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-22-1830-r40",
-        "id": "6b033bea2ea810381075adc7",
-        "permalink": "https://www.youtube.com/watch?v=OeEKP0M2YJ0",
-        "published_at": "2026-11-22T17:38:00.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "18:30",
-        "media": "R40.mp4",
-        "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B.",
-        "views": 359,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-22-1230-r39",
-        "id": "6b0304a8819862283b32bf98",
-        "permalink": "https://www.youtube.com/watch?v=NXSRAk5bzhk",
-        "published_at": "2026-11-22T11:37:50.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "R39.mp4",
-        "hook": "Planujesz obiady w niedzielę czy w biegu? Napisz NIEDZIELA albo BIEG.",
-        "views": 47,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4721,7 +4806,7 @@
       "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 80,
+          "n": 82,
           "median": 0,
           "total": 18,
           "likes": 18,
@@ -4730,10 +4815,10 @@
           "shares": 0
         },
         "carousel": {
-          "n": 9,
+          "n": 7,
           "median": 1,
-          "total": 8,
-          "likes": 8,
+          "total": 6,
+          "likes": 6,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4750,39 +4835,48 @@
       },
       "by_lang": {
         "pl": {
-          "n": 91,
+          "n": 95,
           "median": 0,
-          "total": 22,
-          "likes": 22,
+          "total": 23,
+          "likes": 23,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "en": {
-          "n": 4,
-          "median": 0.5,
-          "total": 2,
-          "likes": 2,
+          "n": 1,
+          "median": 0,
+          "total": 0,
+          "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
         }
       },
       "by_slot": {
-        "12:30": {
-          "n": 44,
+        "20:30": {
+          "n": 19,
           "median": 0,
-          "total": 13,
-          "likes": 13,
+          "total": 5,
+          "likes": 5,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
-        "20:30": {
-          "n": 17,
+        "17:30": {
+          "n": 1,
           "median": 0,
-          "total": 4,
-          "likes": 4,
+          "total": 0,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
+        "12:30": {
+          "n": 45,
+          "median": 0,
+          "total": 13,
+          "likes": 13,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4824,28 +4918,19 @@
           "shares": 0
         },
         "15:00": {
-          "n": 3,
-          "median": 1,
-          "total": 2,
-          "likes": 2,
+          "n": 2,
+          "median": 0.5,
+          "total": 1,
+          "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "21:00": {
-          "n": 2,
+          "n": 1,
           "median": 0,
           "total": 0,
           "likes": 0,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "10:00": {
-          "n": 1,
-          "median": 1,
-          "total": 1,
-          "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4897,40 +4982,18 @@
           "hook": "Omlet z serem i szynką: 12 minut, 7 składników"
         },
         {
-          "key": "2026-12-22-1230-le2",
+          "key": "2026-12-28-2030-lk3",
           "kind": "reel",
           "lang": "pl",
-          "slot": "12:30",
+          "slot": "20:30",
           "likes": 1,
           "saved": null,
           "shares": null,
           "avg_watch_s": null,
-          "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza"
+          "hook": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE"
         }
       ],
       "bottom": [
-        {
-          "key": "2026-11-09-2100-r18-en",
-          "kind": "reel",
-          "lang": "en",
-          "slot": "21:00",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "How many dinners do you plan at once: 1 day, 3–4 days or the whole week? Tell us in the comments."
-        },
-        {
-          "key": "2026-11-10-1230-r9",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Ile różnych diet jest w Twoim domu? Napisz liczbę w komentarzu."
-        },
         {
           "key": "2026-11-10-1830-r19",
           "kind": "reel",
@@ -4960,15 +5023,34 @@
           "saved": null,
           "shares": null,
           "avg_watch_s": null
+        },
+        {
+          "key": "2026-11-12-0830-c4",
+          "kind": "image",
+          "lang": "pl",
+          "slot": "08:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Planujesz budżet na jedzenie czy liczysz przy kasie? Napisz A albo B."
+        },
+        {
+          "key": null,
+          "kind": "reel",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 70,
+      "posts": 75,
       "by_kind": {
         "reel": {
-          "n": 70,
+          "n": 75,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -4979,7 +5061,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 68,
+          "n": 73,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -4989,19 +5071,28 @@
         }
       },
       "by_slot": {
-        "12:30": {
-          "n": 39,
+        "20:30": {
+          "n": 19,
           "median": 0,
-          "total": 2,
+          "total": 1,
           "likes": 0,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
-        "20:30": {
-          "n": 17,
+        "17:30": {
+          "n": 1,
           "median": 0,
-          "total": 1,
+          "total": 0,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
+        "12:30": {
+          "n": 41,
+          "median": 0,
+          "total": 2,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -5149,9 +5240,9 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 266,
-          "total": 18691,
-          "likes": 57,
+          "median": 269,
+          "total": 21244,
+          "likes": 70,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5160,38 +5251,38 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 266,
-          "total": 18691,
-          "likes": 57,
+          "median": 269,
+          "total": 21244,
+          "likes": 70,
           "comments": 0,
           "saved": 0,
           "shares": 5
         }
       },
       "by_slot": {
-        "12:30": {
-          "n": 31,
-          "median": 269,
-          "total": 12390,
-          "likes": 28,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
         "20:30": {
-          "n": 17,
-          "median": 258,
-          "total": 5788,
-          "likes": 29,
+          "n": 19,
+          "median": 260,
+          "total": 7321,
+          "likes": 33,
           "comments": 0,
           "saved": 0,
           "shares": 5
         },
-        "18:30": {
-          "n": 2,
-          "median": 256.5,
-          "total": 513,
-          "likes": 0,
+        "17:30": {
+          "n": 1,
+          "median": 759,
+          "total": 759,
+          "likes": 1,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
+        "12:30": {
+          "n": 30,
+          "median": 272.5,
+          "total": 13164,
+          "likes": 36,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5209,44 +5300,44 @@
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
         },
         {
-          "key": "2026-12-20-1230-li1",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 754,
-          "likes": 1,
-          "shares": 0,
-          "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami"
-        },
-        {
-          "key": "2026-12-22-2030-lk2",
+          "key": "2026-12-27-2030-p24",
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 753,
-          "likes": 2,
+          "views": 785,
+          "likes": 3,
           "shares": 0,
-          "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE"
+          "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal"
         },
         {
-          "key": "2026-11-30-1230-cz2",
+          "key": "2026-12-27-1230-lp2",
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 750,
+          "views": 772,
+          "likes": 4,
+          "shares": 0,
+          "hook": "Nie masz ochoty na to danie? „Zamień” w planie WE.LIFE"
+        },
+        {
+          "key": "2026-12-28-1230-lw2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 771,
+          "likes": 5,
+          "shares": 0,
+          "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE"
+        },
+        {
+          "key": "2026-12-28-1730-p26",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "17:30",
+          "views": 759,
           "likes": 1,
           "shares": 0,
-          "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku."
-        },
-        {
-          "key": "2026-12-22-1230-le2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 740,
-          "likes": 2,
-          "shares": 0,
-          "hook": "„Zaplanuj mi jutro bieganie”: eNzi w WE.LIFE dopisuje trening do kalendarza"
+          "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal"
         }
       ],
       "bottom": [
@@ -5308,9 +5399,9 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 84.5,
-          "total": 6959,
-          "likes": 12,
+          "median": 87.5,
+          "total": 6670,
+          "likes": 11,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5319,38 +5410,38 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 84.5,
-          "total": 6959,
-          "likes": 12,
+          "median": 87.5,
+          "total": 6670,
+          "likes": 11,
           "comments": 0,
           "saved": 0,
           "shares": 0
         }
       },
       "by_slot": {
-        "12:30": {
-          "n": 31,
-          "median": 74,
-          "total": 3160,
-          "likes": 4,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
         "20:30": {
-          "n": 17,
-          "median": 160,
-          "total": 3363,
+          "n": 19,
+          "median": 159,
+          "total": 3610,
           "likes": 7,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
-        "18:30": {
-          "n": 2,
-          "median": 218,
-          "total": 436,
-          "likes": 1,
+        "17:30": {
+          "n": 1,
+          "median": 97,
+          "total": 97,
+          "likes": 0,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
+        "12:30": {
+          "n": 30,
+          "median": 75.5,
+          "total": 2963,
+          "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5382,20 +5473,10 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 362,
+          "views": 367,
           "likes": 4,
           "shares": 0,
           "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
-        },
-        {
-          "key": "2026-11-22-1830-r40",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "18:30",
-          "views": 359,
-          "likes": 1,
-          "shares": 0,
-          "hook": "Potrzebujesz 3 papryk, a 1 już masz. Ile kupujesz? Napisz A albo B."
         },
         {
           "key": "2026-12-07-2030-le1",
@@ -5406,6 +5487,16 @@
           "likes": 1,
           "shares": 0,
           "hook": "Jedno zdanie zamiast klikania: eNzi w WE.LIFE zmienia listę, wodę i treningi"
+        },
+        {
+          "key": "2026-12-17-2030-p11",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:30",
+          "views": 264,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Placki z cukinii: 25 minut, 4 składniki"
         }
       ],
       "bottom": [
@@ -5454,7 +5545,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "12:30",
-          "views": 42,
+          "views": 43,
           "likes": 0,
           "shares": 0,
           "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
