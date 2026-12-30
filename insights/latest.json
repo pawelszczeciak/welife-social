@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-29T11:21:28.523Z",
+  "collected_at": "2026-12-30T03:30:40.241Z",
   "instagram": {
     "followers": 4,
-    "media_count": 143,
+    "media_count": 145,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-29-2030-p25",
+        "id": "18120752693624090",
+        "permalink": "https://www.instagram.com/reel/Dhi2GvmPw3Z/",
+        "published_at": "2026-12-29T19:38:09+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P25.mp4",
+        "hook": "Udka z kurczaka pieczone z sałatką: 50 minut, ok. 580 kcal",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-29-1730-p27",
+        "id": "18138158986835547",
+        "permalink": "https://www.instagram.com/reel/DhihYugz4La/",
+        "published_at": "2026-12-29T16:37:18+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "17:30",
+        "media": "P27.mp4",
+        "hook": "Jajecznica z pomidorami i szczypiorkiem: 10 minut, ok. 320 kcal",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-28-2030-lk3",
         "id": "18097721789211983",
@@ -1956,36 +1996,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": null,
-        "id": "18458132017192894",
-        "permalink": "https://www.instagram.com/p/DfkR5dOjbon/",
-        "published_at": "2026-11-10T15:57:02+0000",
-        "kind": "carousel",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": null,
-        "id": "18213366043365269",
-        "permalink": "https://www.instagram.com/p/DfkQ3ppDuUf/",
-        "published_at": "2026-11-10T15:48:02+0000",
-        "kind": "carousel",
-        "likes": 1,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -1996,6 +2006,54 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-29-2030-p25",
+        "id": "30297983423128015",
+        "published_at": "2026-12-29T19:38:17+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P25.mp4",
+        "hook": "Udka z kurczaka pieczone z sałatką: 50 minut, ok. 580 kcal",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-29-1730-p27",
+        "id": "1735880481229043",
+        "published_at": "2026-12-29T16:37:25+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "17:30",
+        "media": "P27.mp4",
+        "hook": "Jajecznica z pomidorami i szczypiorkiem: 10 minut, ok. 320 kcal",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-29-1230-lt3",
+        "id": "1515121737503835",
+        "published_at": "2026-12-29T11:36:44+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LT3.mp4",
+        "hook": "Od stycznia więcej ruchu? Treningi w kalendarzu WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-28-2030-lk3",
         "id": "1501500671315414",
@@ -3189,9 +3247,41 @@
     ]
   },
   "tiktok": {
-    "followers": 7,
+    "followers": 8,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-29-2030-p25",
+        "id": "6b343429b15b6dcf65faa4e6",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7724812709635656993?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-29T19:38:27.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P25.mp4",
+        "hook": "Udka z kurczaka pieczone z sałatką: 50 minut, ok. 580 kcal",
+        "views": 414,
+        "likes": 3,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-29-1730-p27",
+        "id": "6b33fd04947bdd7436a09ef8",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7724766104786046247?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-29T16:37:34.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "17:30",
+        "media": "P27.mp4",
+        "hook": "Jajecznica z pomidorami i szczypiorkiem: 10 minut, ok. 320 kcal",
+        "views": 636,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-28-2030-lk3",
         "id": "6b32bc1b3f1d8a7d3af9b13b",
@@ -3203,7 +3293,7 @@
         "slot": "20:30",
         "media": "LK3.mp4",
         "hook": "Przepis od eNzi? Zapisz go w swojej książce kucharskiej w WE.LIFE",
-        "views": 745,
+        "views": 747,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3219,7 +3309,7 @@
         "slot": "17:30",
         "media": "P26.mp4",
         "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal",
-        "views": 759,
+        "views": 801,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -3235,7 +3325,7 @@
         "slot": "12:30",
         "media": "LW2.mp4",
         "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE",
-        "views": 771,
+        "views": 772,
         "likes": 5,
         "comments": 0,
         "shares": 0
@@ -3251,7 +3341,7 @@
         "slot": "20:30",
         "media": "P24.mp4",
         "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal",
-        "views": 785,
+        "views": 795,
         "likes": 3,
         "comments": 0,
         "shares": 0
@@ -3427,7 +3517,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 260,
+        "views": 261,
         "likes": 2,
         "comments": 0,
         "shares": 0
@@ -3975,22 +4065,6 @@
         "likes": 2,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-25-1230-p02",
-        "id": "6b06fd0dc461256bf4444a66",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7712072050382310689?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-25T11:38:08.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "P02.mp4",
-        "hook": "Spaghetti z sosem pomidorowym i bazylią: 20 minut, 14 g białka",
-        "views": 269,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -3998,6 +4072,22 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-29-1230-lt3",
+        "id": "6b33d621f934b1ae5de78613",
+        "permalink": "https://www.youtube.com/watch?v=6EO5ipZ0uTo",
+        "published_at": "2026-12-29T11:37:23.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LT3.mp4",
+        "hook": "Od stycznia więcej ruchu? Treningi w kalendarzu WE.LIFE",
+        "views": 72,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-28-2030-lk3",
         "id": "6b33630b9a960fd812a9c536",
@@ -4729,7 +4819,7 @@
         "slot": "12:30",
         "media": "P05.mp4",
         "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 209,
+        "views": 211,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4765,38 +4855,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-26-1230-w2",
-        "id": "6b084d145ebc348ba0588cc4",
-        "permalink": "https://www.youtube.com/watch?v=-7FV0CJ-n_Q",
-        "published_at": "2026-11-26T11:40:01.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "W2.mp4",
-        "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15.",
-        "views": 37,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-25-1230-p02",
-        "id": "6b06e615138ee6f9a990e52d",
-        "permalink": "https://www.youtube.com/watch?v=1RkFFUMMZU4",
-        "published_at": "2026-11-25T11:38:30.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "P02.mp4",
-        "hook": "Spaghetti z sosem pomidorowym i bazylią: 20 minut, 14 g białka",
-        "views": 74,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4806,7 +4864,7 @@
       "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 82,
+          "n": 84,
           "median": 0,
           "total": 18,
           "likes": 18,
@@ -4815,10 +4873,10 @@
           "shares": 0
         },
         "carousel": {
-          "n": 7,
+          "n": 5,
           "median": 1,
-          "total": 6,
-          "likes": 6,
+          "total": 4,
+          "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -4835,7 +4893,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 95,
+          "n": 97,
           "median": 0,
           "total": 23,
           "likes": 23,
@@ -4855,7 +4913,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 19,
+          "n": 20,
           "median": 0,
           "total": 5,
           "likes": 5,
@@ -4864,7 +4922,7 @@
           "shares": 0
         },
         "17:30": {
-          "n": 1,
+          "n": 2,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -5047,10 +5105,10 @@
     },
     "facebook": {
       "metric": "views",
-      "posts": 75,
+      "posts": 78,
       "by_kind": {
         "reel": {
-          "n": 75,
+          "n": 78,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -5061,7 +5119,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 73,
+          "n": 76,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -5072,7 +5130,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 19,
+          "n": 20,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -5081,7 +5139,7 @@
           "shares": 0
         },
         "17:30": {
-          "n": 1,
+          "n": 2,
           "median": 0,
           "total": 0,
           "likes": 0,
@@ -5090,7 +5148,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 41,
+          "n": 42,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -5236,13 +5294,13 @@
     },
     "tiktok": {
       "metric": "views",
-      "posts": 50,
+      "posts": 51,
       "by_kind": {
         "reel": {
-          "n": 50,
-          "median": 269,
-          "total": 21244,
-          "likes": 70,
+          "n": 51,
+          "median": 275,
+          "total": 22081,
+          "likes": 72,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5250,10 +5308,10 @@
       },
       "by_lang": {
         "pl": {
-          "n": 50,
-          "median": 269,
-          "total": 21244,
-          "likes": 70,
+          "n": 51,
+          "median": 275,
+          "total": 22081,
+          "likes": 72,
           "comments": 0,
           "saved": 0,
           "shares": 5
@@ -5261,28 +5319,28 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 19,
-          "median": 260,
-          "total": 7321,
-          "likes": 33,
+          "n": 20,
+          "median": 263.5,
+          "total": 7748,
+          "likes": 36,
           "comments": 0,
           "saved": 0,
           "shares": 5
         },
         "17:30": {
-          "n": 1,
-          "median": 759,
-          "total": 759,
+          "n": 2,
+          "median": 718.5,
+          "total": 1437,
           "likes": 1,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "12:30": {
-          "n": 30,
-          "median": 272.5,
-          "total": 13164,
-          "likes": 36,
+          "n": 29,
+          "median": 276,
+          "total": 12896,
+          "likes": 35,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5300,14 +5358,34 @@
           "hook": "Kotlety mielone z purée z kalafiora: 35 minut, 38 g białka"
         },
         {
+          "key": "2026-12-28-1730-p26",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "17:30",
+          "views": 801,
+          "likes": 1,
+          "shares": 0,
+          "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal"
+        },
+        {
           "key": "2026-12-27-2030-p24",
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 785,
+          "views": 795,
           "likes": 3,
           "shares": 0,
           "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal"
+        },
+        {
+          "key": "2026-12-28-1230-lw2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 772,
+          "likes": 5,
+          "shares": 0,
+          "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE"
         },
         {
           "key": "2026-12-27-1230-lp2",
@@ -5318,26 +5396,6 @@
           "likes": 4,
           "shares": 0,
           "hook": "Nie masz ochoty na to danie? „Zamień” w planie WE.LIFE"
-        },
-        {
-          "key": "2026-12-28-1230-lw2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 771,
-          "likes": 5,
-          "shares": 0,
-          "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE"
-        },
-        {
-          "key": "2026-12-28-1730-p26",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "17:30",
-          "views": 759,
-          "likes": 1,
-          "shares": 0,
-          "hook": "Makaron z brokułami i czosnkiem: 20 minut, ok. 460 kcal"
         }
       ],
       "bottom": [
@@ -5395,12 +5453,12 @@
     },
     "youtube": {
       "metric": "views",
-      "posts": 50,
+      "posts": 49,
       "by_kind": {
         "reel": {
-          "n": 50,
-          "median": 87.5,
-          "total": 6670,
+          "n": 49,
+          "median": 88,
+          "total": 6633,
           "likes": 11,
           "comments": 0,
           "saved": 0,
@@ -5409,9 +5467,9 @@
       },
       "by_lang": {
         "pl": {
-          "n": 50,
-          "median": 87.5,
-          "total": 6670,
+          "n": 49,
+          "median": 88,
+          "total": 6633,
           "likes": 11,
           "comments": 0,
           "saved": 0,
@@ -5419,6 +5477,15 @@
         }
       },
       "by_slot": {
+        "12:30": {
+          "n": 29,
+          "median": 77,
+          "total": 2926,
+          "likes": 4,
+          "comments": 0,
+          "saved": 0,
+          "shares": 0
+        },
         "20:30": {
           "n": 19,
           "median": 159,
@@ -5433,15 +5500,6 @@
           "median": 97,
           "total": 97,
           "likes": 0,
-          "comments": 0,
-          "saved": 0,
-          "shares": 0
-        },
-        "12:30": {
-          "n": 30,
-          "median": 75.5,
-          "total": 2963,
-          "likes": 4,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5521,16 +5579,6 @@
           "hook": "Obniżki bez przeglądania gazetek: „Oferty dnia” i „Max promo” w WE.LIFE"
         },
         {
-          "key": "2026-11-26-1230-w2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "12:30",
-          "views": 37,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Kto robi barszcz? Ustalcie to przed 22 grudnia, a nie w Wigilię o 15."
-        },
-        {
           "key": "2026-12-18-2030-lg2",
           "kind": "reel",
           "lang": "pl",
@@ -5549,6 +5597,16 @@
           "likes": 0,
           "shares": 0,
           "hook": "Naleśniki z twarogiem: 25 minut, 4 składniki"
+        },
+        {
+          "key": "2026-12-23-1230-lz4",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 46,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Ostatnie zakupy przed Świętami: lista z planu i limit budżetu w WE.LIFE"
         }
       ]
     }
