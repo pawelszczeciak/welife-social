@@ -4735,6 +4735,11 @@
     "published_at": "2026-12-29T16:37:25.065Z",
     "updated_at": "2026-12-29T16:36:25.703Z"
   },
+  "2026-12-29-1730-p27:pinterest": {
+    "attempts": 0,
+    "status": "skipped_stale",
+    "updated_at": "2026-12-30T16:38:48.172Z"
+  },
   "2026-12-29-1730-p27:tiktok": {
     "attempts": 1,
     "status": "published",
