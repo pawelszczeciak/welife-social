@@ -245,3 +245,24 @@ te, które od 21.12 pokazuje aplikacja (korekta welife-app#1019); strony wszystk
 Podkłady Mixkit: P28 Midnight Funk (1147), P29 Gimme that Groove! (872), P30 Happy Home (801), P31 One More Dance (288),
 P32 Summer's Here (91), P33 What About Action? (474). Przy okazji poprawione rolki w kolejce, które podawały liczby sprzed
 korekty: P07 (23.12) 442 kcal zamiast 430 (nowy film), P16 40 g białka zamiast 42, P18 37,4 g zamiast 40.
+
+## 1.01.2027: od 15.01 przepisy o 12:30 (P34–P40, 15–21.01)
+
+Właściciel 1.01: „od 15.01 więcej przepisów o 12:30”, po statystykach z 30.12: przepisy o 12:30 mają na TikToku medianę 409 wyświetleń, a Na żywo o 12:30 251. Od 15 do 21.01 o 12:30 codziennie wychodzi przepis. Wieczory 20:30 w tym tygodniu są jeszcze wolne.
+
+| Dzień | Kod | Danie | Liczby w rolce | Przepis na welife.world |
+|---|---|---|---|---|
+| 15.01 | P34 | wołowina duszona z cukinią | ok. 594 kcal; B 39,6 g, T 46,1 g, W 4,7 g | `wolowina-duszona-z-cukinia-893bdeac` |
+| 16.01 | P35 | kanapki z pastą jajeczną | ok. 305 kcal; B 21,6 g, T 12,4 g, W 26,7 g | `kanapki-z-pasta-jajeczna-662953a8` |
+| 17.01 | P36 | smażony ryż z warzywami i jajkiem | 480 kcal | `smazony-ryz-z-warzywami-i-jajkiem-2826a4b8` |
+| 18.01 | P37 | pęczak z pieczonym kurczakiem i warzywami | 540 kcal | `peczak-z-pieczonym-kurczakiem-i-warzywami-3633daa1` |
+| 19.01 | P38 | twarożek z miodem i orzechami | ok. 246 kcal; B 27 g, T 9,5 g, W 14,9 g | `twarozek-z-miodem-i-orzechami-c5444ab7` |
+| 20.01 | P39 | kanapki z pastą z awokado | ok. 400 kcal; B 12 g, T 23,4 g, W 43,4 g | `kanapki-z-pasta-z-awokado-3dbeda75` |
+| 21.01 | P40 | ryż z tofu i warzywami | bez liczb (kontrola się nie zgadza) | `ryz-z-tofu-i-warzywami-684a60a6` |
+
+Sprawdzone 1.01:
+- wszystkie strony przepisów działają, mają tę samą nazwę i te same kcal;
+- klatki pasują do kroków;
+- okładki są różne.
+
+Podkłady Mixkit: 852, 13, 858, 840, 729, 963 i 282.
