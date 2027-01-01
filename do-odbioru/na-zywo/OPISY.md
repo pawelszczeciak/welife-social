@@ -266,3 +266,18 @@ Sprawdzone 1.01:
 - okładki są różne.
 
 Podkłady Mixkit: 852, 13, 858, 840, 729, 963 i 282.
+
+### 1.01.2027: wieczory 20:30 w tygodniu 15–21.01 (P41–P43)
+
+Właściciel 1.01 napisał: „Dołóż przepisy na 20:30”. Zgodnie z zasadą 2–3 przepisów tygodniowo o 20:30 doszły trzy wieczory:
+
+| Dzień | Kod | Danie | Liczby w rolce | Przepis na welife.world |
+|---|---|---|---|---|
+| 15.01 | P41 | pieczona pierś z kurczaka z warzywami | ok. 340 kcal; B 39 g, T 12,8 g, W 16,8 g | `pieczona-piers-z-kurczaka-z-warzywami-0b6fa12f` |
+| 17.01 | P42 | budyń jaglany z owocami | bez liczb: kaszy jaglanej nie ma w kalkulatorze | `budyn-jaglany-z-owocami-4ad79c11` |
+| 19.01 | P43 | kurczak curry z ryżem | 38 g białka w opisie | `kurczak-curry-z-ryzem-1922e788` |
+
+Uwagi:
+- Przepis P43 ma w bazie literówkę w nazwie: „Kurczak curry z ryzem”. W opisach rolki nazwa jest poprawiona, a poprawkę w aplikacji trzeba zlecić Codexowi.
+- Pozostałe wieczory tego tygodnia (16, 18, 20 i 21.01) są wolne.
+- Podkłady Mixkit: 51, 1001 i 1077.
