@@ -1,12 +1,52 @@
 {
-  "collected_at": "2026-12-31T03:30:19.530Z",
+  "collected_at": "2027-01-01T03:32:30.966Z",
   "instagram": {
     "followers": 4,
-    "media_count": 147,
+    "media_count": 149,
     "missing": [
       "instagram_manage_insights (zasięg, wyświetlenia, zapisy, udostępnienia)"
     ],
     "posts": [
+      {
+        "key": "2026-12-31-2030-p22",
+        "id": "18124344154792963",
+        "permalink": "https://www.instagram.com/reel/Dhn_nAdBe3o/",
+        "published_at": "2026-12-31T19:38:13+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P22.mp4",
+        "hook": "Serek wiejski z rzodkiewką: 5 minut, ok. 160 kcal",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
+      {
+        "key": "2026-12-31-1230-ld2",
+        "id": "18044989556648824",
+        "permalink": "https://www.instagram.com/reel/DhnIv6EJITP/",
+        "published_at": "2026-12-31T11:38:04+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LD2.mp4",
+        "hook": "Nowy rok, jedna aplikacja: zakupy, dom, treningi i eNzi w WE.LIFE",
+        "likes": 0,
+        "comments": 0,
+        "reach": null,
+        "views": null,
+        "saved": null,
+        "shares": null,
+        "interactions": null,
+        "avg_watch_s": null
+      },
       {
         "key": "2026-12-30-2030-p23",
         "id": "18245558548318474",
@@ -1961,41 +2001,6 @@
         "shares": null,
         "interactions": null,
         "avg_watch_s": null
-      },
-      {
-        "key": "2026-11-12-0830-c4",
-        "id": "18106377254014021",
-        "permalink": "https://www.instagram.com/p/DfoiNqljErl/",
-        "published_at": "2026-11-12T07:36:35+0000",
-        "kind": "image",
-        "type": "image",
-        "lang": "pl",
-        "slot": "08:30",
-        "media": "C4.jpg",
-        "hook": "Planujesz budżet na jedzenie czy liczysz przy kasie? Napisz A albo B.",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
-      },
-      {
-        "key": null,
-        "id": "17954366061443164",
-        "permalink": "https://www.instagram.com/reel/DfnVN33EgZt/",
-        "published_at": "2026-11-11T20:24:05+0000",
-        "kind": "reel",
-        "likes": 0,
-        "comments": 0,
-        "reach": null,
-        "views": null,
-        "saved": null,
-        "shares": null,
-        "interactions": null,
-        "avg_watch_s": null
       }
     ],
     "username": "welife.world"
@@ -2006,6 +2011,38 @@
       "posty: Graph API GET 1306038305932559/posts: (#10) This endpoint requires the 'pages_read_engagement' permission or the 'Page Public Content Access' feature. Refer to https://developers.facebook.com/docs/apps/review/login-permissions#manage-pages and https://developers.facebook.com/docs/apps/review/feature#reference-PAGES_ACCESS for details."
     ],
     "posts": [
+      {
+        "key": "2026-12-31-2030-p22",
+        "id": "4126575870970687",
+        "published_at": "2026-12-31T19:38:21+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P22.mp4",
+        "hook": "Serek wiejski z rzodkiewką: 5 minut, ok. 160 kcal",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
+      {
+        "key": "2026-12-31-1230-ld2",
+        "id": "1213321637922291",
+        "published_at": "2026-12-31T11:38:11+0000",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LD2.mp4",
+        "hook": "Nowy rok, jedna aplikacja: zakupy, dom, treningi i eNzi w WE.LIFE",
+        "views": 0,
+        "reactions": 0,
+        "comments": 0,
+        "shares": null,
+        "reach": null
+      },
       {
         "key": "2026-12-30-2030-p23",
         "id": "1506279848238315",
@@ -3283,6 +3320,38 @@
     "missing": [],
     "posts": [
       {
+        "key": "2026-12-31-2030-p22",
+        "id": "6b36b8b5f64e67fddcf5be1a",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7725554949542661415?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-31T19:38:29.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P22.mp4",
+        "hook": "Serek wiejski z rzodkiewką: 5 minut, ok. 160 kcal",
+        "views": 288,
+        "likes": 0,
+        "comments": 1,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-31-1230-ld2",
+        "id": "6b364682a2762b2f9a6255f2",
+        "permalink": "https://www.tiktok.com/@welife.world/video/7725431206661246241?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
+        "published_at": "2026-12-31T11:38:31.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LD2.mp4",
+        "hook": "Nowy rok, jedna aplikacja: zakupy, dom, treningi i eNzi w WE.LIFE",
+        "views": 357,
+        "likes": 1,
+        "comments": 0,
+        "shares": 0
+      },
+      {
         "key": "2026-12-30-2030-p23",
         "id": "6b357ed2467de309a4569eb2",
         "permalink": "https://www.tiktok.com/@welife.world/video/7725183048999849249?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
@@ -3293,10 +3362,10 @@
         "slot": "20:30",
         "media": "P23.mp4",
         "hook": "Kurczak w sosie z mascarpone i pieczarkami: 30 minut, ok. 560 kcal",
-        "views": 298,
-        "likes": 1,
+        "views": 721,
+        "likes": 3,
         "comments": 0,
-        "shares": 0
+        "shares": 1
       },
       {
         "key": "2026-12-30-1230-lz5",
@@ -3405,7 +3474,7 @@
         "slot": "20:30",
         "media": "P24.mp4",
         "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal",
-        "views": 805,
+        "views": 808,
         "likes": 3,
         "comments": 0,
         "shares": 0
@@ -3565,7 +3634,7 @@
         "slot": "12:30",
         "media": "LI1.mp4",
         "hook": "WE.LIFE na ekranie telefonu: instalacja prosto ze strony, bez sklepu z aplikacjami",
-        "views": 754,
+        "views": 755,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4049,38 +4118,6 @@
         "likes": 1,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-30-1230-cz2",
-        "id": "6b0d65f4d9d4c78197d6d35f",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7713927555992063265?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-30T11:38:24.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "CZ2.mp4",
-        "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku.",
-        "views": 750,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-29-1230-p05",
-        "id": "6b0c18125619eb41e9cf4aba",
-        "permalink": "https://www.tiktok.com/@welife.world/video/7713556379167919393?utm_campaign=tt4d_open_api&utm_source=7608030276714774544",
-        "published_at": "2026-11-29T11:38:03.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "P05.mp4",
-        "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 723,
-        "likes": 2,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4088,6 +4125,38 @@
     "followers": null,
     "missing": [],
     "posts": [
+      {
+        "key": "2026-12-31-1230-ld2",
+        "id": "6b364f0965b354e4a55139db",
+        "permalink": "https://www.youtube.com/watch?v=CfWt6gTu2YM",
+        "published_at": "2026-12-31T11:38:58.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "12:30",
+        "media": "LD2.mp4",
+        "hook": "Nowy rok, jedna aplikacja: zakupy, dom, treningi i eNzi w WE.LIFE",
+        "views": 13,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
+      {
+        "key": "2026-12-30-2030-p23",
+        "id": "6b35d11e3029269e2d082c80",
+        "permalink": "https://www.youtube.com/watch?v=VMaNQHvHFbg",
+        "published_at": "2026-12-30T19:35:56.000Z",
+        "kind": "reel",
+        "type": "reel",
+        "lang": "pl",
+        "slot": "20:30",
+        "media": "P23.mp4",
+        "hook": "Kurczak w sosie z mascarpone i pieczarkami: 30 minut, ok. 560 kcal",
+        "views": 0,
+        "likes": 0,
+        "comments": 0,
+        "shares": 0
+      },
       {
         "key": "2026-12-30-1230-lz5",
         "id": "6b34fbe41988012001f5e313",
@@ -4099,7 +4168,7 @@
         "slot": "12:30",
         "media": "LZ5.mp4",
         "hook": "Sylwester u Was? Jedna lista zakupów na imprezę w WE.LIFE",
-        "views": 2,
+        "views": 53,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4115,7 +4184,7 @@
         "slot": "20:30",
         "media": "P25.mp4",
         "hook": "Udka z kurczaka pieczone z sałatką: 50 minut, ok. 580 kcal",
-        "views": 4,
+        "views": 9,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4131,7 +4200,7 @@
         "slot": "17:30",
         "media": "P27.mp4",
         "hook": "Jajecznica z pomidorami i szczypiorkiem: 10 minut, ok. 320 kcal",
-        "views": 95,
+        "views": 102,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4195,7 +4264,7 @@
         "slot": "12:30",
         "media": "LW2.mp4",
         "hook": "Po Świętach zostaje jedzenie: resztki w Spiżarni WE.LIFE",
-        "views": 107,
+        "views": 136,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4259,7 +4328,7 @@
         "slot": "20:30",
         "media": "P07.mp4",
         "hook": "Dorsz z masłem czosnkowym: 20 minut, 6 składników",
-        "views": 226,
+        "views": 229,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4291,7 +4360,7 @@
         "slot": "20:30",
         "media": "LK2.mp4",
         "hook": "Przepis, który chcesz zachować? Dodaj go ze zdjęcia do swojej książki kucharskiej w WE.LIFE",
-        "views": 102,
+        "views": 103,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4387,7 +4456,7 @@
         "slot": "20:30",
         "media": "P09.mp4",
         "hook": "Leczo z kiełbasą: 30 minut, 5 składników",
-        "views": 193,
+        "views": 195,
         "likes": 0,
         "comments": 0,
         "shares": 0
@@ -4611,7 +4680,7 @@
         "slot": "20:30",
         "media": "P12.mp4",
         "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników",
-        "views": 375,
+        "views": 378,
         "likes": 4,
         "comments": 0,
         "shares": 0
@@ -4787,7 +4856,7 @@
         "slot": "12:30",
         "media": "P04.mp4",
         "hook": "Zupa pomidorowa z ryżem: 25 minut, 10 g białka",
-        "views": 81,
+        "views": 82,
         "likes": 1,
         "comments": 0,
         "shares": 0
@@ -4855,38 +4924,6 @@
         "likes": 0,
         "comments": 0,
         "shares": 0
-      },
-      {
-        "key": "2026-11-30-1230-cz2",
-        "id": "6b0d657ff021bef4d509fcbd",
-        "permalink": "https://www.youtube.com/watch?v=stSS49kvUFI",
-        "published_at": "2026-11-30T11:38:52.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "CZ2.mp4",
-        "hook": "„W tym roku skromnie, 5 potraw.” Dziesięć minut później jest ich 12. Jak co roku.",
-        "views": 91,
-        "likes": 0,
-        "comments": 0,
-        "shares": 0
-      },
-      {
-        "key": "2026-11-29-1230-p05",
-        "id": "6b0c19423c433f01903ee2e4",
-        "permalink": "https://www.youtube.com/watch?v=293yB_MZGa0",
-        "published_at": "2026-11-29T11:38:35.000Z",
-        "kind": "reel",
-        "type": "reel",
-        "lang": "pl",
-        "slot": "12:30",
-        "media": "P05.mp4",
-        "hook": "Omlet z serem i szynką: 12 minut, 7 składników",
-        "views": 215,
-        "likes": 1,
-        "comments": 0,
-        "shares": 0
       }
     ]
   },
@@ -4896,7 +4933,7 @@
       "posts": 100,
       "by_kind": {
         "reel": {
-          "n": 84,
+          "n": 85,
           "median": 0,
           "total": 18,
           "likes": 18,
@@ -4914,7 +4951,7 @@
           "shares": 0
         },
         "image": {
-          "n": 11,
+          "n": 10,
           "median": 0,
           "total": 1,
           "likes": 1,
@@ -4925,7 +4962,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 98,
+          "n": 99,
           "median": 0,
           "total": 23,
           "likes": 23,
@@ -4936,7 +4973,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 21,
+          "n": 22,
           "median": 0,
           "total": 5,
           "likes": 5,
@@ -4945,7 +4982,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 46,
+          "n": 47,
           "median": 0,
           "total": 13,
           "likes": 13,
@@ -4972,7 +5009,7 @@
           "shares": 0
         },
         "08:30": {
-          "n": 12,
+          "n": 11,
           "median": 0,
           "total": 3,
           "likes": 3,
@@ -5075,25 +5112,6 @@
           "avg_watch_s": null
         },
         {
-          "key": "2026-11-12-0830-c4",
-          "kind": "image",
-          "lang": "pl",
-          "slot": "08:30",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null,
-          "hook": "Planujesz budżet na jedzenie czy liczysz przy kasie? Napisz A albo B."
-        },
-        {
-          "key": null,
-          "kind": "reel",
-          "likes": 0,
-          "saved": null,
-          "shares": null,
-          "avg_watch_s": null
-        },
-        {
           "key": "2026-11-12-1230-r10",
           "kind": "reel",
           "lang": "pl",
@@ -5114,15 +5132,37 @@
           "shares": null,
           "avg_watch_s": null,
           "hook": "Który posiłek najczęściej pomijasz: śniadanie, obiad czy kolację? Napisz w komentarzu."
+        },
+        {
+          "key": "2026-11-13-1230-r11",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "Ile wizyt w sklepie w tym tygodniu? Napisz liczbę w komentarzu."
+        },
+        {
+          "key": "2026-11-13-2000-r28",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "20:00",
+          "likes": 0,
+          "saved": null,
+          "shares": null,
+          "avg_watch_s": null,
+          "hook": "O której u Ciebie pada „co na obiad”? Napisz godzinę."
         }
       ]
     },
     "facebook": {
       "metric": "views",
-      "posts": 80,
+      "posts": 82,
       "by_kind": {
         "reel": {
-          "n": 80,
+          "n": 82,
           "median": 0,
           "total": 187,
           "likes": 0,
@@ -5133,7 +5173,7 @@
       },
       "by_lang": {
         "pl": {
-          "n": 78,
+          "n": 80,
           "median": 0,
           "total": 4,
           "likes": 0,
@@ -5144,7 +5184,7 @@
       },
       "by_slot": {
         "20:30": {
-          "n": 21,
+          "n": 22,
           "median": 0,
           "total": 1,
           "likes": 0,
@@ -5153,7 +5193,7 @@
           "shares": 0
         },
         "12:30": {
-          "n": 43,
+          "n": 44,
           "median": 0,
           "total": 2,
           "likes": 0,
@@ -5313,39 +5353,39 @@
         "reel": {
           "n": 50,
           "median": 272,
-          "total": 21443,
+          "total": 21042,
           "likes": 72,
-          "comments": 0,
+          "comments": 1,
           "saved": 0,
-          "shares": 5
+          "shares": 6
         }
       },
       "by_lang": {
         "pl": {
           "n": 50,
           "median": 272,
-          "total": 21443,
+          "total": 21042,
           "likes": 72,
-          "comments": 0,
+          "comments": 1,
           "saved": 0,
-          "shares": 5
+          "shares": 6
         }
       },
       "by_slot": {
         "20:30": {
-          "n": 21,
-          "median": 266,
-          "total": 8332,
-          "likes": 37,
-          "comments": 0,
+          "n": 22,
+          "median": 270.5,
+          "total": 9046,
+          "likes": 39,
+          "comments": 1,
           "saved": 0,
-          "shares": 5
+          "shares": 6
         },
         "12:30": {
-          "n": 27,
+          "n": 26,
           "median": 269,
-          "total": 11604,
-          "likes": 33,
+          "total": 10489,
+          "likes": 31,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5366,7 +5406,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 805,
+          "views": 808,
           "likes": 3,
           "shares": 0,
           "hook": "Sałatka grecka z kurczakiem: 15 minut, ok. 420 kcal"
@@ -5471,9 +5511,9 @@
       "by_kind": {
         "reel": {
           "n": 50,
-          "median": 84.5,
-          "total": 6034,
-          "likes": 11,
+          "median": 82,
+          "total": 5843,
+          "likes": 10,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5482,9 +5522,9 @@
       "by_lang": {
         "pl": {
           "n": 50,
-          "median": 84.5,
-          "total": 6034,
-          "likes": 11,
+          "median": 82,
+          "total": 5843,
+          "likes": 10,
           "comments": 0,
           "saved": 0,
           "shares": 0
@@ -5492,18 +5532,18 @@
       },
       "by_slot": {
         "12:30": {
-          "n": 28,
-          "median": 72.5,
-          "total": 2210,
-          "likes": 4,
+          "n": 27,
+          "median": 67,
+          "total": 1998,
+          "likes": 3,
           "comments": 0,
           "saved": 0,
           "shares": 0
         },
         "20:30": {
-          "n": 20,
-          "median": 156.5,
-          "total": 3631,
+          "n": 21,
+          "median": 154,
+          "total": 3645,
           "likes": 7,
           "comments": 0,
           "saved": 0,
@@ -5511,8 +5551,8 @@
         },
         "17:30": {
           "n": 2,
-          "median": 96.5,
-          "total": 193,
+          "median": 100,
+          "total": 200,
           "likes": 0,
           "comments": 0,
           "saved": 0,
@@ -5535,7 +5575,7 @@
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 375,
+          "views": 378,
           "likes": 4,
           "shares": 0,
           "hook": "Gulasz z indyka z kaszą gryczaną: 35 minut, 5 składników"
@@ -5583,24 +5623,34 @@
           "hook": "Cały dom na jednej liście: domownicy z własnymi preferencjami w WE.LIFE"
         },
         {
-          "key": "2026-12-30-1230-lz5",
+          "key": "2026-12-30-2030-p23",
           "kind": "reel",
           "lang": "pl",
-          "slot": "12:30",
-          "views": 2,
+          "slot": "20:30",
+          "views": 0,
           "likes": 0,
           "shares": 0,
-          "hook": "Sylwester u Was? Jedna lista zakupów na imprezę w WE.LIFE"
+          "hook": "Kurczak w sosie z mascarpone i pieczarkami: 30 minut, ok. 560 kcal"
         },
         {
           "key": "2026-12-29-2030-p25",
           "kind": "reel",
           "lang": "pl",
           "slot": "20:30",
-          "views": 4,
+          "views": 9,
           "likes": 0,
           "shares": 0,
           "hook": "Udka z kurczaka pieczone z sałatką: 50 minut, ok. 580 kcal"
+        },
+        {
+          "key": "2026-12-31-1230-ld2",
+          "kind": "reel",
+          "lang": "pl",
+          "slot": "12:30",
+          "views": 13,
+          "likes": 0,
+          "shares": 0,
+          "hook": "Nowy rok, jedna aplikacja: zakupy, dom, treningi i eNzi w WE.LIFE"
         },
         {
           "key": "2026-12-15-1230-lo1",
@@ -5611,16 +5661,6 @@
           "likes": 0,
           "shares": 0,
           "hook": "Obniżki bez przeglądania gazetek: „Oferty dnia” i „Max promo” w WE.LIFE"
-        },
-        {
-          "key": "2026-12-18-2030-lg2",
-          "kind": "reel",
-          "lang": "pl",
-          "slot": "20:30",
-          "views": 40,
-          "likes": 0,
-          "shares": 0,
-          "hook": "Gotujecie w kilka osób? Jadłospis na tydzień i lista zakupów dla całej grupy"
         }
       ]
     }
