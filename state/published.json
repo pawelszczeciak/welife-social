@@ -4981,10 +4981,11 @@
     "status": "published",
     "via": "zernio",
     "id": "6b37903e4ab09a6d04294585",
-    "zernio_status": "publishing",
-    "permalink": null,
+    "zernio_status": "published",
+    "permalink": "https://www.tiktok.com/@welife.world/video/7725802352426601761",
     "published_at": "2027-01-01T11:36:57.040Z",
-    "updated_at": "2027-01-01T11:36:57.040Z"
+    "updated_at": "2027-01-01T11:45:19.637Z",
+    "zernio_entry_status": "published"
   },
   "2027-01-01-1230-ln1:youtube": {
     "attempts": 1,
